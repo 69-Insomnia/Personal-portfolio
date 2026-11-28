@@ -5,6 +5,7 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import { SkillCard } from '@/components/cards/SkillCard';
 import { AnswerBlock, FaqBlock, StatBlock } from '@/components/common/GeoBlocks';
 import { JsonLd } from '@/components/common/JsonLd';
+import { PlatformCards } from '@/components/common/PlatformSections';
 import { PageHeader } from '@/components/common/PageHeader';
 import { RelatedBlock } from '@/components/common/RelatedBlock';
 import { Button } from '@/components/ui/Button';
@@ -14,6 +15,14 @@ import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SectionLabel } from '@/components/ui/SectionLabel';
 import { formatNpr, serviceStartingPrice } from '@/data/pricing';
+import {
+  PLATFORM_ANSWER,
+  PLATFORM_DESCRIPTION,
+  PLATFORM_FAQS,
+  PLATFORM_SLUG,
+  PLATFORM_TITLE,
+  platformBlocks,
+} from '@/data/platform-services';
 import { profile } from '@/data/profile';
 import {
   DM_ABOUT_LINE,
@@ -294,6 +303,24 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     );
   }
 
+  // Pinned in code, like the digital-marketing head above, so the title and
+  // description do not depend on the database row.
+  if (slug === PLATFORM_SLUG) {
+    const resolved = serviceSEO(service, meta);
+    return buildMetadata(
+      {
+        ...resolved,
+        title: PLATFORM_TITLE,
+        description: PLATFORM_DESCRIPTION,
+        ogTitle: PLATFORM_TITLE,
+        ogDescription: PLATFORM_DESCRIPTION,
+        twitterTitle: PLATFORM_TITLE,
+        twitterDescription: PLATFORM_DESCRIPTION,
+      },
+      settings,
+    );
+  }
+
   return buildMetadata(serviceSEO(service, meta), settings);
 }
 
@@ -352,6 +379,7 @@ export default async function ServicePage({ params }: PageProps) {
    * Services".
    */
   const isEcommerceGrowth = service.slug === 'ecommerce-growth';
+  const isPlatformPage = service.slug === PLATFORM_SLUG;
   const ECOMMERCE_GROWTH_H1 = 'Ecommerce Growth Expert in Nepal';
 
   const related = allServices.filter((item) => item.slug !== service.slug).slice(0, 3);
@@ -382,7 +410,9 @@ export default async function ServicePage({ params }: PageProps) {
         'Ecommerce Website Developer in Nepal'
       : isEcommerceGrowth
         ? ECOMMERCE_GROWTH_H1
-        : service.title;
+        : isPlatformPage
+          ? 'Shopify, WooCommerce & WordPress Developer in Nepal'
+          : service.title;
   const pageDescription = isDigitalMarketing
     ? DM_SIDE_NOTE
     : service.slug === 'web-development'
@@ -435,8 +465,10 @@ export default async function ServicePage({ params }: PageProps) {
     : fallbackFaqs;
   const boostedFaqs = service.slug === 'web-development'
     ? mergeFaqs(serviceFaqs, WEB_DEVELOPMENT_FAQ_BOOSTERS)
-    : serviceFaqs;
-  const answerBlock = seoMeta?.aiAnswer ??
+    : isPlatformPage
+      ? mergeFaqs(PLATFORM_FAQS, serviceFaqs)
+      : serviceFaqs;
+  const answerBlock = (isPlatformPage ? PLATFORM_ANSWER : undefined) ?? seoMeta?.aiAnswer ??
     (service.slug === 'web-development'
       ? 'Dipendra Guragain is a web developer in Nepal and a website developer in Kathmandu building responsive business websites, ecommerce websites and custom web applications for businesses that need a faster, better-converting online presence. The work covers planning, UX and layout, frontend development, backend integration, ecommerce setup, analytics tracking and launch support. For projects that need more flexibility, I build with React and Next.js. For businesses that need simpler day-to-day editing, I can build on WordPress or Shopify. The goal is always a secure, SEO-friendly, performance-focused website that is easy to maintain and ready to support real business growth in Nepal.'
       : undefined);
@@ -590,6 +622,12 @@ export default async function ServicePage({ params }: PageProps) {
             </div>
           </div>
 
+          {/* One block per platform, each carrying its own "developer in
+              Nepal" heading. Server-rendered, no Reveal, so crawlers that do
+              not run scripts see it. */}
+          {isPlatformPage ? <PlatformCards /> : null}
+          {service.slug === 'web-development' ? <PlatformCards group="web" /> : null}
+
           <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
             <div className="lg:col-span-3">
               <SectionLabel label="What's Included" />
@@ -690,6 +728,7 @@ export default async function ServicePage({ params }: PageProps) {
               </div>
             </div>
           ) : null}
+
 
           {/* Long-form body. Headings are written as questions because that is
               the shape answer engines and featured snippets extract. */}

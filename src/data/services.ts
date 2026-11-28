@@ -587,9 +587,9 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'shopify-woocommerce-wordpress',
     title: 'Shopify, WooCommerce & WordPress Development',
-    seoTitle: 'Shopify, WooCommerce & WordPress Developer in Nepal | Kathmandu',
+    seoTitle: 'Shopify Developer in Nepal | WooCommerce & WordPress Developer Kathmandu',
     shortDescription:
-      'Shopify, WooCommerce and WordPress development in Nepal: online stores and business sites built to rank, load fast and convert.',
+      'Shopify developer, WooCommerce developer and WordPress developer in Nepal and Kathmandu: online stores and business sites built to rank, load fast and convert.',
     description:
       "I am a Shopify developer, WooCommerce developer and WordPress developer in Nepal, working from Kathmandu. The platform matters less than the fit: Shopify suits stores that want hosted reliability and quick launches, WooCommerce suits stores that need control over checkout, local payment gateways and custom behaviour, and WordPress suits business and content sites that need to be edited by the people who run them. I build on whichever one the business actually needs, set it up so Google can read it, and keep it fast on the mid-range phones most Nepali customers use. That covers theme work and custom development, product and collection structure, payment and delivery setup, speed, and the SEO foundations a store needs before any marketing starts. I will tell you plainly if a platform is the wrong choice for your plans.",
     body: [

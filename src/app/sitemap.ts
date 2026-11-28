@@ -179,5 +179,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     }));
 
-  return [...staticRoutes, ...projectRoutes, ...serviceRoutes, ...postRoutes];
+  const technologyRoutes = ['shopify', 'woocommerce', 'wordpress', 'react', 'nextjs', 'nodejs', 'laravel'].map((slug) => ({
+    url: `${site.url}/technologies/${slug}`,
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...projectRoutes, ...serviceRoutes, ...technologyRoutes, ...postRoutes];
 }

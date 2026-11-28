@@ -2,6 +2,7 @@ import { formatNpr, serviceStartingPrice } from '@/data/pricing';
 import { profile } from '@/data/profile';
 import { site } from '@/data/seo';
 import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/content';
+import { techBlocks } from '@/data/platform-services';
 
 /**
  * `/llms.txt` — a plain-text summary of the site for language models.
@@ -123,6 +124,10 @@ ${profile.availability ? `- Availability: ${profile.availabilityText}\n` : ''}
 ## Services
 
 ${services.map((s) => `- [${s.title}](${abs(`/services/${s.slug}`)}): ${summary('service', s.slug, s.shortDescription)}`).join('\n')}
+
+## Technology pages
+
+${techBlocks.map((t) => `- [${t.eyebrow}](${abs(`/technologies/${t.id}`)}): ${t.summary}`).join('\n')}
 
 ## Service comparison
 
