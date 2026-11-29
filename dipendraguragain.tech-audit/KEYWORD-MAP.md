@@ -57,16 +57,41 @@ Legend: **Status** — ✅ page exists and targets it · 🟡 page exists, add t
 
 | Keyword | Page | Status |
 |---|---|---|
-| shopify developer nepal | /technologies/shopify | ✅ |
+| shopify expert in nepal | /technologies/shopify | ✅ |
+| shopify expert | /technologies/shopify | ✅ |
+| shopify developer in nepal | /technologies/shopify | ✅ |
+| shopify developer in kathmandu | /technologies/shopify | ✅ |
+| shopify developer | /technologies/shopify | ✅ |
+| hire shopify developer | /technologies/shopify | ✅ |
+| shopify freelancer in nepal | /technologies/shopify | ✅ |
+| shopify website developer | /technologies/shopify | ✅ |
+| shopify website development | /technologies/shopify | ✅ |
+| shopify store development | /technologies/shopify | ✅ |
+| shopify ecommerce developer | /technologies/shopify | ✅ |
 | shopify store setup nepal | /technologies/shopify | ✅ |
-| shopify expert kathmandu | /technologies/shopify | 🟡 |
+| shopify expert kathmandu | /technologies/shopify | ✅ |
 | shopify payment gateway nepal | /technologies/shopify | 🟡 |
-| woocommerce developer nepal | /technologies/woocommerce | ✅ |
-| woocommerce esewa khalti integration | /technologies/woocommerce | 🟡 |
-| woocommerce website price nepal | /technologies/woocommerce | 🟡 |
-| wordpress developer nepal | /technologies/wordpress | ✅ |
+| woocommerce expert in nepal | /technologies/woocommerce | ✅ |
+| woocommerce expert | /technologies/woocommerce | ✅ |
+| woocommerce developer in nepal | /technologies/woocommerce | ✅ |
+| woocommerce developer in kathmandu | /technologies/woocommerce | ✅ |
+| hire woocommerce developer | /technologies/woocommerce | ✅ |
+| woocommerce freelancer in nepal | /technologies/woocommerce | ✅ |
+| woocommerce website developer | /technologies/woocommerce | ✅ |
+| woocommerce website development | /technologies/woocommerce | ✅ |
+| woocommerce store development | /technologies/woocommerce | ✅ |
+| woocommerce esewa khalti integration | /technologies/woocommerce | ✅ |
+| woocommerce website price nepal | /technologies/woocommerce | ✅ |
+| wordpress expert in nepal | /technologies/wordpress | ✅ |
+| wordpress expert | /technologies/wordpress | ✅ |
+| wordpress developer in nepal | /technologies/wordpress | ✅ |
+| wordpress developer in kathmandu | /technologies/wordpress | ✅ |
+| hire wordpress developer | /technologies/wordpress | ✅ |
+| wordpress freelancer in nepal | /technologies/wordpress | ✅ |
+| wordpress website developer | /technologies/wordpress | ✅ |
+| wordpress website development | /technologies/wordpress | ✅ |
 | wordpress website design kathmandu | /technologies/wordpress | ✅ |
-| wordpress website cost nepal | /technologies/wordpress | 🟡 |
+| wordpress website cost nepal | /technologies/wordpress | ✅ |
 | react developer nepal | /technologies/react | ✅ |
 | hire react developer kathmandu | /technologies/react | 🟡 |
 | nextjs developer nepal | /technologies/nextjs | ✅ |
@@ -75,6 +100,11 @@ Legend: **Status** — ✅ page exists and targets it · 🟡 page exists, add t
 | node.js backend development nepal | /technologies/nodejs | 🟡 |
 | laravel developer nepal | /technologies/laravel | ✅ |
 | laravel ecommerce development | /technologies/laravel | 🟡 |
+
+The hub (/services/shopify-woocommerce-wordpress) was retitled on 2026-11-29 to
+"Shopify, WooCommerce & WordPress Development in Nepal" so it no longer uses any
+"<Platform> Developer in Nepal" phrase as its head term; it links down to the three
+platform pages above.
 
 ## 3. Brand, pricing, and commercial pages
 

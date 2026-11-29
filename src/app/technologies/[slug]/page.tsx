@@ -13,7 +13,14 @@ import { Button } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
 import { SectionLabel } from '@/components/ui/SectionLabel';
-import { PLATFORM_FAQS, PLATFORM_SLUG, WEB_FAQS, WEB_KEYWORD_FAQS, techBlocks } from '@/data/platform-services';
+import {
+  PLATFORM_FAQS,
+  PLATFORM_KEYWORD_FAQS,
+  PLATFORM_SLUG,
+  WEB_FAQS,
+  WEB_KEYWORD_FAQS,
+  techBlocks,
+} from '@/data/platform-services';
 import {
   ABOUT_SHORT,
   WEB_ABOUT_SHORT,
@@ -23,35 +30,83 @@ import {
   formatPrice,
 } from '@/data/platform-pricing';
 import { site } from '@/data/seo';
-import { faqPageNode, webPageNode } from '@/lib/structured-data';
+import { faqPageNode, personId, webPageNode } from '@/lib/structured-data';
 import { getSiteSettings } from '@/lib/content';
+import { displayDate } from '@/utils/dates';
 import { buildMetadata } from '@/utils/metadata';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
-const SEO: Record<string, { title: string; description: string; h1: string; match: RegExp }> = {
+interface TechSeo {
+  title: string;
+  description: string;
+  h1: string;
+  /** Matched against FAQ questions to pick the ones about this technology. */
+  match: RegExp;
+  /** Overrides the default "<h1> pricing in Nepal" heading. */
+  pricingHeading?: string;
+  /** Other names people search for this service by, for the `Service` node. */
+  alternateName?: string[];
+}
+
+const SEO: Record<string, TechSeo> = {
+  /*
+   * Retargeted 2026-11-29 to lead with "Shopify Expert in Nepal" and the hiring
+   * queries ("hire", "freelancer", "website development") alongside "Shopify
+   * Developer in Nepal", which the H1, description and copy still carry.
+   */
   shopify: {
-    title: 'Shopify Developer in Nepal | Shopify Store Development Kathmandu',
+    title: 'Shopify Expert in Nepal | Hire a Shopify Developer in Kathmandu',
     description:
-      'Shopify developer in Nepal and Kathmandu. Custom Shopify stores with eSewa, Khalti and cash on delivery, SEO-ready collections and fast mobile pages.',
-    h1: 'Shopify Developer in Nepal',
+      'Hire a Shopify expert and freelance Shopify developer in Nepal. Shopify website and store development in Kathmandu with eSewa, Khalti, COD, SEO and fast pages.',
+    h1: 'Shopify Expert & Developer in Nepal',
     match: /shopify/i,
+    pricingHeading: 'Shopify website development cost in Nepal',
+    alternateName: [
+      'Shopify Expert in Nepal',
+      'Shopify Developer in Nepal',
+      'Shopify Developer in Kathmandu',
+      'Freelance Shopify Developer in Nepal',
+      'Shopify Ecommerce Developer',
+      'Shopify Website Development in Nepal',
+      'Shopify Store Development in Nepal',
+    ],
   },
+  // Retargeted 2026-11-29 the same way as Shopify above.
   woocommerce: {
-    title: 'WooCommerce Developer in Nepal | WooCommerce Store Development Kathmandu',
+    title: 'WooCommerce Expert in Nepal | Hire a WooCommerce Developer in Kathmandu',
     description:
-      'WooCommerce developer in Nepal and Kathmandu. eSewa, Khalti and Fonepay integration, custom checkout and delivery rules, fast hosting and SEO setup.',
-    h1: 'WooCommerce Developer in Nepal',
+      'Hire a WooCommerce expert and freelance WooCommerce developer in Nepal. WooCommerce store development in Kathmandu with eSewa, Khalti and Fonepay, fast hosting and SEO.',
+    h1: 'WooCommerce Expert & Developer in Nepal',
     match: /woocommerce/i,
+    pricingHeading: 'WooCommerce website development cost in Nepal',
+    alternateName: [
+      'WooCommerce Expert in Nepal',
+      'WooCommerce Developer in Nepal',
+      'WooCommerce Developer in Kathmandu',
+      'Freelance WooCommerce Developer in Nepal',
+      'WooCommerce Website Development in Nepal',
+      'WooCommerce Store Development in Nepal',
+      'WooCommerce eSewa and Khalti Integration',
+    ],
   },
   wordpress: {
-    title: 'WordPress Developer in Nepal | WordPress Website Development Kathmandu',
+    title: 'WordPress Expert in Nepal | Hire a WordPress Developer in Kathmandu',
     description:
-      'WordPress developer in Nepal and Kathmandu. Fast, SEO-ready business and content websites that your team can edit without a developer.',
-    h1: 'WordPress Developer in Nepal',
+      'Hire a WordPress expert and freelance WordPress developer in Nepal. Fast, SEO-ready WordPress website design and development in Kathmandu that your team can edit.',
+    h1: 'WordPress Expert & Developer in Nepal',
     match: /wordpress/i,
+    pricingHeading: 'WordPress website development cost in Nepal',
+    alternateName: [
+      'WordPress Expert in Nepal',
+      'WordPress Developer in Nepal',
+      'WordPress Developer in Kathmandu',
+      'Freelance WordPress Developer in Nepal',
+      'WordPress Website Development in Nepal',
+      'WordPress Website Design in Kathmandu',
+    ],
   },
   react: {
     title: 'React Developer in Nepal | React Web App Development Kathmandu',
@@ -110,7 +165,9 @@ export default async function TechnologyPage({ params }: PageProps) {
 
   const url = `${site.url}/technologies/${slug}`;
   const isWeb = block.group === 'web';
-  const faqs = (isWeb ? [...WEB_FAQS, ...WEB_KEYWORD_FAQS] : PLATFORM_FAQS).filter(
+  const faqs = (
+    isWeb ? [...WEB_FAQS, ...WEB_KEYWORD_FAQS] : [...PLATFORM_KEYWORD_FAQS, ...PLATFORM_FAQS]
+  ).filter(
     (faq) => seo.match.test(faq.question) || (isWeb && /cost|price/i.test(faq.question)),
   );
   const parent = isWeb
@@ -124,28 +181,60 @@ export default async function TechnologyPage({ params }: PageProps) {
   const answer = blurb
     ? `${profile.name} is ${blurb.place}. He sets up ${blurb.sets}. ${block.title} packages start at ${formatPrice(packages[0]?.npr ?? 0)} and advanced builds start from ${formatPrice(packages[packages.length - 1]?.npr ?? 0, true)}. Based in Kathmandu, he works with businesses across Nepal.`
     : undefined;
-  const pageNode = webPageNode({ url, name: seo.h1, aiAnswer: answer });
+  const serviceId = `${url}#service`;
+  const updated = displayDate(block.updatedAt);
+  const webPage = webPageNode({ url, name: seo.h1, aiAnswer: answer, mainEntityId: serviceId });
+  const pageNode = webPage
+    ? {
+        ...webPage,
+        description: seo.description,
+        ...(block.updatedAt ? { dateModified: block.updatedAt } : {}),
+      }
+    : undefined;
   const offers = packages.map((pack) => ({
     '@type': 'Offer',
     name: `${block.title}: ${pack.name}`,
     description: pack.included,
-    price: pack.npr,
-    priceCurrency: 'NPR',
     url,
+    // An open-ended tier ("NPR 250,000+") is a floor, not the price, so it is
+    // published as `minPrice` rather than stated as the actual cost.
+    ...(pack.open
+      ? {
+          priceSpecification: {
+            '@type': 'PriceSpecification',
+            priceCurrency: 'NPR',
+            minPrice: pack.npr,
+          },
+        }
+      : { price: pack.npr, priceCurrency: 'NPR' }),
   }));
   const serviceSchema = {
     '@type': 'Service',
-    '@id': `${url}#service`,
+    '@id': serviceId,
     name: seo.h1,
+    ...(seo.alternateName ? { alternateName: seo.alternateName } : {}),
+    description: seo.description,
     serviceType: block.title,
     url,
     areaServed: [
       { '@type': 'Country', name: 'Nepal' },
       { '@type': 'City', name: 'Kathmandu' },
     ],
-    provider: { '@type': 'Person', name: 'Dipendra Guragain' },
+    audience: { '@type': 'Audience', audienceType: block.detail.bestFor },
+    // By `@id`, so the provider resolves to the site-wide Person entity (with
+    // its sameAs profiles) instead of a second, unconnected Person.
+    provider: { '@id': personId },
     offers,
   };
+  const facts = block.facts?.length
+    ? [
+        ...block.facts,
+        ...(packages.length
+          ? [{ label: 'Starting price', value: `${formatPrice(packages[0].npr)}, fixed before the build starts` }]
+          : []),
+        ...(updated ? [{ label: 'Last updated', value: updated }] : []),
+      ]
+    : [];
 
   return (
     <article>
@@ -244,6 +333,68 @@ export default async function TechnologyPage({ params }: PageProps) {
               ) : null}
             </div>
           </div>
+
+          {facts.length ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="At a Glance" />
+              </div>
+              <div className="lg:col-span-8 lg:col-start-5">
+                <dl className="max-w-2xl divide-y divide-line rounded-card border border-line bg-surface">
+                  {facts.map((fact) => (
+                    <div
+                      key={fact.label}
+                      className="grid gap-1 px-4 py-3 sm:grid-cols-[8.5rem_1fr] sm:gap-4"
+                    >
+                      <dt className="text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-muted sm:pt-0.5">
+                        {fact.label}
+                      </dt>
+                      <dd className="text-sm leading-snug text-ink">{fact.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </div>
+          ) : null}
+
+          {block.hire ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="Why Hire Me" />
+              </div>
+              <div className="lg:col-span-8 lg:col-start-5">
+                <h2 className="max-w-2xl font-display text-h3">{block.hire.heading}</h2>
+                <p className="mt-5 max-w-2xl leading-relaxed text-muted">{block.hire.intro}</p>
+                <div className="mt-8 grid gap-3 sm:grid-cols-2">
+                  {block.hire.points.map((point) => (
+                    <div key={point.heading} className="rounded-card border border-line bg-surface p-5">
+                      <h3 className="font-display text-base font-semibold text-ink">{point.heading}</h3>
+                      <p className="mt-2 text-[0.8125rem] leading-relaxed text-muted">{point.text}</p>
+                    </div>
+                  ))}
+                </div>
+                {block.hire.related.length ? (
+                  <>
+                    <p className="mt-8 text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-muted">
+                      Related reading
+                    </p>
+                    <ul className="mt-3 flex flex-col gap-2">
+                      {block.hire.related.map((link) => (
+                        <li key={link.href}>
+                          <Link
+                            href={link.href}
+                            className="text-sm font-semibold text-ink underline decoration-line underline-offset-4 transition-colors hover:text-accent"
+                          >
+                            {link.label} →
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                ) : null}
+              </div>
+            </div>
+          ) : null}
 
           {integrations ? (
             <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
@@ -353,7 +504,9 @@ export default async function TechnologyPage({ params }: PageProps) {
               <SectionLabel label="Pricing" />
             </div>
             <div className="lg:col-span-8 lg:col-start-5">
-              <h2 className="font-display text-h3">{seo.h1.replace(' in Nepal', '')} pricing in Nepal</h2>
+              <h2 className="font-display text-h3">
+                {seo.pricingHeading ?? `${seo.h1.replace(' in Nepal', '')} pricing in Nepal`}
+              </h2>
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
                 {packages.map((pack) => (
                   <div key={pack.name} className="rounded-card border border-line bg-surface p-4">

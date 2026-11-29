@@ -600,17 +600,13 @@ export const serviceKeywords: Record<string, string[]> = {
     'Generative Engine Optimization Services in Nepal',
     'ChatGPT SEO Expert in Nepal',
   ],
+  // The per-platform terms ("<Platform> Developer/Expert in Nepal", "<Platform>
+  // Website Development") moved to /technologies/shopify, /woocommerce and
+  // /wordpress on 2026-11-29 so the hub stops competing with those pages for
+  // them. See PLATFORM_TITLE.
   'shopify-woocommerce-wordpress': [
-    'Shopify Developer in Nepal',
-    'Shopify Developer in Kathmandu',
-    'Shopify Expert in Nepal',
-    'Shopify Website Development in Kathmandu',
-    'WooCommerce Developer in Nepal',
-    'WooCommerce Developer in Kathmandu',
-    'WordPress Developer in Nepal',
-    'WordPress Developer in Kathmandu',
-    'WordPress Website Development in Nepal',
-    'Ecommerce Shopify Developer in Nepal',
+    'Shopify, WooCommerce & WordPress Development in Nepal',
+    'Ecommerce Platform Developer in Kathmandu',
   ],
   'cro-website-optimisation': [
     'CRO & Website Optimisation',

@@ -19,14 +19,73 @@ export interface PlatformBlock {
     /** What the client needs to supply before the build can start. */
     requirements: string[];
   };
+  /**
+   * ISO date the technology page copy last changed. Drives the sitemap
+   * `lastmod`, the page's `dateModified` and the visible "Last updated" line,
+   * so all three report the same edit. Left unset when nobody has dated it.
+   */
+  updatedAt?: string;
+  /** Longer line for `/llms.txt`, where the card summary is too short to stand alone. */
+  llmSummary?: string;
+  /** Short facts rendered as a definition list on the technology page. */
+  facts?: Array<{ label: string; value: string }>;
+  /**
+   * A section on the technology page only (the hub renders just the card), for
+   * the hiring-intent searches the platform overview does not answer.
+   */
+  hire?: {
+    heading: string;
+    intro: string;
+    points: Array<{ heading: string; text: string }>;
+    related: Array<{ label: string; href: string }>;
+  };
 }
 
 export const platformBlocks: PlatformBlock[] = [
   {
     id: 'shopify',
-    eyebrow: 'Shopify developer in Nepal',
-    title: 'Shopify Store Development',
+    eyebrow: 'Shopify expert in Nepal',
+    title: 'Shopify Store & Website Development',
     summary: 'A hosted store that is quick to launch and easy to run.',
+    updatedAt: '2026-11-29',
+    llmSummary:
+      'Dipendra Guragain is a Shopify expert and freelance Shopify developer in Kathmandu, Nepal. He handles Shopify store and website development, redesigns and migrations, checkout with cash on delivery, bank transfer and local wallets, SEO-ready collections, and GA4 and Meta Pixel tracking.',
+    facts: [
+      { label: 'Who', value: 'Dipendra Guragain, freelance Shopify expert and developer' },
+      { label: 'Based in', value: 'Kathmandu, Nepal. Works with stores anywhere in Nepal and remotely' },
+      { label: 'Builds', value: 'New Shopify stores, redesigns, migrations and custom Liquid sections' },
+      { label: 'Payments', value: 'Cash on delivery, bank transfer, and eSewa or Khalti through apps or a custom flow' },
+      { label: 'Included', value: 'SEO-ready collections, metadata and schema, GA4 and Meta Pixel, app and speed review' },
+    ],
+    hire: {
+      heading: 'Hire a Shopify expert in Nepal',
+      intro:
+        'Most Shopify stores in Nepal do not need an agency. They need one Shopify expert who knows the platform, plans checkout around local payments and stays reachable after launch. That is the work I do from Kathmandu, for brands across Nepal and for international stores working remotely.',
+      points: [
+        {
+          heading: 'Shopify website development',
+          text: 'A Shopify website is more than a theme with products added. As your Shopify website developer I plan the pages, menus and collections around what your customers search for, build mobile-first product and collection templates, and write the shipping, returns and contact pages Nepali buyers check before they order.',
+        },
+        {
+          heading: 'Shopify store development and migration',
+          text: 'New stores are built on a development store you review before launch. Existing stores can be redesigned or rebuilt, and products, customers and redirects can be moved from WooCommerce, another platform or Instagram and Facebook selling without losing the URLs that already rank.',
+        },
+        {
+          heading: 'A Shopify freelancer, not an agency',
+          text: 'As a freelance Shopify developer in Nepal I work with you directly: the person you brief is the person who builds the store. Scope and price are fixed before work starts, and after launch you get a short support window, with monthly maintenance if you want it.',
+        },
+        {
+          heading: 'A Shopify ecommerce developer who also does growth',
+          text: 'I also run ecommerce SEO, Google Ads and Meta Ads, so the store is built to be marketed from day one: GA4 and Meta Pixel events are tested with a real order, collections are structured for search, and product pages are written to convert on a phone.',
+        },
+      ],
+      related: [
+        { label: 'Shopify vs WooCommerce vs a custom store in Nepal', href: '/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal' },
+        { label: 'Ecommerce developer vs agency vs freelancer in Nepal', href: '/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal' },
+        { label: 'Ecommerce SEO checklist for Nepal', href: '/blog/ecommerce-seo-checklist-nepal' },
+        { label: 'Nano Store ecommerce SEO case study', href: '/work/nano-store-ecommerce-seo' },
+      ],
+    },
     highlights: [
       'Custom or tuned Shopify theme',
       'eSewa, Khalti and COD alongside cards',
@@ -34,7 +93,8 @@ export const platformBlocks: PlatformBlock[] = [
     ],
     linkLabel: 'Hire a Shopify developer in Kathmandu',
     detail: {
-      heading: 'Shopify developer in Nepal and Kathmandu',
+      heading:
+        'Freelance Shopify developer in Kathmandu, building Shopify stores and websites for brands across Nepal with local payments, SEO and tracking set up properly.',
       paragraphs: [
         'Shopify takes hosting, security, uptime and platform updates off your plate, which is why it suits first stores and small teams. You spend your time on products and orders, not on keeping software running.',
         'The catch in Nepal is payments. Shopify Payments is not offered here, so checkout needs to be planned around cash on delivery, bank transfer and the local wallet options available through apps or a custom flow. I settle that with you before design starts, so nothing surprises you at launch.',
@@ -71,9 +131,48 @@ export const platformBlocks: PlatformBlock[] = [
   },
   {
     id: 'woocommerce',
-    eyebrow: 'WooCommerce developer in Nepal',
-    title: 'WooCommerce Development',
+    eyebrow: 'WooCommerce expert in Nepal',
+    title: 'WooCommerce Store & Website Development',
     summary: 'A store you fully own, shaped around local checkout.',
+    updatedAt: '2026-11-29',
+    llmSummary:
+      'Dipendra Guragain is a WooCommerce expert and freelance WooCommerce developer in Kathmandu, Nepal. He builds WooCommerce stores with eSewa, Khalti and Fonepay connected directly, custom checkout and delivery rules, hosting and speed work, security and backups, and SEO-ready categories.',
+    facts: [
+      { label: 'Who', value: 'Dipendra Guragain, freelance WooCommerce expert and developer' },
+      { label: 'Based in', value: 'Kathmandu, Nepal. Works with stores anywhere in Nepal and remotely' },
+      { label: 'Builds', value: 'New WooCommerce stores, redesigns, migrations and custom checkout logic' },
+      { label: 'Payments', value: 'eSewa, Khalti and Fonepay connected directly, plus bank transfer and cash on delivery' },
+      { label: 'Included', value: 'Hosting and caching, plugin audit, security and backups, SEO-ready categories, GA4 and Meta Pixel' },
+    ],
+    hire: {
+      heading: 'Hire a WooCommerce expert in Nepal',
+      intro:
+        'WooCommerce gives you more control than any other store platform, and more ways for things to go wrong: slow hosting, plugin conflicts and payment plugins that break after an update. A WooCommerce expert plans for those at the start. That is the work I do from Kathmandu, for stores across Nepal and for international brands working remotely.',
+      points: [
+        {
+          heading: 'WooCommerce website development',
+          text: 'As your WooCommerce website developer I plan the categories, product types and pages around how your customers search and buy, then build a theme that stays fast on mid-range phones. Variable products, bundles and bulk imports are set up so a large catalogue stays easy to manage.',
+        },
+        {
+          heading: 'eSewa, Khalti and Fonepay integration',
+          text: 'Local wallets are connected directly and tested end to end with real orders, alongside bank transfer and cash on delivery. Rules for delivery by district, minimum orders, wholesale prices or deposit payments are written to match how you actually sell.',
+        },
+        {
+          heading: 'Hosting, speed and maintenance',
+          text: 'A WooCommerce store is only as fast as its hosting and plugin list. I set it up on solid hosting with caching, image handling and only the plugins it needs, then keep it updated, backed up and secure on a monthly plan if you want one person to call.',
+        },
+        {
+          heading: 'A WooCommerce freelancer who also does growth',
+          text: 'As a freelance WooCommerce developer in Nepal I work with you directly, with scope and price fixed before work starts. Because I also run ecommerce SEO, Google Ads and Meta Ads, categories are structured for search and GA4 and Meta Pixel events are tested with a real order before launch.',
+        },
+      ],
+      related: [
+        { label: 'eSewa and Khalti payment integration for websites in Nepal', href: '/blog/esewa-khalti-payment-integration-guide' },
+        { label: 'Shopify vs WooCommerce vs a custom store in Nepal', href: '/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal' },
+        { label: 'How to start an online store in Nepal', href: '/blog/how-to-start-online-store-nepal' },
+        { label: 'Ecommerce developer vs agency vs freelancer in Nepal', href: '/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal' },
+      ],
+    },
     highlights: [
       'Direct eSewa, Khalti and Fonepay setup',
       'Custom checkout, pricing and delivery rules',
@@ -81,7 +180,8 @@ export const platformBlocks: PlatformBlock[] = [
     ],
     linkLabel: 'Hire a WooCommerce developer in Kathmandu',
     detail: {
-      heading: 'WooCommerce developer in Nepal and Kathmandu',
+      heading:
+        'Freelance WooCommerce developer in Kathmandu, handling WooCommerce store development for brands across Nepal with eSewa, Khalti and Fonepay checkout, fast hosting and SEO set up properly.',
       paragraphs: [
         'WooCommerce is a plugin that turns a WordPress site into a store. You own the code, the data and the hosting, which gives the most freedom of any platform and is the main reason Nepali merchants pick it.',
         'That freedom matters most at checkout. Local gateways such as eSewa, Khalti and Fonepay can be connected directly, and rules for delivery by district, minimum orders, wholesale prices or deposit payments can be written to match how you actually sell.',
@@ -117,9 +217,48 @@ export const platformBlocks: PlatformBlock[] = [
   },
   {
     id: 'wordpress',
-    eyebrow: 'WordPress developer in Nepal',
-    title: 'WordPress Development',
+    eyebrow: 'WordPress expert in Nepal',
+    title: 'WordPress Website Design & Development',
     summary: 'Business and content sites your team can edit themselves.',
+    updatedAt: '2026-11-29',
+    llmSummary:
+      'Dipendra Guragain is a WordPress expert and freelance WordPress developer in Kathmandu, Nepal. He designs and builds fast WordPress websites for businesses, clinics, schools and publishers, with custom themes staff can edit, service and location pages, blogs, lead forms, Core Web Vitals fixes and redesigns that keep existing rankings.',
+    facts: [
+      { label: 'Who', value: 'Dipendra Guragain, freelance WordPress expert and developer' },
+      { label: 'Based in', value: 'Kathmandu, Nepal. Works with businesses anywhere in Nepal and remotely' },
+      { label: 'Builds', value: 'Business websites, service and landing pages, blogs, redesigns and migrations' },
+      { label: 'Editing', value: 'Custom theme with sections your team can edit without breaking the layout' },
+      { label: 'Included', value: 'SEO-ready page structure and schema, contact forms, WhatsApp buttons, GA4 and Meta Pixel, speed work' },
+    ],
+    hire: {
+      heading: 'Hire a WordPress expert in Nepal',
+      intro:
+        'A WordPress site is easy to start and easy to slow down. A WordPress expert keeps it lean, structured for search and simple for your team to edit, so it does not need rebuilding a year later. That is the work I do from Kathmandu, for businesses across Nepal and for international clients working remotely.',
+      points: [
+        {
+          heading: 'WordPress website design and development',
+          text: 'As your WordPress website developer I design the site around your brand and the searches you want to appear for, then build it on a purpose-made theme or a trimmed builder setup, with optimised images and only the plugins that do a real job.',
+        },
+        {
+          heading: 'Business, service and landing pages',
+          text: 'Company sites, clinics, schools, agencies and publishers get service, about, location and landing pages planned around real searches, plus contact forms and WhatsApp buttons with conversion tracking that reports real enquiries.',
+        },
+        {
+          heading: 'Speed fixes, redesigns and migration',
+          text: 'Slow WordPress sites usually carry a heavy theme and a long plugin list. I fix Core Web Vitals on mobile, or rebuild an old site while keeping its URLs and redirects, so the rankings it already has are not lost.',
+        },
+        {
+          heading: 'A WordPress freelancer, not an agency',
+          text: 'As a freelance WordPress developer in Nepal I work with you directly, with scope and price fixed before work starts. Because I also do SEO, the site launches with proper headings, schema and tracking, and a short walkthrough so your team can edit it with confidence.',
+        },
+      ],
+      related: [
+        { label: 'Fix these technical SEO foundations first', href: '/blog/technical-seo-foundations' },
+        { label: 'Hotel website and SEO in Nepal: more direct bookings', href: '/blog/hotel-website-direct-bookings-nepal' },
+        { label: 'Web development services in Nepal', href: '/services/web-development' },
+        { label: 'Local SEO services in Nepal', href: '/services/local-seo' },
+      ],
+    },
     highlights: [
       'Custom theme with editable sections',
       'Service pages, blog and landing pages',
@@ -127,7 +266,8 @@ export const platformBlocks: PlatformBlock[] = [
     ],
     linkLabel: 'Hire a WordPress developer in Kathmandu',
     detail: {
-      heading: 'WordPress developer in Nepal and Kathmandu',
+      heading:
+        'Freelance WordPress developer in Kathmandu, building fast, SEO-ready WordPress websites for businesses across Nepal that your team can edit without a developer.',
       paragraphs: [
         'WordPress powers a large share of the web and remains the most practical choice when the site is about your business rather than a shopping cart: company sites, clinics, schools, agencies, publishers and lead-generation pages.',
         'Many WordPress sites in Nepal are slow because they carry a heavy theme and a long plugin list. I build lean: a purpose-made theme or a trimmed builder setup, optimised images, and only the plugins that do a real job.',

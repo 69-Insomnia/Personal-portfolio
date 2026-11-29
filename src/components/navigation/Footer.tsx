@@ -49,6 +49,13 @@ function listServiceName(title: string): string {
   return title.replace(/ in (Kathmandu|Nepal)$/, '').replace(/ Services$/, '');
 }
 
+/** Technology pages listed under the services, by the role people search for. */
+const PLATFORM_LINKS = [
+  { href: '/technologies/shopify', label: 'Shopify Expert' },
+  { href: '/technologies/woocommerce', label: 'WooCommerce Expert' },
+  { href: '/technologies/wordpress', label: 'WordPress Expert' },
+];
+
 export function Footer({ services }: FooterProps) {
   // Server component, so this is resolved at render time on the server — no
   // hydration mismatch, and it stops going stale the way a literal did.
@@ -205,6 +212,20 @@ export function Footer({ services }: FooterProps) {
                         className="-mx-2 block rounded-control px-2 py-2.5 md:py-1.5 text-[15px] text-muted transition-colors duration-200 hover:bg-subtle hover:text-accent"
                       >
                         {service.shortName ?? listServiceName(service.title)}
+                      </Link>
+                    </li>
+                  ))}
+                  {/* The ecommerce technology pages, linked site-wide: their
+                      hiring queries ("Shopify expert in Nepal") are the most
+                      commercial of the seven technology pages. */}
+                  {PLATFORM_LINKS.map((platform) => (
+                    <li key={platform.href}>
+                      <Link
+                        href={platform.href}
+                        title={`${platform.label} in ${profile.location}`}
+                        className="-mx-2 block rounded-control px-2 py-2.5 md:py-1.5 text-[15px] text-muted transition-colors duration-200 hover:bg-subtle hover:text-accent"
+                      >
+                        {platform.label}
                       </Link>
                     </li>
                   ))}

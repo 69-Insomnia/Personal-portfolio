@@ -9,10 +9,18 @@
 
 export const PLATFORM_SLUG = 'shopify-woocommerce-wordpress';
 
+/*
+ * Retargeted 2026-11-29 from "Shopify Developer in Nepal | WooCommerce &
+ * WordPress Developer Kathmandu": those were the exact head terms of the
+ * /technologies/shopify, /woocommerce and /wordpress pages, so the hub competed
+ * with all three. "Development" rather than "Developer" keeps it off the exact
+ * "<platform> Developer in Nepal" phrases; the hub targets the three-platform
+ * comparison intent and links down to each technology page.
+ */
 export const PLATFORM_TITLE =
-  'Shopify Developer in Nepal | WooCommerce & WordPress Developer Kathmandu';
+  'Shopify, WooCommerce & WordPress Development in Nepal | Kathmandu';
 export const PLATFORM_DESCRIPTION =
-  'Shopify developer in Nepal and Kathmandu, also building WooCommerce and WordPress sites. Local payments (eSewa, Khalti, COD), SEO-ready structure and fast mobile pages.';
+  'Shopify, WooCommerce and WordPress development in Nepal. Compare the three platforms, their prices and local payments (eSewa, Khalti, COD), then choose the right build.';
 
 import { platformBlocks as ecommerceBlocks } from './platform-blocks';
 import { webBlocks } from './platform-blocks-web';
@@ -90,6 +98,89 @@ export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
     question: 'What do you need from me to start a Shopify, WooCommerce or WordPress project?',
     answer:
       'Your logo and brand colours, product or page content, domain and hosting details (or my recommendation), the payment and delivery methods you want, and one person to approve designs. Each technology page lists the exact items.',
+  },
+];
+
+/**
+ * Keyword-variant questions for the ecommerce technology pages only (the hub
+ * does not render these), matched to a page by its name like `WEB_KEYWORD_FAQS`.
+ * Keep the platform name in the question: it is what the filter matches on.
+ */
+export const PLATFORM_KEYWORD_FAQS: Array<{ question: string; answer: string }> = [
+  {
+    question: 'Who is a Shopify expert in Nepal?',
+    answer:
+      'I am Dipendra Guragain, a Shopify expert and Shopify developer in Nepal, based in Kathmandu. I build and customise Shopify stores, plan checkout around cash on delivery, bank transfer and local wallets, structure collections for Google and AI search, and set up GA4 and Meta Pixel tracking that is tested with a real order.',
+  },
+  {
+    question: 'Can I hire a freelance Shopify developer in Nepal?',
+    answer:
+      'Yes. I work as a Shopify freelancer in Nepal, so you deal with the person building your store rather than an account manager. Scope and price are fixed before work starts, builds start at NPR 40,000, and you review everything on a development store before launch.',
+  },
+  {
+    question: 'What is the difference between a Shopify expert and a Shopify developer?',
+    answer:
+      'The terms overlap. A Shopify developer builds the store: theme code, Liquid sections, apps and integrations. A Shopify expert also advises on the decisions around it, such as which plan and apps to use, how to structure the catalogue and how the store will be found and marketed. I do both, so the advice and the build come from the same person.',
+  },
+  {
+    question: 'What does Shopify website development include?',
+    answer:
+      'Theme setup or a custom theme, product and collection templates, navigation, policy and contact pages, payment and delivery setup, SEO basics (clean URLs, metadata and schema), GA4 and Meta Pixel tracking, and a test order before launch. Larger builds add custom Liquid sections, migrations and integrations.',
+  },
+  {
+    question: 'Do you work with Shopify store owners outside Kathmandu?',
+    answer:
+      'Yes. I am based in Kathmandu and can work with store owners anywhere in Nepal, whether in Pokhara, Chitwan, Butwal or Biratnagar, over WhatsApp, calls and screen sharing. International brands can hire me remotely in the same way.',
+  },
+  {
+    question: 'Who is a WooCommerce expert in Nepal?',
+    answer:
+      'I am Dipendra Guragain, a WooCommerce expert and WooCommerce developer in Nepal, based in Kathmandu. I build and fix WooCommerce stores, connect eSewa, Khalti and Fonepay directly, write custom checkout and delivery rules, and set up hosting, caching, backups and tracking that is tested with a real order.',
+  },
+  {
+    question: 'Can I hire a freelance WooCommerce developer in Nepal?',
+    answer:
+      'Yes. I work as a WooCommerce freelancer in Nepal, so you deal with the person building your store rather than an account manager. Scope and price are fixed before work starts, builds start at NPR 40,000, and you review everything on a staging copy before launch.',
+  },
+  {
+    question: 'Can WooCommerce accept eSewa, Khalti and Fonepay in Nepal?',
+    answer:
+      'Yes. eSewa, Khalti and Fonepay can be connected to WooCommerce directly, through existing plugins or a custom plugin when the available ones are out of date, alongside bank transfer and cash on delivery. You need a merchant account with each provider, and I test every method with a real order before launch.',
+  },
+  {
+    question: 'What does WooCommerce website development include?',
+    answer:
+      'Hosting setup or a review of your current hosting, a fast theme, product and category structure, eSewa, Khalti, Fonepay, bank transfer and cash on delivery, delivery rules, SEO basics (clean URLs, metadata and schema), GA4 and Meta Pixel tracking, security and backups, and a test order with each payment method before launch.',
+  },
+  {
+    question: 'Who looks after hosting, updates and backups for a WooCommerce store?',
+    answer:
+      'WooCommerce is self-hosted, so that is your responsibility or that of someone you hire. I set up hosting, caching, security and scheduled backups at launch, and can keep the store updated and backed up on a monthly maintenance plan from NPR 8,000 a month.',
+  },
+  {
+    question: 'Who is a WordPress expert in Nepal?',
+    answer:
+      'I am Dipendra Guragain, a WordPress expert and WordPress developer in Nepal, based in Kathmandu. I design and build fast WordPress websites for businesses, clinics, schools and publishers, with custom themes your team can edit, pages planned around real searches, and SEO, speed and tracking set up before launch.',
+  },
+  {
+    question: 'Can I hire a freelance WordPress developer in Nepal?',
+    answer:
+      'Yes. I work as a WordPress freelancer in Nepal, so you deal with the person building your site rather than an account manager. Scope and price are fixed before work starts, websites start at NPR 40,000, and you review the site on a private staging copy before launch.',
+  },
+  {
+    question: 'What does WordPress website development include?',
+    answer:
+      'A custom or trimmed theme with editable sections, service, about, location and landing pages, a blog, contact forms and WhatsApp buttons, SEO basics (heading structure, metadata and schema), GA4 and Meta Pixel tracking, speed work for mobile, and a short walkthrough so your team can edit the site.',
+  },
+  {
+    question: 'Can you redesign my WordPress website without losing Google rankings?',
+    answer:
+      'Yes. I rebuild the site on a private staging copy, keep the URLs that already rank or redirect each old URL to its new page, and carry over titles and metadata, so the rankings the site already has are not lost to the redesign.',
+  },
+  {
+    question: 'Is WordPress a good choice for a business website in Nepal?',
+    answer:
+      'Yes, when the site is about your business rather than a shopping cart: company sites, clinics, schools, agencies and publishers. Staff can update it themselves, and it ranks well when it is built lean. For a large catalogue with complex checkout, a dedicated store platform fits better.',
   },
 ];
 

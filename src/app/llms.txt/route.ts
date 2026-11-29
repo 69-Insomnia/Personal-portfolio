@@ -3,6 +3,7 @@ import { profile } from '@/data/profile';
 import { site } from '@/data/seo';
 import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/content';
 import { techBlocks } from '@/data/platform-services';
+import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 
 /**
  * `/llms.txt` — a plain-text summary of the site for language models.
@@ -127,7 +128,13 @@ ${services.map((s) => `- [${s.title}](${abs(`/services/${s.slug}`)}): ${summary(
 
 ## Technology pages
 
-${techBlocks.map((t) => `- [${t.eyebrow}](${abs(`/technologies/${t.id}`)}): ${t.summary}`).join('\n')}
+${techBlocks
+  .map((t) => {
+    const from = PACKAGES_BY_PLATFORM[t.id]?.[0]?.npr;
+    const price = from ? ` Packages from ${formatPrice(from)}.` : '';
+    return `- [${t.eyebrow}](${abs(`/technologies/${t.id}`)}): ${t.llmSummary ?? t.summary}${price}`;
+  })
+  .join('\n')}
 
 ## Service comparison
 

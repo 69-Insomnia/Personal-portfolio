@@ -67,15 +67,15 @@ export const ABOUT_SHORT =
 /** Short third-person blurb shown under the main call to action. */
 export const PLATFORM_BLURB: Record<string, { place: string; sets: string }> = {
   shopify: {
-    place: 'a Shopify developer in Kathmandu, Nepal',
+    place: 'a Shopify expert and Shopify developer in Kathmandu, Nepal',
     sets: 'eSewa, Khalti, cash on delivery and bank transfer, plus delivery rates, GA4 and Meta Pixel tracking and SEO-ready collections',
   },
   woocommerce: {
-    place: 'a WooCommerce developer in Kathmandu, Nepal',
+    place: 'a WooCommerce expert and WooCommerce developer in Kathmandu, Nepal',
     sets: 'eSewa, Khalti, Fonepay, cash on delivery and bank transfer, plus delivery rules, GA4 and Meta Pixel tracking and SEO-ready categories',
   },
   wordpress: {
-    place: 'a WordPress developer in Kathmandu, Nepal',
+    place: 'a WordPress expert and WordPress developer in Kathmandu, Nepal',
     sets: 'contact forms, WhatsApp buttons, GA4 and Meta Pixel tracking, speed fixes and SEO-ready pages',
   },
 };

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { techBlocks } from '@/data/platform-services';
 import { site } from '@/data/seo';
 import { staticPages } from '@/data/static-pages';
 import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/content';
@@ -179,8 +180,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     }));
 
-  const technologyRoutes = ['shopify', 'woocommerce', 'wordpress', 'react', 'nextjs', 'nodejs', 'laravel'].map((slug) => ({
-    url: `${site.url}/technologies/${slug}`,
+  // From the same list the technology route renders, so a new platform page
+  // cannot be missing here, and dated only where its copy carries a real date.
+  const technologyRoutes = techBlocks.map((block) => ({
+    url: `${site.url}/technologies/${block.id}`,
+    ...stamped(block.updatedAt),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));
