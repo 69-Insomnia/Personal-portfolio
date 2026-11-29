@@ -65,7 +65,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
   'google-ads': {
     ...EMPTY,
     projects: ['drillthru'],
-    posts: ['ecommerce-one-system'],
+    posts: ['google-ads-vs-meta-ads-nepal', 'ecommerce-one-system'],
   },
   'ecommerce-growth': {
     ...EMPTY,

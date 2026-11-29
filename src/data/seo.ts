@@ -569,12 +569,15 @@ export const serviceKeywords: Record<string, string[]> = {
     'Digital Marketing Freelancer in Kathmandu',
   ],
   'google-ads': [
-    'Google Ads & Meta Ads',
     'Google Ads Expert in Nepal',
     'Google Ads Expert in Kathmandu',
     'Google Ads Specialist in Nepal',
     'Google Ads Specialist in Kathmandu',
     'Google Ads Management Services in Nepal',
+    'Google Ads Agency in Kathmandu',
+    'Google Ads Consultant in Nepal',
+    'Google Shopping Ads Expert in Nepal',
+    'PPC Expert in Nepal',
   ],
   'meta-ads': [
     'Google Ads & Meta Ads',

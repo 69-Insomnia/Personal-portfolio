@@ -398,10 +398,23 @@ const serviceOrder: UnnumberedService[] = [
     slug: 'google-ads',
     title: 'Google Ads Management',
     seoTitle: 'Google Ads Expert in Nepal | Ads Management Kathmandu',
-    shortDescription: 'Search, Display, YouTube and remarketing campaigns for businesses that want qualified buyers ready to purchase.',
+    shortDescription: 'Google Ads expert in Kathmandu, Nepal: Search, Shopping, Performance Max, YouTube and remarketing campaigns measured on enquiries and sales, not clicks.',
     description:
-      "I run Google Ads, and the difference between it and most other channels is intent: the person is already searching for the thing, so most of the work is about not wasting the click. That means tight accounts rather than broad ones, keywords matched to what the landing page actually delivers, and negative keyword lists that get maintained rather than set once and forgotten. I run Search, Display, YouTube and remarketing campaigns, and I would rather spend a week getting conversion tracking right than a month optimising against numbers I do not trust. For a business in Nepal, Search carries most of the value, because it catches demand that already exists. Display and YouTube do a different job, which is keeping a brand in view while someone decides.",
+      "I am Dipendra Guragain, a Google Ads expert in Nepal based in Kathmandu. I plan, build and manage Google Ads campaigns for businesses and online stores that want enquiries and sales from people who are already searching for what they sell. The work covers Search, Shopping and Performance Max for ecommerce, YouTube and Display, and remarketing, with conversion tracking set up and verified in Google Ads and GA4 before any optimisation starts. Accounts are kept tight: keywords matched to what each landing page delivers, maintained negative keyword lists, ad copy tested against real search terms, and budgets moved towards the campaigns that produce enquiries or purchases. For businesses in Nepal, campaigns also cover Romanized Nepali searches that English-only accounts miss. You get one person who sets up, manages and reports on the account, and a monthly report on cost per enquiry or sale and return on ad spend. Ad spend is paid directly to Google.",
     body: [
+      {
+        heading: 'What does a Google Ads expert in Kathmandu do?',
+        paragraphs: [
+          'A Google Ads expert sets up and manages the campaigns that put a business in front of people searching on Google and YouTube, and makes sure each click has the best chance of becoming an enquiry or a sale. That means keyword research, account structure, ad copy, bidding strategy, landing page recommendations, conversion tracking and regular optimisation based on real search terms rather than guesses.',
+          'For a business in Kathmandu or anywhere in Nepal, the job also includes local details: targeting the right cities and radius, writing ads that mention cash on delivery, eSewa or Khalti where relevant, sending calls and WhatsApp clicks to the right place, and tracking them as conversions.',
+        ],
+      },
+      {
+        heading: 'Do you run Google Shopping and Performance Max for online stores?',
+        paragraphs: [
+          'Yes. For ecommerce stores I connect the product catalogue to Google Merchant Center, fix feed errors and disapprovals, and run Shopping or Performance Max campaigns split by margin and best sellers so budget goes to the products that make money. Search campaigns then cover brand and high-intent product queries.',
+        ],
+      },
       {
         heading: 'What does Google Ads management do differently?',
         paragraphs: [
