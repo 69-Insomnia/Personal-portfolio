@@ -447,7 +447,7 @@ const serviceOrder: UnnumberedService[] = [
     ],
     timeline: 'Setup in 1–2 weeks',
     bestFor: 'A business whose customers are already searching for it',
-    fromNpr: 25000,
+    fromNpr: 15000,
     icon: 'chart',
   },
   {
