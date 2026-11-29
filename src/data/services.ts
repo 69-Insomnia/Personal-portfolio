@@ -404,7 +404,7 @@ const serviceOrder: UnnumberedService[] = [
     ],
     timeline: 'Setup in 1–2 weeks',
     bestFor: 'A store or lead-generation business already on Instagram and Facebook',
-    fromNpr: 25000,
+    fromNpr: 15000,
     icon: 'target',
   },
   {
