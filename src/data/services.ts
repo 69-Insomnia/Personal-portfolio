@@ -353,12 +353,25 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'meta-ads',
     title: 'Meta Ads Management',
-    seoTitle: 'Facebook & Meta Ads Expert in Nepal | Kathmandu',
+    seoTitle: 'Meta Ads Expert in Nepal | Facebook Ads Expert Kathmandu',
     shortDescription:
-      'Facebook and Instagram campaigns built around audiences, creative testing and real tracking.',
+      'Meta Ads expert in Kathmandu, Nepal: Facebook and Instagram ad campaigns for leads, WhatsApp chats and online sales, with Pixel and Conversions API tracking.',
     description:
-      "I run Facebook and Instagram campaigns. The work is ordered deliberately: audience structure first, then creative testing, then tracking. Most accounts I look at have the third one wrong, and that is the expensive one. If a purchase event fires twice, or never fires on mobile, every decision after it is made against a number that is wrong, so the budget goes where the reporting says rather than where the customers are. I set up the pixel and events properly before scaling anything, then test creative in disciplined batches instead of guessing at it. Lead generation and ecommerce campaigns are most of what I run, and reporting stays on conversions rather than impressions, because impressions have never paid anyone's invoices.",
+      "I am Dipendra Guragain, a Meta Ads expert in Nepal based in Kathmandu. I plan, build and manage Facebook and Instagram ad campaigns for businesses and online stores that want leads, WhatsApp and Messenger enquiries, or online sales, not just likes and reach. The work runs in a deliberate order: conversion tracking first, with the Meta Pixel and Conversions API set up and checked so purchases and leads are counted once and correctly; then audience structure suited to the smaller audiences in Nepal; then creative testing in disciplined batches of images, videos and Reels. Campaigns include lead forms, click-to-WhatsApp ads, catalogue and Advantage+ shopping campaigns for ecommerce, and retargeting of people who visited or engaged. You work directly with the person running the account, and every month you get a report on cost per lead or purchase and return on ad spend. Ad spend is paid directly to Meta.",
     body: [
+      {
+        heading: 'What does a Meta Ads expert in Nepal do?',
+        paragraphs: [
+          'A Meta Ads expert sets up and manages paid campaigns on Facebook, Instagram, Messenger and WhatsApp so a business reaches the right people and turns that attention into leads or sales. That covers campaign objectives, audiences, ad creative and copy, budgets, Pixel and Conversions API tracking, landing pages or lead forms, and the weekly optimisation that keeps cost per result falling.',
+          'In Nepal, much of the buying journey happens in chat. Click-to-WhatsApp and Messenger campaigns, fast replies and tracking which chats become orders matter as much as the ad itself, so I set those up as part of the campaign rather than leaving them to chance.',
+        ],
+      },
+      {
+        heading: 'Do you run Facebook and Instagram ads for online stores?',
+        paragraphs: [
+          'Yes. For ecommerce I connect the product catalogue from Shopify or WooCommerce, set up purchase tracking with the Pixel and Conversions API, and run Advantage+ shopping, catalogue retargeting and prospecting campaigns. Cash on delivery orders are tracked so the reported return on ad spend reflects real, confirmed sales as closely as the store data allows.',
+        ],
+      },
       {
         heading: 'What does Meta Ads management actually cover?',
         paragraphs: [

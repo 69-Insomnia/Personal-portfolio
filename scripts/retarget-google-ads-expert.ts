@@ -66,7 +66,9 @@ async function main() {
     const kept = (cur.rows[0].faqs ?? []).filter(
       (f: { question: string }) => !/^Are you a Google Ads expert/i.test(f.question),
     );
-    const faqs = [...NEW_FAQS, ...kept];
+    // Idempotent: never keep an earlier copy of one of the new questions.
+    const newQs = new Set(NEW_FAQS.map((f) => f.question));
+    const faqs = [...NEW_FAQS, ...kept.filter((f: { question: string }) => !newQs.has(f.question))];
 
     const a = await client.query(
       `update services set short_description=$2, description=$3, body=$4, updated_at=now() where slug=$1`,

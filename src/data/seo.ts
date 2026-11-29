@@ -580,12 +580,15 @@ export const serviceKeywords: Record<string, string[]> = {
     'PPC Expert in Nepal',
   ],
   'meta-ads': [
-    'Google Ads & Meta Ads',
+    'Meta Ads Expert in Nepal',
+    'Meta Ads Expert in Kathmandu',
+    'Meta Ads Specialist in Nepal',
+    'Meta Ads Specialist in Kathmandu',
     'Facebook Ads Expert in Nepal',
     'Facebook Ads Expert in Kathmandu',
-    'Meta Ads Expert in Nepal',
-    'Meta Ads Specialist in Kathmandu',
+    'Instagram Ads Expert in Nepal',
     'Facebook Ads Management Services in Nepal',
+    'Meta Ads Agency in Kathmandu',
   ],
   'ecommerce-growth': [
     'Ecommerce Growth Expert in Nepal',

@@ -60,7 +60,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
   },
   'meta-ads': {
     ...EMPTY,
-    posts: ['ecommerce-one-system'],
+    posts: ['meta-ads-whatsapp-chats-nepal', 'how-meta-ads-work-2026', 'google-ads-vs-meta-ads-nepal'],
   },
   'google-ads': {
     ...EMPTY,

@@ -416,7 +416,9 @@ export default async function ServicePage({ params }: PageProps) {
             ? 'Ecommerce SEO Expert in Nepal (Kathmandu)'
             : service.slug === 'google-ads'
               ? 'Google Ads Expert in Nepal (Kathmandu)'
-              : isPlatformPage
+              : service.slug === 'meta-ads'
+                ? 'Meta Ads Expert in Nepal (Kathmandu)'
+                : isPlatformPage
           ? 'Shopify, WooCommerce & WordPress Developer in Nepal'
           : service.title;
   const pageDescription = isDigitalMarketing
