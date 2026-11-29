@@ -410,7 +410,9 @@ export default async function ServicePage({ params }: PageProps) {
         'Ecommerce Website Developer in Nepal'
       : isEcommerceGrowth
         ? ECOMMERCE_GROWTH_H1
-        : isPlatformPage
+        : service.slug === 'ecommerce-marketing'
+          ? 'Ecommerce Marketing Expert in Nepal'
+          : isPlatformPage
           ? 'Shopify, WooCommerce & WordPress Developer in Nepal'
           : service.title;
   const pageDescription = isDigitalMarketing
@@ -524,7 +526,7 @@ export default async function ServicePage({ params }: PageProps) {
         {
           '@type': 'ProfessionalService',
           '@id': `${site.url}/services/${DM_SLUG}/#professionalservice`,
-          name: 'Dipendra Guragain – Ecommerce Marketing Expert',
+          name: 'Dipendra Guragain – Digital Marketing Expert',
           description: DM_DESCRIPTION,
           url: `${site.url}/services/${DM_SLUG}`,
           image: `${site.url}/images/profile.png`,
@@ -767,7 +769,7 @@ export default async function ServicePage({ params }: PageProps) {
                 */}
                 {isDigitalMarketing ? (
                   <p className="max-w-2xl leading-relaxed text-muted">
-                    As an ecommerce marketing expert in Nepal, I work across all of
+                    As a digital marketing expert in Nepal, I work across all of
                     these channels:{' '}
                     <Link
                       href="/services/seo-services"
@@ -810,7 +812,34 @@ export default async function ServicePage({ params }: PageProps) {
                     >
                       Book the free first review
                     </Link>{' '}
-                    and I will tell you what I would fix first.
+                    and I will tell you what I would fix first. Running an online
+                    store? See my{' '}
+                    <Link
+                      href="/services/ecommerce-marketing"
+                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      ecommerce marketing services in Nepal
+                    </Link>
+                    .
+                  </p>
+                ) : null}
+                {service.slug === 'ecommerce-marketing' ? (
+                  <p className="max-w-2xl leading-relaxed text-muted">
+                    Not selling products online? My{' '}
+                    <Link
+                      href="/services/digital-marketing"
+                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      digital marketing services
+                    </Link>{' '}
+                    cover the same channels for service businesses, and{' '}
+                    <Link
+                      href="/services/ecommerce-growth"
+                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      ecommerce growth
+                    </Link>{' '}
+                    fixes the store itself so paid traffic converts.
                   </p>
                 ) : null}
               </div>

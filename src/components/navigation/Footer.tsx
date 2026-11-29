@@ -54,6 +54,10 @@ const PLATFORM_LINKS = [
   { href: '/technologies/shopify', label: 'Shopify Expert' },
   { href: '/technologies/woocommerce', label: 'WooCommerce Expert' },
   { href: '/technologies/wordpress', label: 'WordPress Expert' },
+  { href: '/technologies/react', label: 'React Developer' },
+  { href: '/technologies/nextjs', label: 'Next.js Developer' },
+  { href: '/technologies/nodejs', label: 'Node.js Developer' },
+  { href: '/technologies/laravel', label: 'Laravel Developer' },
 ];
 
 export function Footer({ services }: FooterProps) {

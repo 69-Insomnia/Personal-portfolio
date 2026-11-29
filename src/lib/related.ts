@@ -43,7 +43,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
   'web-development': {
     ...EMPTY,
     projects: ['drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
-    posts: ['whatsapp-booking-site'],
+    posts: ['whatsapp-booking-site', 'restaurant-qr-ordering-system-nepal'],
   },
   'seo-services': {
     ...EMPTY,
@@ -74,7 +74,12 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     projects: ['nano-store-ecommerce-seo'],
     // The step-by-step guide is the written version of this service's pitch,
     // and it links back here from its own closing section.
-    posts: ['ecommerce-one-system', 'how-to-grow-ecommerce-in-nepal-2026'],
+    posts: ['ecommerce-one-system', 'how-to-grow-ecommerce-in-nepal-2026', 'how-to-grow-ecommerce-business'],
+  },
+  'ecommerce-marketing': {
+    ...EMPTY,
+    projects: ['nano-store-ecommerce-seo'],
+    posts: ['best-ecommerce-marketing-for-small-businesses-2026', 'meta-ads-whatsapp-chats-nepal', 'how-meta-ads-work-2026'],
   },
   'digital-marketing': {
     ...EMPTY,

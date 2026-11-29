@@ -18,7 +18,7 @@ export const PLATFORM_SLUG = 'shopify-woocommerce-wordpress';
  * comparison intent and links down to each technology page.
  */
 export const PLATFORM_TITLE =
-  'Shopify, WooCommerce & WordPress Development in Nepal | Kathmandu';
+  'Shopify, WooCommerce & WordPress Development in Nepal';
 export const PLATFORM_DESCRIPTION =
   'Shopify, WooCommerce and WordPress development in Nepal. Compare the three platforms, their prices and local payments (eSewa, Khalti, COD), then choose the right build.';
 

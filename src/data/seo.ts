@@ -281,8 +281,6 @@ export const homeSEO: SEOData = {
     'Ecommerce Growth Specialist in Kathmandu',
     'Ecommerce Consultant in Nepal',
     'Ecommerce Consultant in Kathmandu',
-    'Ecommerce Marketing Expert in Nepal',
-    'Ecommerce Marketing Specialist in Kathmandu',
     'Ecommerce Business Consultant in Nepal',
     'Ecommerce Strategist in Kathmandu',
     'Ecommerce Management Expert in Nepal',
@@ -592,6 +590,15 @@ export const serviceKeywords: Record<string, string[]> = {
     'Ecommerce Growth Specialist in Nepal',
     'Ecommerce Growth Specialist in Kathmandu',
   ],
+  'ecommerce-marketing': [
+    'Ecommerce Marketing Expert in Nepal',
+    'Ecommerce Marketing Expert in Kathmandu',
+    'Ecommerce Marketing Specialist in Nepal',
+    'Ecommerce Marketing Services in Nepal',
+    'Ecommerce Marketing Agency in Kathmandu',
+    'Ecommerce Digital Marketing in Nepal',
+    'Online Store Marketing in Nepal',
+  ],
   'ai-search': [
     'AI SEO Expert in Nepal',
     'AI SEO Expert in Kathmandu',
@@ -651,7 +658,7 @@ export function serviceSEO(service: Service, meta?: SeoMeta): SEOData {
   // so the single title covers both without the keyword-stuffed feel of
   // chaining them with a separator.
   const seoTitle = isWebDevelopment
-    ? 'Ecommerce Website Developer in Nepal | Web Development Services'
+    ? 'Ecommerce Website Developer in Nepal | Web Development'
     : service.seoTitle ?? `${service.title} in Kathmandu, Nepal | ${profile.name}`;
   const seoDescription = isWebDevelopment
     ? 'Ecommerce website developer in Nepal building online stores, business websites and web apps in Kathmandu with Shopify, WooCommerce, React and Next.js.'
@@ -698,7 +705,12 @@ export function serviceSEO(service: Service, meta?: SeoMeta): SEOData {
 export function postSEO(post: BlogPost, meta?: SeoMeta): SEOData {
   return withSeoMeta(
     {
-      title: `${post.title} | ${profile.name}`,
+      // Keep the name suffix only when the whole title still fits in ~60
+      // characters; otherwise Google truncates the post's own words instead.
+      title:
+        `${post.title} | ${profile.name}`.length <= 60
+          ? `${post.title} | ${profile.name}`
+          : post.title,
       description: post.excerpt,
       keywords: post.tags,
       canonical: `${site.url}/blog/${post.slug}`,

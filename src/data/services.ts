@@ -333,7 +333,7 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'meta-ads',
     title: 'Meta Ads Management',
-    seoTitle: 'Facebook & Meta Ads Expert in Nepal | Ads Management Kathmandu',
+    seoTitle: 'Facebook & Meta Ads Expert in Nepal | Kathmandu',
     shortDescription:
       'Facebook and Instagram campaigns built around audiences, creative testing and real tracking.',
     description:
@@ -377,7 +377,7 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'google-ads',
     title: 'Google Ads Management',
-    seoTitle: 'Google Ads Expert in Nepal | Management Services in Kathmandu',
+    seoTitle: 'Google Ads Expert in Nepal | Ads Management Kathmandu',
     shortDescription: 'Search, Display, YouTube and remarketing campaigns for businesses that want qualified buyers ready to purchase.',
     description:
       "I run Google Ads, and the difference between it and most other channels is intent: the person is already searching for the thing, so most of the work is about not wasting the click. That means tight accounts rather than broad ones, keywords matched to what the landing page actually delivers, and negative keyword lists that get maintained rather than set once and forgotten. I run Search, Display, YouTube and remarketing campaigns, and I would rather spend a week getting conversion tracking right than a month optimising against numbers I do not trust. For a business in Nepal, Search carries most of the value, because it catches demand that already exists. Display and YouTube do a different job, which is keeping a brand in view while someone decides.",
@@ -500,6 +500,77 @@ const serviceOrder: UnnumberedService[] = [
     bestFor: 'An online store losing people before checkout',
     fromNpr: 60000,
     icon: 'shopping-bag',
+  },
+  {
+    slug: 'ecommerce-marketing',
+    /**
+     * Targets the "ecommerce marketing expert/specialist/services/agency in
+     * Nepal/Kathmandu" cluster. Kept distinct from `ecommerce-growth` (the
+     * full-funnel / store-side page) by owning the acquisition and retention
+     * half: ads, social, WhatsApp, email, influencer and launch campaigns.
+     * The two pages link to each other rather than competing for one query.
+     * H1 is overridden in `services/[slug]/page.tsx` (ECOMMERCE_MARKETING_H1).
+     */
+    title: 'Ecommerce Marketing Services',
+    seoTitle: 'Ecommerce Marketing Expert in Nepal | Kathmandu Specialist',
+    shortDescription:
+      'Ecommerce marketing expert in Nepal: Meta and Google Ads, social, WhatsApp, email and retention campaigns that bring online stores in Kathmandu profitable orders.',
+    description:
+      'I am Dipendra Guragain, an ecommerce marketing expert in Nepal based in Kathmandu. I help online stores get more profitable orders by planning and running the marketing that brings buyers to the store and brings them back: Meta and Instagram ads, Google Shopping and Search ads, TikTok and social content, WhatsApp marketing, email and SMS retention, influencer and launch campaigns, and festive sales such as Dashain, Tihar and New Year. Every campaign is tied to conversion tracking, so the result is measured in orders, cost per purchase and return on ad spend rather than likes or reach. Ecommerce marketing in Nepal has its own realities, including cash on delivery, eSewa and Khalti payments, WhatsApp-first buyers and Romanized Nepali search terms, and the campaigns are built around them. One person owns the strategy, the ads and the reporting, from the first audit to the monthly review.',
+    body: [
+      {
+        heading: 'What does an ecommerce marketing expert in Nepal do?',
+        paragraphs: [
+          'An ecommerce marketing expert plans and runs the channels that bring buyers to an online store and turn first orders into repeat customers. In practice that means choosing which channels deserve the budget, building the ads and offers, setting up the tracking that proves which ones sell, and improving the numbers month after month.',
+          'For stores in Kathmandu and across Nepal, the work usually combines Meta and Instagram ads for discovery, Google Search and Shopping ads for buyers who already know what they want, WhatsApp for the conversation that closes the sale, and email or SMS to bring customers back for a second purchase.',
+        ],
+      },
+      {
+        heading: 'Which ecommerce marketing services do you offer?',
+        paragraphs: [
+          'Paid social on Facebook, Instagram and TikTok; Google Search, Shopping and Performance Max campaigns; WhatsApp Business marketing and automation; email and SMS flows for abandoned carts, post-purchase and win-back; influencer and creator campaigns; product launch and festive sale campaigns; and the analytics, pixel and Conversions API setup that makes all of it measurable.',
+          'Search visibility for product and category pages is handled through my SEO services, and storefront fixes through ecommerce growth work, so a campaign is never sending paid traffic to a page that cannot convert it.',
+        ],
+      },
+      {
+        heading: 'How is ecommerce marketing different from general digital marketing?',
+        paragraphs: [
+          'General digital marketing is usually judged on leads, reach or brand awareness. Ecommerce marketing is judged on orders, average order value, cost per purchase, return on ad spend and repeat purchase rate. That changes what gets built: product catalogues connected to ads, dynamic retargeting, offer testing, and tracking that follows a buyer all the way to a confirmed, delivered order.',
+          'In Nepal, a confirmed order is not always a paid one. Cash on delivery returns and unreachable customers are real costs, so I report on delivered revenue wherever the store data allows it, not just checkout clicks.',
+        ],
+      },
+      {
+        heading: 'How quickly can ecommerce marketing show results?',
+        paragraphs: [
+          'Paid campaigns can start producing orders within the first one to two weeks once tracking and creatives are live, but the first month is mostly learning which products, audiences and offers are profitable. Retention flows such as abandoned cart and post-purchase messages usually pay back within the first month because they work on customers you already have.',
+          'Organic results from SEO and content take longer, typically three to six months. Anyone promising guaranteed first-page Google rankings or a fixed ROAS before seeing your store is guessing.',
+        ],
+      },
+      {
+        heading: 'Do you work with Shopify, WooCommerce and Daraz sellers?',
+        paragraphs: [
+          'Yes. I connect Shopify and WooCommerce catalogues to Meta and Google, set up the pixel and server-side events, and build campaigns around the products with the best margins. Brands that also sell on Daraz or through social pages can use the same campaigns to grow their own store, so they depend less on marketplace fees and algorithm changes.',
+        ],
+      },
+      {
+        heading: 'How is ecommerce marketing priced?',
+        paragraphs: [
+          'Ecommerce marketing starts from NPR 35,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking, catalogue feeds and email flows is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in.',
+        ],
+      },
+    ],
+    capabilities: ecommerceCapabilities,
+    deliverables: [
+      'Ecommerce marketing audit and channel plan',
+      'Meta, Instagram and Google Shopping campaigns',
+      'WhatsApp, email and SMS retention flows',
+      'Pixel, Conversions API and GA4 purchase tracking',
+      'Monthly report on orders, ROAS and cost per purchase',
+    ],
+    timeline: 'Setup in 1–2 weeks, then monthly',
+    bestFor: 'An online store in Nepal that needs more profitable orders',
+    fromNpr: 35000,
+    icon: 'chart',
   },
   {
     slug: 'digital-marketing',
@@ -635,7 +706,7 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'cro-website-optimisation',
     title: 'CRO & Website Optimisation',
-    seoTitle: 'CRO Expert in Nepal | Conversion Rate Optimization Services Kathmandu',
+    seoTitle: 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
     shortDescription:
       'Conversion rate optimization and website optimisation in Nepal: audits, speed fixes and tested changes that turn more visitors into customers.',
     description:
@@ -682,7 +753,7 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'local-seo',
     title: 'Local SEO Services',
-    seoTitle: 'Local SEO Expert in Nepal | Google Maps SEO Services Kathmandu',
+    seoTitle: 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
     shortDescription:
       'Local SEO in Nepal and Kathmandu: Google Business Profile, Google Maps visibility, local pages and reviews for businesses that serve a place.',
     description:

@@ -25,7 +25,7 @@ export function AuthorCard() {
         <div className="relative overflow-hidden rounded-[16px] border border-[#d9d9d0] bg-[#f7f3ed] p-2.5 shadow-[0_12px_30px_rgba(15,23,42,0.08)]">
           <Image
             src={profile.avatar}
-            alt=""
+            alt={`${profile.name}, ecommerce marketing and SEO specialist in Kathmandu`}
             width={260}
             height={260}
             className="h-[255px] w-[255px] rounded-[12px] border border-[#ebeae6] object-cover object-center shadow-inner"

@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "health_score": 78,
+    "business_type": "Personal brand / freelance ecommerce & marketing consultant (service-area, Kathmandu)",
+    "top_findings": [
+      "Keyword cannibalisation: 'Ecommerce Marketing Expert in Nepal' targeted by /services/digital-marketing, /services/ecommerce-marketing and the homepage",
+      "Weak off-site entity signals; name collides with unrelated people",
+      "SERP dominated by agency service pages with named clients and pricing",
+      "22 of 52 titles exceed 60 characters",
+      "www subdomain does not resolve"
+    ],
+    "quick_wins": [
+      "Retarget digital-marketing page to digital marketing terms",
+      "Add www domain redirect in Vercel",
+      "Shorten long titles",
+      "Name author photo alt text on blog posts",
+      "Internal links to low-inlink technology pages"
+    ]
+  },
+  "categories": [
+    {"name": "Technical SEO", "score": 88, "what_works": ["robots.txt allows all major search and AI crawlers", "All 52 sitemap URLs 200, self-canonical, indexable", "HTTPS, HSTS and security headers"], "findings": [
+      {"title": "www subdomain not resolving", "severity": "Medium", "description": "https://www.dipendraguragain.tech returns a connection error.", "recommendation": "Add www in Vercel domains with redirect to apex."},
+      {"title": "Large homepage HTML", "severity": "Medium", "description": "Homepage HTML is 436 KB.", "recommendation": "Reduce inline RSC data on the homepage."}]},
+    {"name": "Content Quality", "score": 70, "what_works": ["Testimonials present", "First-hand case studies", "Long question-led service pages"], "findings": [
+      {"title": "Thin pages", "severity": "Medium", "description": "/work 380 words; /blog/ecommerce-one-system 653; /work/resthru 629.", "recommendation": "Expand with outcomes and figures."},
+      {"title": "Templated technology pages", "severity": "Low", "description": "react/nextjs/nodejs/laravel pages share structure and size.", "recommendation": "Add unique project examples per technology."}]},
+    {"name": "On-Page SEO", "score": 72, "what_works": ["One H1 per page", "No duplicate titles", "Descriptions 141-169 chars"], "findings": [
+      {"title": "Keyword cannibalisation", "severity": "Critical", "description": "Three URLs target 'Ecommerce Marketing Expert in Nepal'.", "recommendation": "Give the term to one page; retarget digital-marketing."},
+      {"title": "Long titles", "severity": "Medium", "description": "22 of 52 titles over 60 characters.", "recommendation": "Shorten to 60 or fewer."}]},
+    {"name": "Schema / Structured Data", "score": 88, "what_works": ["Person, ProfessionalService, Service, FAQPage, BlogPosting, BreadcrumbList", "No JSON-LD errors", "Previous duplicate Service issue fixed"], "findings": [
+      {"title": "No Google Business Profile in sameAs", "severity": "Medium", "description": "sameAs lists Facebook, GitHub, Instagram, LinkedIn only.", "recommendation": "Add GBP and directory profiles."}]},
+    {"name": "Performance (CWV)", "score": 85, "what_works": ["LCP 0.73s, CLS 0.035, TTFB 367ms (desktop lab)", "Only GTM/GA third parties"], "findings": [
+      {"title": "No mobile or field data this run", "severity": "Info", "description": "PSI API quota exceeded.", "recommendation": "Re-run PSI mobile and CrUX."}]},
+    {"name": "AI Search Readiness", "score": 60, "what_works": ["AI crawlers allowed", "llms.txt generated from live data", "Answer-first intros and FAQs"], "findings": [
+      {"title": "No third-party corroboration", "severity": "High", "description": "Brand search returns unrelated namesakes; no directory or listicle mentions.", "recommendation": "Build GBP, directory listings and consistent bios."}]},
+    {"name": "Images", "score": 85, "what_works": ["All content images have alt text"], "findings": [
+      {"title": "Author photo has empty alt", "severity": "Low", "description": "Blog post author photo uses alt=\"\".", "recommendation": "Use alt=\"Dipendra Guragain\"."}]}
+  ],
+  "action_plan": {
+    "phases": [
+      {"name": "Phase 1: Critical Fixes", "timeframe": "Week 1", "items": ["Resolve ecommerce marketing cannibalisation"]},
+      {"name": "Phase 2: High-Impact Improvements", "timeframe": "Weeks 2-3", "items": ["Google Business Profile", "Directory listings", "Homepage clients and results strip", "Consistent bios"]},
+      {"name": "Phase 3: Content & Authority", "timeframe": "Month 2", "items": ["Shorten titles", "www redirect", "Internal links", "Expand thin pages", "Trim homepage payload"]},
+      {"name": "Phase 4: Monitoring & Iteration", "timeframe": "Ongoing", "items": ["PSI mobile and CrUX", "IndexNow after deploys", "Search Console indexing requests"]}
+    ]
+  },
+  "artifacts": {"findings_dir": "findings/", "screenshots_dir": "screenshots/"}
+}

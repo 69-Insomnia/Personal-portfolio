@@ -2,12 +2,10 @@
  * Everything the retargeted `/services/digital-marketing` page publishes that
  * is pinned to this one URL rather than read from the database.
  *
- * Every other service renders from `seo_meta`, but this page now targets two
- * paired keyword sets — "ecommerce marketing expert/specialist in Nepal,
- * Kathmandu" (primary, added 2026-11-26) and "digital marketing expert in
- * Nepal/Kathmandu" (the original retarget, kept rather than replaced, since
- * ecommerce marketing is the specialism and digital marketing is the broader
- * discipline it sits inside) — so its title, description, H1, side note, FAQ
+ * Every other service renders from `seo_meta`, but this page targets
+ * "digital marketing expert/specialist in Nepal, Kathmandu". (From 2026-11-26
+ * to 2026-11-29 it also led with "ecommerce marketing expert"; that term moved
+ * to `/services/ecommerce-marketing` so the two pages stop competing.) Its title, description, H1, side note, FAQ
  * set and schema identity live here, where a diff shows them. Two consumers
  * import this module:
  *
@@ -27,16 +25,9 @@
 
 export const DM_SLUG = 'digital-marketing';
 
-/**
- * 72 characters — at `clampTitle`'s ceiling, so it ships verbatim. Leads with
- * the new primary pair ("Ecommerce Marketing Expert in Nepal") and carries
- * the original pair ("Digital Marketing Expert … Kathmandu") after the pipe,
- * so both disciplines and both target cities are present verbatim in the one
- * line a searcher reads — the same arithmetic the homepage title uses in
- * `src/data/seo.ts`.
- */
+/** Title tag. "Ecommerce marketing" belongs to /services/ecommerce-marketing. */
 export const DM_TITLE =
-  'Ecommerce Marketing Expert in Nepal | Digital Marketing Expert Kathmandu';
+  'Digital Marketing Expert in Nepal | Kathmandu Specialist';
 
 /**
  * 165 characters — inside `clampDescription`'s 140-170 window, so it ships
@@ -45,34 +36,33 @@ export const DM_TITLE =
  * marketing channels, the free-review hook and the WhatsApp number.
  */
 export const DM_DESCRIPTION =
-  'Ecommerce marketing specialist in Nepal, Kathmandu, and digital marketing expert for SEO, Google & Meta Ads, content and CRO. Free first review. WhatsApp 9840814142.';
+  'Digital marketing expert in Nepal and Kathmandu for SEO, Google & Meta Ads, content and CRO, run as one strategy. Free first review. WhatsApp 9840814142.';
 
 /**
  * The single H1, also the last breadcrumb crumb and the WebPage name.
  * Matches the title's lead phrase verbatim — the one heading on the page
  * should be able to be compared word for word with the query it targets.
  */
-export const DM_H1 = 'Ecommerce Marketing Expert in Nepal (Kathmandu)';
+export const DM_H1 = 'Digital Marketing Expert in Nepal (Kathmandu)';
 
 /** The coral-ruled side note under the H1 — the short version of the page. */
 export const DM_SIDE_NOTE =
-  'Ecommerce marketing specialist in Kathmandu, Nepal: SEO, Google Ads, Meta Ads, content and conversion built around ecommerce stores — also available as a digital marketing expert for non-ecommerce businesses, run as one strategy with one monthly report.';
+  'Digital marketing specialist in Kathmandu, Nepal: SEO, Google Ads, Meta Ads, content and conversion for service businesses and brands, run as one strategy with one monthly report.';
 
 /** Alt text for the social card, as specified by the brief. */
 export const DM_IMAGE_ALT =
-  'Ecommerce Marketing Expert in Nepal and Kathmandu – Dipendra Guragain';
+  'Digital Marketing Expert in Nepal and Kathmandu – Dipendra Guragain';
 
 /** Short crumb: the H1 reads as a sentence in a trail, this does not. */
-export const DM_BREADCRUMB = 'Ecommerce Marketing';
+export const DM_BREADCRUMB = 'Digital Marketing';
 
 /** The "About the Expert" accent line, which reads `Web Development Expert…` on every other service page. */
-export const DM_ABOUT_LINE = 'Ecommerce Marketing Expert in Kathmandu, Nepal';
+export const DM_ABOUT_LINE = 'Digital Marketing Expert in Kathmandu, Nepal';
 
-export const DM_JOB_TITLE = 'Ecommerce Marketing Expert';
+export const DM_JOB_TITLE = 'Digital Marketing Expert';
 
-/** The terms for this page's `Person` node — ecommerce marketing first, the original digital marketing set kept after it. */
+/** The terms for this page's `Person` node — digital marketing first. */
 export const DM_KNOWS_ABOUT = [
-  'ecommerce marketing',
   'digital marketing',
   'SEO',
   'Google Ads',
@@ -82,30 +72,23 @@ export const DM_KNOWS_ABOUT = [
 ];
 
 export const DM_KEYWORDS = [
-  'ecommerce marketing expert in Nepal',
-  'ecommerce marketing specialist in Nepal',
-  'ecommerce marketing expert in Kathmandu',
-  'ecommerce marketing specialist in Kathmandu',
-  'ecommerce marketing experts in Nepal',
-  'ecommerce marketing specialists in Kathmandu',
   'digital marketing expert in Nepal',
   'digital marketing expert in Kathmandu',
   'digital marketing Nepal',
   'digital marketing Kathmandu',
   'digital marketing services Nepal',
-  'ecommerce digital marketing expert Nepal',
   'SEO services in Kathmandu',
   'Google Ads management in Nepal',
   'freelance digital marketing expert Nepal',
-  'freelance ecommerce marketing expert Nepal',
+  'digital marketing specialist in Kathmandu',
 ];
 
 /** The first-person line under the name in the About card. */
 export const DM_AUTHOR_SUMMARY =
-  'I run ecommerce marketing and general digital marketing from the same desk: one plan across search, ads, content and conversion, one tracking setup, and one monthly report on enquiries, sales and cost per result. Based in Kathmandu, working with ecommerce brands and other businesses across Nepal.';
+  'I run digital marketing from one desk: one plan across search, ads, content and conversion, one tracking setup, and one monthly report on enquiries, sales and cost per result. Based in Kathmandu, working with service businesses and brands across Nepal. Online stores are covered by my dedicated ecommerce marketing service.';
 
 /** `serviceType` for this page's `Service` node — the category, not the page title. */
-export const DM_SERVICE_TYPE = 'Ecommerce marketing';
+export const DM_SERVICE_TYPE = 'Digital marketing';
 
 /**
  * The passage the `ai_answer` field publishes — the same text `AnswerBlock`
@@ -114,7 +97,7 @@ export const DM_SERVICE_TYPE = 'Ecommerce marketing';
  * citations are pulled from the first third of a page.
  */
 export const DM_AI_ANSWER =
-  'Dipendra Guragain is an ecommerce marketing expert and digital marketing expert based in Kathmandu who helps ecommerce stores and other businesses in Nepal get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. One strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2-3 week audit, then runs at NPR 15,000 per month, with ad budget paid directly to Google and Meta. The Nano Store and DrillThru case studies show what was changed and what happened next.';
+  'Dipendra Guragain is a digital marketing expert based in Kathmandu who helps businesses in Nepal get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. One strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2-3 week audit, then runs at NPR 15,000 per month, with ad budget paid directly to Google and Meta. The Nano Store and DrillThru case studies show what was changed and what happened next.';
 
 /**
  * The visible FAQs. Each question is genuinely distinct: earlier versions
@@ -129,19 +112,19 @@ export const DM_AI_ANSWER =
  */
 export const DM_FAQS: Array<{ question: string; answer: string }> = [
   {
-    question: 'What does an ecommerce marketing or digital marketing expert actually do?',
+    question: 'What does a digital marketing expert actually do?',
     answer:
       'They plan and run the channels that bring customers to a business online — SEO, content, Google and Meta Ads, and conversion work on the pages people land on — as one strategy judged on sales and enquiries rather than clicks. For an online store that means product and category page SEO, shopping ads and checkout conversion; for a service business, the same channels aimed at enquiries.',
   },
   {
-    question: 'Do you work as an ecommerce marketing expert in Kathmandu?',
+    question: 'Do you work as a digital marketing expert in Kathmandu?',
     answer:
-      'Yes. I am based in Kathmandu and work as an ecommerce marketing expert for Shopify and WooCommerce stores across Nepal, covering ecommerce SEO, Google and Meta Ads, product and category page conversion, and the analytics to measure what actually sold.',
+      'Yes. I am based in Kathmandu and work as a digital marketing expert for businesses across Nepal, covering SEO, Google and Meta Ads, content, landing-page conversion and the analytics to measure what actually produced enquiries and sales.',
   },
   {
     question: 'How is ecommerce marketing different from general digital marketing?',
     answer:
-      'Ecommerce marketing is digital marketing built specifically around a store: product and category page SEO, shopping ads, cart and checkout conversion, and revenue-per-channel reporting. General digital marketing covers the same channels for a business that is not selling products online, such as a lead-generation or service site.',
+      'Ecommerce marketing is digital marketing built specifically around an online store: shopping ads, catalogue retargeting, cart recovery and revenue-per-channel reporting, which I offer as a separate ecommerce marketing service. General digital marketing covers the same channels for a business that is not selling products online, such as a lead-generation or service site.',
   },
   {
     question: 'Why combine content, SEO, paid media and conversion?',
@@ -188,17 +171,9 @@ export const DM_FAQS: Array<{ question: string; answer: string }> = [
 /**
  * The glossary terms for this page's `entity_signals.definedTerms`.
  *
- * "Ecommerce marketing" leads the set now that it is the page's primary
- * target; the other three are the terms the original digital-marketing
- * retarget already defined and are restated here only because the field is
- * replaced wholesale.
+ * Restated here because the field is replaced wholesale.
  */
 export const DM_DEFINED_TERMS = [
-  {
-    name: 'Ecommerce marketing:',
-    description:
-      'digital marketing built specifically around an online store — product and category page SEO, shopping and social ads, and cart or checkout conversion work — measured on orders and revenue rather than clicks.',
-  },
   {
     name: 'Digital marketing expert:',
     description:
