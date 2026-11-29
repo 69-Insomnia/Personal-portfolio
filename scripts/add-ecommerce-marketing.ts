@@ -23,7 +23,7 @@ const FAQS = [
   {
     question: 'How much does ecommerce marketing cost in Nepal?',
     answer:
-      'Ecommerce marketing management starts from NPR 35,000 per month for one to two channels, plus the ad budget paid directly to Meta or Google. Tracking and email-flow setup is quoted once at the start.',
+      'Ecommerce marketing management starts from NPR 15,000 per month for one to two channels, plus the ad budget paid directly to Meta or Google. Tracking and email-flow setup is quoted once at the start.',
   },
   {
     question: 'Which marketing channel works best for online stores in Nepal?',

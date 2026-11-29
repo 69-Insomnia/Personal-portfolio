@@ -555,7 +555,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'How is ecommerce marketing priced?',
         paragraphs: [
-          'Ecommerce marketing starts from NPR 35,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking, catalogue feeds and email flows is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in.',
+          'Ecommerce marketing starts from NPR 15,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking, catalogue feeds and email flows is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in.',
         ],
       },
     ],
@@ -569,7 +569,7 @@ const serviceOrder: UnnumberedService[] = [
     ],
     timeline: 'Setup in 1–2 weeks, then monthly',
     bestFor: 'An online store in Nepal that needs more profitable orders',
-    fromNpr: 35000,
+    fromNpr: 15000,
     icon: 'chart',
   },
   {
