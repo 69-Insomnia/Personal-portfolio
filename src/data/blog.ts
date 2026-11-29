@@ -62,7 +62,7 @@ export const blogPosts: BlogPost[] = [
       "- **Keeping cash on delivery as the only fallback.** Cash on delivery is still important in Nepal, but offering digital payment with a small incentive can reduce returns and refused deliveries.",
       "## What It Costs",
       "There are two costs. The provider charges a fee on each transaction, agreed in your merchant contract, so ask each provider for its current rate. The development cost depends on the platform: a plugin on WooCommerce is a small job, while a custom checkout with several gateways and automatic status checks is a bigger one. My [pricing page](/pricing) lists current website packages.",
-      "If you want eSewa, Khalti or Fonepay set up on your store, or an existing integration checked for the problems above, [get in touch](/contact) and I'll tell you what your setup needs.",
+      "If you want eSewa, Khalti or Fonepay set up on your store, a new store built by an [ecommerce website developer in Nepal](/services/web-development) with payments included from day one, or an existing integration checked for the problems above, [get in touch](/contact) and I'll tell you what your setup needs.",
     ],
     faqs: [
       {
@@ -123,7 +123,7 @@ export const blogPosts: BlogPost[] = [
       "3. **Growing:** invest in SEO and ads that send people to your own website, where each sale earns more. See [how to grow an ecommerce business in Nepal](/blog/how-to-grow-ecommerce-in-nepal-2026).",
       "4. **Established:** your website brings most of your profit, and Daraz becomes one sales channel among several.",
       "## The Mistake to Avoid",
-      "The most common mistake is building a website and expecting customers to find it on their own. A website is a shop on a quiet street until you give people a reason and a route to visit. Plan where your first 1,000 visitors will come from before you pay for the build.",
+      "The most common mistake is building a website and expecting customers to find it on their own. A website is a shop on a quiet street until you give people a reason and a route to visit. Plan where your first 1,000 visitors will come from before you pay for the build, and choose an [ecommerce web developer in Nepal](/services/web-development) who plans for traffic, not just design.",
       "If you are deciding whether your business is ready for its own store, or you have one that does not get enough orders, [my ecommerce growth service](/services/ecommerce-growth) starts with exactly that question. [Get in touch](/contact) for an honest answer.",
     ],
     faqs: [
@@ -186,7 +186,7 @@ export const blogPosts: BlogPost[] = [
       "From the first week, track how many people visit, how many order, what each order costs you in ads, and how many customers come back. Without these numbers you cannot tell which channel is working. Free tools like Google Analytics and Meta's events manager are enough to start.",
       "## How Much It Costs to Start",
       "A social-media-only store can start with little more than stock and a phone. A simple website adds a one-time build cost and a small monthly cost for hosting and the domain. Plan a separate budget for your first few months of ads, because a store without traffic does not sell. My [pricing page](/pricing) lists current website and marketing packages.",
-      "If you want help with any step, from choosing a platform to getting your first hundred orders, [get in touch](/contact). I'll tell you honestly what your store needs and what it does not.",
+      "If you want help with any step, from choosing a platform and [ecommerce website development in Nepal](/services/web-development) to getting your first hundred orders, [get in touch](/contact). I'll tell you honestly what your store needs and what it does not.",
     ],
     faqs: [
       {
@@ -643,7 +643,7 @@ export const blogPosts: BlogPost[] = [
       "## What about SEO?",
       "All three can rank on Google. What matters is how the store is set up: clean category and product pages, unique product descriptions, fast loading on mobile and sensible page titles. The platform does not decide that, the work does. I cover the details in my [ecommerce SEO checklist for Nepali stores](/blog/ecommerce-seo-checklist-nepal).",
       "## Where to go from here",
-      "If you would like help choosing, or you already know your platform and want it built, take a look at my [web development services](/services/web-development) and the [starting prices](/pricing). A store starts from NPR 60,000 as a one-off project. Or tell me about your products on the [contact page](/contact), and I will tell you which option I would pick in your position. If you are weighing who should build it, read [freelancer vs agency](/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal) too."
+      "If you would like help choosing, or you already know your platform and want it built, take a look at how I work as an [ecommerce website developer in Kathmandu](/services/web-development) and the [starting prices](/pricing). A store starts from NPR 60,000 as a one-off project. Or tell me about your products on the [contact page](/contact), and I will tell you which option I would pick in your position. If you are weighing who should build it, read [freelancer vs agency](/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal) too."
     ],
     "faqs": [
       {

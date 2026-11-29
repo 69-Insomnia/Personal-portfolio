@@ -42,8 +42,8 @@ const EMPTY: Relations = { services: [], projects: [], posts: [] };
 const SERVICE_RELATIONS: Record<string, Relations> = {
   'web-development': {
     ...EMPTY,
-    projects: ['drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
-    posts: ['whatsapp-booking-site', 'restaurant-qr-ordering-system-nepal'],
+    projects: ['nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
+    posts: ['shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal', 'restaurant-qr-ordering-system-nepal'],
   },
   'seo-services': {
     ...EMPTY,
