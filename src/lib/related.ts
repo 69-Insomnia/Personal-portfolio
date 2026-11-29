@@ -50,7 +50,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     // Nano Store first: it is the pure SEO case study — product pages,
     // technical fixes and keyword mapping for an online store.
     projects: ['nano-store-ecommerce-seo', 'drillthru', 'trip-zone'],
-    posts: ['technical-seo-foundations', 'how-to-grow-ecommerce-in-nepal-2026'],
+    posts: ['ecommerce-seo-checklist-nepal', 'technical-seo-foundations', 'how-to-grow-ecommerce-in-nepal-2026'],
   },
   'ai-search': {
     ...EMPTY,

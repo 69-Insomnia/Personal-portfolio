@@ -412,7 +412,9 @@ export default async function ServicePage({ params }: PageProps) {
         ? ECOMMERCE_GROWTH_H1
         : service.slug === 'ecommerce-marketing'
           ? 'Ecommerce Marketing Expert in Nepal'
-          : isPlatformPage
+          : service.slug === 'seo-services'
+            ? 'Ecommerce SEO Expert in Nepal (Kathmandu)'
+            : isPlatformPage
           ? 'Shopify, WooCommerce & WordPress Developer in Nepal'
           : service.title;
   const pageDescription = isDigitalMarketing

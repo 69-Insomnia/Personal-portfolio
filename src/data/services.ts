@@ -139,11 +139,31 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'seo-services',
     title: 'SEO Services',
-    seoTitle: 'SEO Services in Nepal | Ecommerce SEO Expert in Kathmandu',
-    shortDescription: 'Technical SEO, ecommerce SEO, and conversion-focused growth for stores and businesses in Nepal.',
+    seoTitle: 'Ecommerce SEO Expert in Nepal | SEO Services Kathmandu',
+    shortDescription: 'Ecommerce SEO expert in Kathmandu, Nepal: product and category page SEO, technical SEO and search content that bring online stores organic sales.',
     description:
-      "I provide SEO services for ecommerce brands and businesses across Nepal, focused on technical foundations, search visibility, and revenue impact. The work begins by checking whether search engines can read the site, whether pages load quickly on mobile, and whether each page clearly matches the intent behind the search. From there, I improve keyword targeting, on-page optimisation, content structure, and conversion tracking so the ranking work is tied to actual sales and leads. I also verify whether analytics and conversion data are trustworthy, because optimising against the wrong numbers is one of the fastest ways to lose budget and momentum.",
+      "I am Dipendra Guragain, an ecommerce SEO expert in Nepal based in Kathmandu. I help online stores get more organic traffic and sales from Google and AI search by fixing what stops product and category pages from ranking. The work covers technical SEO (crawling, indexing, site speed on mobile, structured data), keyword research mapped to product, category and brand pages, on-page optimisation of titles, descriptions and product copy, internal linking, and content that answers what buyers actually search for, including Romanized Nepali terms. For Nano Store, an electronics retailer in Nepal, this approach grew the site to more than 15,000 organic visits a month and over 1,000 ranking keywords. I work on Shopify, WooCommerce and custom stores, check that analytics and conversion tracking are accurate, and report on traffic, rankings and orders every month. SEO services also cover non-ecommerce businesses that need the same technical foundations.",
     body: [
+      {
+        heading: 'What does an ecommerce SEO expert in Kathmandu do?',
+        paragraphs: [
+          'An ecommerce SEO expert makes an online store easy for Google and AI search engines to crawl, understand and rank, then matches each product and category page to the searches buyers actually make. In practice that means fixing technical problems, mapping keywords to the right pages, rewriting thin product and category copy, adding product, review and breadcrumb schema, and linking related pages so authority flows to the pages that sell.',
+          'For stores in Nepal there are local details that matter: buyers search on mid-range Android phones, mix English with Romanized Nepali, and look for trust signals such as cash on delivery, eSewa and Khalti. Pages that handle those details rank and convert better than pages copied from global templates.',
+        ],
+      },
+      {
+        heading: 'How do you optimise product and category pages?',
+        paragraphs: [
+          'Category pages usually carry the biggest commercial searches, such as "DJI drones price in Nepal", so they get unique introductory copy, clean filters that do not create thousands of duplicate URLs, and internal links from related categories and guides. Product pages get unique descriptions, specifications search engines can read, Product and Offer schema with price and availability, and image alt text that describes the product.',
+          'Duplicate manufacturer descriptions, out-of-stock pages that return errors, and variant URLs competing with each other are the most common problems I fix first, because they waste crawl budget and split ranking signals.',
+        ],
+      },
+      {
+        heading: 'What results has ecommerce SEO produced?',
+        paragraphs: [
+          'Nano Store, a Kathmandu electronics and camera retailer, now attracts more than 15,000 organic visits a month and ranks for over 1,000 keywords after product page optimisation, category and brand page work, technical fixes and search-focused content. The full case study shows what was changed and in what order.',
+        ],
+      },
       {
         heading: 'What does SEO actually involve?',
         paragraphs: [
