@@ -600,7 +600,10 @@ export const serviceKeywords: Record<string, string[]> = {
     'Ecommerce Marketing Expert in Nepal',
     'Ecommerce Marketing Expert in Kathmandu',
     'Ecommerce Marketing Specialist in Nepal',
+    'Ecommerce Marketing Specialist in Kathmandu',
+    'Ecommerce Marketing Consultant in Nepal',
     'Ecommerce Marketing Services in Nepal',
+    'Ecommerce Marketing Services in Kathmandu',
     'Ecommerce Marketing Agency in Kathmandu',
     'Ecommerce Digital Marketing in Nepal',
     'Online Store Marketing in Nepal',
@@ -664,10 +667,10 @@ export function serviceSEO(service: Service, meta?: SeoMeta): SEOData {
   // so the single title covers both without the keyword-stuffed feel of
   // chaining them with a separator.
   const seoTitle = isWebDevelopment
-    ? 'Ecommerce Website Developer in Nepal | Web Development'
+    ? 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer'
     : service.seoTitle ?? `${service.title} in Kathmandu, Nepal | ${profile.name}`;
   const seoDescription = isWebDevelopment
-    ? 'Ecommerce website developer in Nepal building online stores, business websites and web apps in Kathmandu with Shopify, WooCommerce, React and Next.js.'
+    ? 'Ecommerce website developer in Nepal and Kathmandu building online stores with Shopify, WooCommerce, React and Next.js, eSewa, Khalti and COD checkout. Stores from NPR 40,000.'
     : service.description.replace(/\s+/g, ' ').trim();
   let description = seoDescription;
 

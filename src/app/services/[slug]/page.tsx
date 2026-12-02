@@ -407,11 +407,11 @@ export default async function ServicePage({ params }: PageProps) {
          * page should be able to be compared word for word with its primary
          * query, same as `DM_H1` and `ECOMMERCE_GROWTH_H1` below.
          */
-        'Ecommerce Website Developer in Nepal'
+        'Ecommerce Website Developer in Nepal (Kathmandu)'
       : isEcommerceGrowth
         ? ECOMMERCE_GROWTH_H1
         : service.slug === 'ecommerce-marketing'
-          ? 'Ecommerce Marketing Expert in Nepal'
+          ? 'Ecommerce Marketing Expert in Nepal (Kathmandu)'
           : service.slug === 'seo-services'
             ? 'Ecommerce SEO Expert in Nepal (Kathmandu)'
             : service.slug === 'google-ads'
@@ -480,8 +480,11 @@ export default async function ServicePage({ params }: PageProps) {
     (service.slug === 'web-development'
       ? 'Dipendra Guragain is a web developer in Nepal and a website developer in Kathmandu building responsive business websites, ecommerce websites and custom web applications for businesses that need a faster, better-converting online presence. The work covers planning, UX and layout, frontend development, backend integration, ecommerce setup, analytics tracking and launch support. For projects that need more flexibility, I build with React and Next.js. For businesses that need simpler day-to-day editing, I can build on WordPress or Shopify. The goal is always a secure, SEO-friendly, performance-focused website that is easy to maintain and ready to support real business growth in Nepal.'
       : undefined);
+  const isEcomMarketing = service.slug === 'ecommerce-marketing';
   const serviceAuthorSummary = isDigitalMarketing
     ? DM_AUTHOR_SUMMARY
+    : isEcomMarketing
+      ? 'I am an ecommerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, WhatsApp, email and retention campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
     : service.slug === 'web-development'
       ? 'I help businesses in Kathmandu and across Nepal build modern, high-performing websites that combine clean design, seamless functionality, and SEO-friendly development to turn visitors into customers.'
       : `I help businesses in Kathmandu and across Nepal with ${service.title.toLowerCase()} that is practical, well-structured and built around the goals of the business rather than a generic template.`;
@@ -890,15 +893,28 @@ export default async function ServicePage({ params }: PageProps) {
                       {profile.name}
                     </Link>
                     <p className="mt-1 text-sm font-medium text-accent">
-                      {isDigitalMarketing ? DM_ABOUT_LINE : 'Web Development Expert in Kathmandu, Nepal'}
+                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal & Kathmandu' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
+                    {isEcomMarketing ? (
+                      <>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          From Facebook and Instagram ads to Google Shopping, WhatsApp and email flows, I plan and run the marketing that brings buyers to your store and brings them back for a second order.
+                        </p>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          Every campaign is built around cash on delivery, eSewa and Khalti realities in Nepal, with Pixel and Conversions API tracking and a monthly report on orders, cost per purchase and return on ad spend.
+                        </p>
+                      </>
+                    ) : (
+                      <>
                     <p className="mt-3 leading-relaxed text-muted">
                       From business websites to custom eCommerce platforms, I focus on creating digital experiences that strengthen your online presence, generate quality leads, and support long-term business growth.
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">
                       My approach goes beyond just building websites. I focus on performance, user experience, mobile responsiveness, search visibility, and conversion-focused design to ensure every website delivers real value to your business.
                     </p>
+                      </>
+                    )}
                     <div className="mt-4 flex flex-wrap gap-3">
                       <Link
                         href="/about"

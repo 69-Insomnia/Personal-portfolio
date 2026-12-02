@@ -56,12 +56,39 @@ const serviceOrder: UnnumberedService[] = [
      * the same split `ecommerce-growth` and `digital-marketing` use.
      */
     title: 'Web Development Services',
-    seoTitle: 'Web Developer in Nepal | Website Design & Development Services',
+    seoTitle: 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer',
     shortDescription:
-      'Website developer in Kathmandu, Nepal building business websites, ecommerce stores and custom web apps with React, Next.js, WordPress and Shopify.',
+      'Ecommerce website developer in Kathmandu, Nepal building online stores, business websites and custom web apps with Shopify, WooCommerce, React and Next.js. Stores from NPR 40,000.',
     description:
       "I am Dipendra Guragain, an ecommerce website developer in Nepal working from Kathmandu. I help businesses, startups and online brands build websites that are easy to trust, quick to load, and designed to turn visitors into enquiries or sales. My work covers responsive business websites, online stores and custom web applications, with a clear focus on performance, usability, SEO readiness and long-term maintainability. The process runs from planning, UX and structure through front-end development, backend integration, payment setup, analytics and launch support. Whether you need a business website, a React or Next.js landing page, a Shopify or WooCommerce store set up for local payments such as eSewa and Khalti, or a WordPress site your team can manage after launch, I build with the right technology for the job and for what the business needs next.",
     body: [
+      {
+        heading: 'What does an ecommerce website developer in Nepal do?',
+        paragraphs: [
+          'An ecommerce website developer plans, designs and builds an online store so that visitors can find products, trust the shop and complete a purchase. The work covers the store platform, product and category structure, checkout and payments, delivery rules, speed on mobile, SEO foundations and the tracking that shows which pages sell.',
+          'In Nepal the details decide the result: eSewa, Khalti, Fonepay and cash on delivery have to work at checkout, product pages have to load on a mobile connection, and buyers want visible delivery, returns and contact information before they order. I build the store around those realities from the first wireframe.',
+        ],
+      },
+      {
+        heading: 'Are you an ecommerce website developer in Kathmandu?',
+        paragraphs: [
+          'Yes. I am based in Kathmandu and build ecommerce websites for brands in the valley and across Nepal, from fashion, beauty and electronics stores to home goods and food brands. You work directly with the person building the store, in person in Kathmandu or over WhatsApp, email and calls, with no account manager in between.',
+        ],
+      },
+      {
+        heading: 'How much does an ecommerce website cost in Nepal?',
+        paragraphs: [
+          'Ecommerce website packages start at NPR 40,000 for a Basic store (theme setup, five pages, about 20 products, mobile responsive, basic SEO), then NPR 75,000 for Professional, NPR 150,000 for Custom and NPR 250,000+ for Advanced builds with custom development, migration and integrations. A fixed price is agreed in writing before the work starts.',
+          'Platform detail and package contents are on the Shopify and WooCommerce pages, so you can compare what each store type includes before you contact me.',
+        ],
+      },
+      {
+        heading: 'What should you look for when hiring an ecommerce website developer?',
+        paragraphs: [
+          'Ask to see live stores they built, how they handle eSewa, Khalti and cash on delivery, who owns the store and hosting account, what the price includes, and who fixes problems after launch. A written scope with a fixed price and a support window matters more than a long feature list.',
+          'Ask also whether the store is built to be found: clean category and product URLs, product schema, fast pages and a structure Google and AI assistants can read. A store that cannot be crawled and understood will struggle to get orders from search however good it looks.',
+        ],
+      },
       {
         heading: 'What does a web developer in Nepal do for a business?',
         paragraphs: [
@@ -569,6 +596,12 @@ const serviceOrder: UnnumberedService[] = [
         paragraphs: [
           'An ecommerce marketing expert plans and runs the channels that bring buyers to an online store and turn first orders into repeat customers. In practice that means choosing which channels deserve the budget, building the ads and offers, setting up the tracking that proves which ones sell, and improving the numbers month after month.',
           'For stores in Kathmandu and across Nepal, the work usually combines Meta and Instagram ads for discovery, Google Search and Shopping ads for buyers who already know what they want, WhatsApp for the conversation that closes the sale, and email or SMS to bring customers back for a second purchase.',
+        ],
+      },
+      {
+        heading: 'Are you an ecommerce marketing expert in Kathmandu?',
+        paragraphs: [
+          'Yes. I am based in Kathmandu and work with online stores in the valley and across Nepal, from fashion, electronics and beauty to home and grocery brands. You deal directly with the person planning the campaigns, not an account manager, and can meet in Kathmandu or work remotely over WhatsApp and video calls.',
         ],
       },
       {

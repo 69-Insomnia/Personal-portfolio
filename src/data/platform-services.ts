@@ -108,6 +108,31 @@ export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
  */
 export const PLATFORM_KEYWORD_FAQS: Array<{ question: string; answer: string }> = [
   {
+    question: 'Who is a Shopify website developer in Nepal?',
+    answer:
+      'I am Dipendra Guragain, a Shopify website developer in Nepal. I plan, design and build complete Shopify websites and stores for Nepali businesses, with local payment and delivery setup, SEO-ready structure and fast mobile pages.',
+  },
+  {
+    question: 'Is there a Shopify website developer in Kathmandu?',
+    answer:
+      'Yes. I am a Shopify website developer based in Kathmandu, building Shopify stores for businesses in the valley and across Nepal. You can meet in person or work remotely over WhatsApp and calls.',
+  },
+  {
+    question: 'Is there a Shopify expert in Kathmandu?',
+    answer:
+      'Yes. I am a Shopify expert based in Kathmandu, covering store setup, theme customisation, apps, migrations, speed and SEO, so the advice and the build come from the same person.',
+  },
+  {
+    question: 'Who is the best Shopify developer in Nepal?',
+    answer:
+      'The best choice is a developer who shows live Shopify stores they built, explains local payment options honestly, fixes the price in writing and stays reachable after launch. I work that way as a professional Shopify developer in Kathmandu, and you can review every store on a development site before it goes live.',
+  },
+  {
+    question: 'Do you offer professional Shopify development in Nepal, or is it a Shopify development company?',
+    answer:
+      'I offer professional Shopify development as an individual specialist rather than a large company. You work directly with the person building your store, which means faster decisions and no account-manager layer, with the same scope, fixed price and support a Shopify development company would give.',
+  },
+  {
     question: 'Who is a Shopify expert in Nepal?',
     answer:
       'I am Dipendra Guragain, a Shopify expert and Shopify developer in Nepal, based in Kathmandu. I build and customise Shopify stores, plan checkout around cash on delivery, bank transfer and local wallets, structure collections for Google and AI search, and set up GA4 and Meta Pixel tracking that is tested with a real order.',
@@ -131,6 +156,21 @@ export const PLATFORM_KEYWORD_FAQS: Array<{ question: string; answer: string }> 
     question: 'Do you work with Shopify store owners outside Kathmandu?',
     answer:
       'Yes. I am based in Kathmandu and can work with store owners anywhere in Nepal, whether in Pokhara, Chitwan, Butwal or Biratnagar, over WhatsApp, calls and screen sharing. International brands can hire me remotely in the same way.',
+  },
+  {
+    question: 'Who is a WooCommerce website developer in Nepal?',
+    answer:
+      'I am Dipendra Guragain, a WooCommerce website developer in Nepal. I plan, design and build complete WooCommerce websites and online stores for Nepali businesses, with eSewa, Khalti and Fonepay checkout, delivery rules, fast hosting and SEO-ready structure.',
+  },
+  {
+    question: 'Is there a WooCommerce developer in Kathmandu?',
+    answer:
+      'Yes. I am a WooCommerce developer and website developer based in Kathmandu, working directly with store owners in the valley and across Nepal in person or over WhatsApp and calls.',
+  },
+  {
+    question: 'Who is the best WooCommerce developer in Nepal?',
+    answer:
+      'Look for a developer who shows live WooCommerce stores, integrates local gateways directly rather than relying on workarounds, fixes the price in writing and keeps the store secure and updated after launch. I work that way, and you review everything on a staging site before it goes live.',
   },
   {
     question: 'Who is a WooCommerce expert in Nepal?',

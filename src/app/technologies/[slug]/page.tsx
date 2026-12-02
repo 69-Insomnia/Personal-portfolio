@@ -58,16 +58,22 @@ const SEO: Record<string, TechSeo> = {
    * Developer in Nepal", which the H1, description and copy still carry.
    */
   shopify: {
-    title: 'Shopify Expert in Nepal | Shopify Developer Kathmandu',
+    title: 'Shopify Website Developer in Nepal | Shopify Expert Kathmandu',
     description:
-      'Hire a Shopify expert and freelance Shopify developer in Nepal. Shopify website and store development in Kathmandu with eSewa, Khalti, COD, SEO and fast pages.',
-    h1: 'Shopify Expert & Developer in Nepal',
+      'Shopify website developer and expert in Nepal and Kathmandu. Hire a professional freelance Shopify developer for store development with eSewa, Khalti, COD, SEO and fast pages.',
+    h1: 'Shopify Website Developer & Expert in Nepal (Kathmandu)',
     match: /shopify/i,
     pricingHeading: 'Shopify website development cost in Nepal',
     alternateName: [
+      'Shopify Website Developer in Nepal',
+      'Shopify Website Developer in Kathmandu',
       'Shopify Expert in Nepal',
+      'Shopify Expert in Kathmandu',
       'Shopify Developer in Nepal',
       'Shopify Developer in Kathmandu',
+      'Shopify Development Company in Nepal',
+      'Best Shopify Developer in Nepal',
+      'Professional Shopify Developer in Nepal',
       'Freelance Shopify Developer in Nepal',
       'Shopify Ecommerce Developer',
       'Shopify Website Development in Nepal',
@@ -76,13 +82,15 @@ const SEO: Record<string, TechSeo> = {
   },
   // Retargeted 2026-11-29 the same way as Shopify above.
   woocommerce: {
-    title: 'WooCommerce Expert in Nepal | WooCommerce Developer',
+    title: 'WooCommerce Developer in Nepal | Website Developer Kathmandu',
     description:
-      'Hire a WooCommerce expert and freelance WooCommerce developer in Nepal. WooCommerce store development in Kathmandu with eSewa, Khalti and Fonepay, fast hosting and SEO.',
-    h1: 'WooCommerce Expert & Developer in Nepal',
+      'WooCommerce developer and website developer in Nepal and Kathmandu. Hire a freelance WooCommerce expert for store development with eSewa, Khalti, Fonepay, fast hosting and SEO.',
+    h1: 'WooCommerce Developer & Website Developer in Nepal (Kathmandu)',
     match: /woocommerce/i,
     pricingHeading: 'WooCommerce website development cost in Nepal',
     alternateName: [
+      'WooCommerce Website Developer in Nepal',
+      'WooCommerce Website Developer in Kathmandu',
       'WooCommerce Expert in Nepal',
       'WooCommerce Developer in Nepal',
       'WooCommerce Developer in Kathmandu',
