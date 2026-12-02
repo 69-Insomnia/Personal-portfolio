@@ -17,7 +17,7 @@ import { whatsappUrl } from '@/utils/links';
  * LCP candidate, and a JS-driven entrance here once gated paint until hydration
  * (an 8s LCP). Do not wrap it in `motion.*`.
  */
-const H1_KEYWORD = 'Ecommerce specialist in Nepal';
+const H1_KEYWORD = 'Ecommerce expert in Nepal & Kathmandu';
 
 const DISPLAY_LINES = ['Stores that rank,', 'convert, and grow.'];
 
@@ -88,8 +88,8 @@ export function Hero() {
             </h1>
 
             <p className="measure mt-7 text-lead text-muted">
-              I&apos;m Dipendra Guragain, an ecommerce growth specialist in Kathmandu,
-              Nepal. I help online stores get found on Google, convert more visitors,
+              I&apos;m Dipendra Guragain, an ecommerce expert and e-commerce specialist
+              in Nepal, based in Kathmandu. I help online stores get found on Google, convert more visitors,
               and grow revenue through SEO, Shopify and WooCommerce optimisation,
               conversion rate optimisation, and Google and Meta Ads managed as one
               funnel with one accountable partner.

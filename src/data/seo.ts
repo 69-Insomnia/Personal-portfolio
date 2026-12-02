@@ -271,6 +271,8 @@ export const homeSEO: SEOData = {
    */
   keywords: [
     'Ecommerce Expert & Growth',
+    'E-commerce Expert in Nepal',
+    'E-commerce Specialist in Kathmandu',
     'Ecommerce Expert in Nepal',
     'Ecommerce Expert in Kathmandu',
     'Ecommerce Growth Expert in Nepal',
