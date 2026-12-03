@@ -56,8 +56,17 @@ export function Hero() {
               transition={{ duration: 0.5, ease }}
               className="inline-flex items-center gap-2.5 rounded-full border border-line bg-paper-blur py-1.5 pl-2 pr-4 text-[13px] font-medium text-ink shadow-xs backdrop-blur"
             >
-              <span className="relative flex h-5 w-5 items-center justify-center rounded-full bg-marigold-soft">
-                <span aria-hidden className="pulse-dot h-2 w-2 rounded-full bg-marigold" />
+              {/* Dark green, for this dot only; the shared pulse-dot elsewhere
+                  stays lime. The keyframes live in globals.css. */}
+              <span
+                className="relative flex h-5 w-5 items-center justify-center rounded-full"
+                style={{ backgroundColor: 'rgba(22, 101, 52, 0.15)' }}
+              >
+                <span
+                  aria-hidden
+                  className="pulse-dot h-2 w-2 rounded-full"
+                  style={{ backgroundColor: '#166534', animationName: 'pulse-dot-dark' }}
+                />
               </span>
               Available for projects
             </motion.p>
