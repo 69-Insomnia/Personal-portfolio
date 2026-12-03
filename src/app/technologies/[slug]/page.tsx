@@ -101,10 +101,10 @@ const SEO: Record<string, TechSeo> = {
     ],
   },
   wordpress: {
-    title: 'WordPress Expert in Nepal | WordPress Developer Kathmandu',
+    title: 'WordPress Developer in Nepal | WordPress Website Developer Kathmandu',
     description:
-      'Hire a WordPress expert and freelance WordPress developer in Nepal. Fast, SEO-ready WordPress website design and development in Kathmandu that your team can edit.',
-    h1: 'WordPress Expert & Developer in Nepal',
+      'WordPress developer in Nepal and WordPress website developer in Kathmandu. Hire a freelance WordPress developer for fast, SEO-ready websites your team can edit.',
+    h1: 'WordPress Developer & Website Developer in Nepal, Kathmandu',
     match: /wordpress/i,
     pricingHeading: 'WordPress website development cost in Nepal',
     alternateName: [

@@ -75,7 +75,7 @@ export const PLATFORM_BLURB: Record<string, { place: string; sets: string }> = {
     sets: 'eSewa, Khalti, Fonepay, cash on delivery and bank transfer, plus delivery rules, GA4 and Meta Pixel tracking and SEO-ready categories',
   },
   wordpress: {
-    place: 'a WordPress expert and WordPress developer in Kathmandu, Nepal',
+    place: 'a WordPress developer in Nepal and WordPress website developer in Kathmandu',
     sets: 'contact forms, WhatsApp buttons, GA4 and Meta Pixel tracking, speed fixes and SEO-ready pages',
   },
 };

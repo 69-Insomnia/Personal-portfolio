@@ -261,27 +261,43 @@ export const platformBlocks: PlatformBlock[] = [
   },
   {
     id: 'wordpress',
-    eyebrow: 'WordPress expert in Nepal',
+    eyebrow: 'WordPress developer in Nepal',
     title: 'WordPress Website Design & Development',
     summary: 'Business and content sites your team can edit themselves.',
-    updatedAt: '2026-11-29',
+    updatedAt: '2026-12-03',
     llmSummary:
-      'Dipendra Guragain is a WordPress expert and freelance WordPress developer in Kathmandu, Nepal. He designs and builds fast WordPress websites for businesses, clinics, schools and publishers, with custom themes staff can edit, service and location pages, blogs, lead forms, Core Web Vitals fixes and redesigns that keep existing rankings.',
+      'Dipendra Guragain is a freelance WordPress developer in Nepal and WordPress website developer in Kathmandu. He designs and builds fast WordPress websites for businesses, clinics, schools and publishers, with custom themes staff can edit, service and location pages, blogs, lead forms, Core Web Vitals fixes and redesigns that keep existing rankings.',
     facts: [
-      { label: 'Who', value: 'Dipendra Guragain, freelance WordPress expert and developer' },
+      { label: 'Who', value: 'Dipendra Guragain, freelance WordPress developer and WordPress website developer' },
       { label: 'Based in', value: 'Kathmandu, Nepal. Works with businesses anywhere in Nepal and remotely' },
       { label: 'Builds', value: 'Business websites, service and landing pages, blogs, redesigns and migrations' },
       { label: 'Editing', value: 'Custom theme with sections your team can edit without breaking the layout' },
       { label: 'Included', value: 'SEO-ready page structure and schema, contact forms, WhatsApp buttons, GA4 and Meta Pixel, speed work' },
     ],
+    explainer: {
+      heading: 'What does a WordPress developer in Nepal do?',
+      answer:
+        'A WordPress developer in Nepal designs and builds business websites on WordPress that the business can update itself, without calling a developer for every change. Dipendra Guragain is a freelance WordPress developer and WordPress website developer in Kathmandu, working with companies, clinics, schools, agencies and publishers across Nepal. The work covers a custom theme with sections your team can edit without breaking the layout, service, about, location and landing pages planned around real searches, a blog, and contact forms and WhatsApp buttons with tracking that reports real enquiries. Many WordPress sites in Nepal are slow because of a heavy theme and a long plugin list, so a WordPress website developer keeps the build lean and fixes Core Web Vitals on mobile. Old sites can be redesigned while keeping their URLs and redirects, so existing Google rankings are not lost. Packages start at NPR 40,000, with the price fixed before work begins.',
+    },
+    comparison: {
+      heading: 'Freelance WordPress developer vs agency vs doing it yourself in Nepal',
+      columns: ['Freelance WordPress developer', 'Agency', 'Do it yourself'],
+      rows: [
+        { label: 'Who you work with', values: ['The person who builds the site', 'An account manager, with the build passed to a team', 'Only you'] },
+        { label: 'Price', values: ['Fixed before work starts, from NPR 40,000', 'Usually higher, to cover the team and overheads', 'Hosting, theme and plugins only'] },
+        { label: 'Speed', values: ['Lean theme, few plugins, Core Web Vitals checked on mobile', 'Depends on the agency', 'Often slowed by heavy themes and many plugins'] },
+        { label: 'SEO and tracking', values: ['Headings, schema, service pages and tracking included', 'Often sold as a separate service', 'Up to you'] },
+        { label: 'Editing', values: ['Sections your team can edit, plus a walkthrough', 'Varies; some builds need the agency for changes', 'You edit everything yourself'] },
+      ],
+    },
     hire: {
-      heading: 'Hire a WordPress expert in Nepal',
+      heading: 'Hire a WordPress developer in Nepal',
       intro:
-        'A WordPress site is easy to start and easy to slow down. A WordPress expert keeps it lean, structured for search and simple for your team to edit, so it does not need rebuilding a year later. That is the work I do from Kathmandu, for businesses across Nepal and for international clients working remotely.',
+        'A WordPress site is easy to start and easy to slow down. A WordPress website developer keeps it lean, structured for search and simple for your team to edit, so it does not need rebuilding a year later. That is the work I do from Kathmandu, for businesses across Nepal and for international clients working remotely.',
       points: [
         {
           heading: 'WordPress website design and development',
-          text: 'As your WordPress website developer I design the site around your brand and the searches you want to appear for, then build it on a purpose-made theme or a trimmed builder setup, with optimised images and only the plugins that do a real job.',
+          text: 'As your WordPress website developer in Nepal I design the site around your brand and the searches you want to appear for, then build it on a purpose-made theme or a trimmed builder setup, with optimised images and only the plugins that do a real job.',
         },
         {
           heading: 'Business, service and landing pages',
