@@ -580,22 +580,22 @@ const serviceOrder: UnnumberedService[] = [
      * Targets the "ecommerce marketing expert/specialist/services/agency in
      * Nepal/Kathmandu" cluster. Kept distinct from `ecommerce-growth` (the
      * full-funnel / store-side page) by owning the acquisition and retention
-     * half: ads, social, WhatsApp, email, influencer and launch campaigns.
+     * half: ads, social, WhatsApp, influencer and launch campaigns.
      * The two pages link to each other rather than competing for one query.
      * H1 is overridden in `services/[slug]/page.tsx` (ECOMMERCE_MARKETING_H1).
      */
     title: 'Ecommerce Marketing Services',
     seoTitle: 'Ecommerce Marketing Expert in Nepal | Kathmandu Specialist',
     shortDescription:
-      'Ecommerce marketing expert in Nepal: Meta and Google Ads, social, WhatsApp, email and retention campaigns that bring online stores in Kathmandu profitable orders.',
+      'Ecommerce marketing expert in Nepal: Meta and Google Ads, social media and WhatsApp campaigns that bring online stores in Kathmandu profitable orders.',
     description:
-      'I am Dipendra Guragain, an ecommerce marketing expert in Nepal based in Kathmandu. I help online stores get more profitable orders by planning and running the marketing that brings buyers to the store and brings them back: Meta and Instagram ads, Google Shopping and Search ads, TikTok and social content, WhatsApp marketing, email and SMS retention, influencer and launch campaigns, and festive sales such as Dashain, Tihar and New Year. Every campaign is tied to conversion tracking, so the result is measured in orders, cost per purchase and return on ad spend rather than likes or reach. Ecommerce marketing in Nepal has its own realities, including cash on delivery, eSewa and Khalti payments, WhatsApp-first buyers and Romanized Nepali search terms, and the campaigns are built around them. One person owns the strategy, the ads and the reporting, from the first audit to the monthly review.',
+      'I am Dipendra Guragain, an ecommerce marketing expert in Nepal based in Kathmandu. I help online stores get more profitable orders by planning and running the marketing that brings buyers to the store and brings them back: Meta and Instagram ads, Google Shopping and Search ads, TikTok and social content, WhatsApp marketing, influencer and launch campaigns, and festive sales such as Dashain, Tihar and New Year. Every campaign is tied to conversion tracking, so the result is measured in orders, cost per purchase and return on ad spend rather than likes or reach. Ecommerce marketing in Nepal has its own realities, including cash on delivery, eSewa and Khalti payments, WhatsApp-first buyers and Romanized Nepali search terms, and the campaigns are built around them. One person owns the strategy, the ads and the reporting, from the first audit to the monthly review.',
     body: [
       {
         heading: 'What does an ecommerce marketing expert in Nepal do?',
         paragraphs: [
           'An ecommerce marketing expert plans and runs the channels that bring buyers to an online store and turn first orders into repeat customers. In practice that means choosing which channels deserve the budget, building the ads and offers, setting up the tracking that proves which ones sell, and improving the numbers month after month.',
-          'For stores in Kathmandu and across Nepal, the work usually combines Meta and Instagram ads for discovery, Google Search and Shopping ads for buyers who already know what they want, WhatsApp for the conversation that closes the sale, and email or SMS to bring customers back for a second purchase.',
+          'For stores in Kathmandu and across Nepal, the work usually combines Meta and Instagram ads for discovery, Google Search and Shopping ads for buyers who already know what they want, WhatsApp for the conversation that closes the sale, and retargeting ads and WhatsApp follow-ups to bring customers back for a second purchase.',
         ],
       },
       {
@@ -607,7 +607,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'Which ecommerce marketing services do you offer?',
         paragraphs: [
-          'Paid social on Facebook, Instagram and TikTok; Google Search, Shopping and Performance Max campaigns; WhatsApp Business marketing and automation; email and SMS flows for abandoned carts, post-purchase and win-back; influencer and creator campaigns; product launch and festive sale campaigns; and the analytics, pixel and Conversions API setup that makes all of it measurable.',
+          'Paid social on Facebook, Instagram and TikTok; Google Search, Shopping and Performance Max campaigns; WhatsApp Business marketing and automation, including abandoned cart and repeat-order follow-ups; influencer and creator campaigns; product launch and festive sale campaigns; and the analytics, pixel and Conversions API setup that makes all of it measurable.',
           'Search visibility for product and category pages is handled through my SEO services, and storefront fixes through ecommerce growth work, so a campaign is never sending paid traffic to a page that cannot convert it.',
         ],
       },
@@ -621,7 +621,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'How quickly can ecommerce marketing show results?',
         paragraphs: [
-          'Paid campaigns can start producing orders within the first one to two weeks once tracking and creatives are live, but the first month is mostly learning which products, audiences and offers are profitable. Retention flows such as abandoned cart and post-purchase messages usually pay back within the first month because they work on customers you already have.',
+          'Paid campaigns can start producing orders within the first one to two weeks once tracking and creatives are live, but the first month is mostly learning which products, audiences and offers are profitable. Retargeting and WhatsApp follow-ups to past visitors and buyers usually pay back within the first month because they work on customers you already have.',
           'Organic results from SEO and content take longer, typically three to six months. Anyone promising guaranteed first-page Google rankings or a fixed ROAS before seeing your store is guessing.',
         ],
       },
@@ -634,7 +634,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'How is ecommerce marketing priced?',
         paragraphs: [
-          'Ecommerce marketing starts from NPR 15,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking, catalogue feeds and email flows is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in.',
+          'Ecommerce marketing starts from NPR 15,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking and catalogue feeds is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in.',
         ],
       },
     ],
@@ -642,7 +642,7 @@ const serviceOrder: UnnumberedService[] = [
     deliverables: [
       'Ecommerce marketing audit and channel plan',
       'Meta, Instagram and Google Shopping campaigns',
-      'WhatsApp, email and SMS retention flows',
+      'WhatsApp marketing and retargeting for repeat orders',
       'Pixel, Conversions API and GA4 purchase tracking',
       'Monthly report on orders, ROAS and cost per purchase',
     ],

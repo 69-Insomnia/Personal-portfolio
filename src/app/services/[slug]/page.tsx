@@ -56,6 +56,29 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
+/**
+ * Extra FAQs for /services/ecommerce-marketing, which targets "ecommerce
+ * marketing expert in Nepal" and "… in Kathmandu". Appended after the
+ * admin's FAQs.
+ */
+const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
+  {
+    question: 'Can I hire an ecommerce marketing expert in Nepal?',
+    answer:
+      'Yes. Dipendra Guragain is an ecommerce marketing expert in Nepal, based in Kathmandu, who works only with online stores: Meta and Google Ads, social media and WhatsApp campaigns, all measured in orders, cost per purchase and return on ad spend.',
+  },
+  {
+    question: 'Where can I find an ecommerce marketing expert in Kathmandu?',
+    answer:
+      'I am based in Kathmandu and work with online stores in the valley and across Nepal. You can meet in Kathmandu or work over WhatsApp and video calls, and you deal directly with the person running your campaigns.',
+  },
+  {
+    question: 'What results has your ecommerce marketing produced?',
+    answer:
+      'One Meta Ads campaign for a camera and drone retailer started 143 WhatsApp chats in 2 days at NPR 5–7 per chat, and Nano Store grew to more than 15,000 monthly organic visits. Both are written up on this site with the details of what was done.',
+  },
+];
+
 const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
   {
     question: 'Who is a professional website developer in Nepal?',
@@ -321,6 +344,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     );
   }
 
+  // Pinned so the page targets "ecommerce marketing expert in Nepal /
+  // Kathmandu" only; the database title used to add "Kathmandu Specialist".
+  if (slug === 'ecommerce-marketing') {
+    const title = 'Ecommerce Marketing Expert in Nepal, Kathmandu | Dipendra Guragain';
+    return buildMetadata(
+      { ...serviceSEO(service, meta), title, ogTitle: title, twitterTitle: title },
+      settings,
+    );
+  }
+
   return buildMetadata(serviceSEO(service, meta), settings);
 }
 
@@ -411,7 +444,7 @@ export default async function ServicePage({ params }: PageProps) {
       : isEcommerceGrowth
         ? ECOMMERCE_GROWTH_H1
         : service.slug === 'ecommerce-marketing'
-          ? 'Ecommerce Marketing Expert in Nepal (Kathmandu)'
+          ? 'Ecommerce Marketing Expert in Nepal, Kathmandu'
           : service.slug === 'seo-services'
             ? 'Ecommerce SEO Expert in Nepal (Kathmandu)'
             : service.slug === 'google-ads'
@@ -475,7 +508,9 @@ export default async function ServicePage({ params }: PageProps) {
     ? mergeFaqs(serviceFaqs, WEB_DEVELOPMENT_FAQ_BOOSTERS)
     : isPlatformPage
       ? mergeFaqs(PLATFORM_FAQS, serviceFaqs)
-      : serviceFaqs;
+      : service.slug === 'ecommerce-marketing'
+        ? mergeFaqs(serviceFaqs, ECOMMERCE_MARKETING_FAQ_BOOSTERS)
+        : serviceFaqs;
   const answerBlock = (isPlatformPage ? PLATFORM_ANSWER : undefined) ?? seoMeta?.aiAnswer ??
     (service.slug === 'web-development'
       ? 'Dipendra Guragain is a web developer in Nepal and a website developer in Kathmandu building responsive business websites, ecommerce websites and custom web applications for businesses that need a faster, better-converting online presence. The work covers planning, UX and layout, frontend development, backend integration, ecommerce setup, analytics tracking and launch support. For projects that need more flexibility, I build with React and Next.js. For businesses that need simpler day-to-day editing, I can build on WordPress or Shopify. The goal is always a secure, SEO-friendly, performance-focused website that is easy to maintain and ready to support real business growth in Nepal.'
@@ -484,7 +519,7 @@ export default async function ServicePage({ params }: PageProps) {
   const serviceAuthorSummary = isDigitalMarketing
     ? DM_AUTHOR_SUMMARY
     : isEcomMarketing
-      ? 'I am an ecommerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, WhatsApp, email and retention campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
+      ? 'I am an ecommerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, social media and WhatsApp campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
     : service.slug === 'web-development'
       ? 'I help businesses in Kathmandu and across Nepal build modern, high-performing websites that combine clean design, seamless functionality, and SEO-friendly development to turn visitors into customers.'
       : `I help businesses in Kathmandu and across Nepal with ${service.title.toLowerCase()} that is practical, well-structured and built around the goals of the business rather than a generic template.`;
@@ -699,7 +734,13 @@ export default async function ServicePage({ params }: PageProps) {
                     variant="outline"
                     size="lg"
                   >
-                    {relatedProjects[0] ? `See ${relatedProjects[0].title}` : 'See Related Work'}
+                    {/* Only the part after the colon: the full SEO title
+                        ("E-commerce SEO Expert in Nepal: Nano Store Case
+                        Study") wrapped to three lines and overflowed the
+                        fixed-height pill on narrow screens. */}
+                    {relatedProjects[0]
+                      ? `See ${relatedProjects[0].title.split(': ').pop()}`
+                      : 'See Related Work'}
                   </Button>
                 </div>
               </Reveal>
@@ -740,6 +781,57 @@ export default async function ServicePage({ params }: PageProps) {
             </div>
           ) : null}
 
+          {/* Proof for the ecommerce marketing page. Every figure here is
+              already published elsewhere on the site (homepage stats, the
+              Nano Store case study and the Meta Ads WhatsApp article), so
+              nothing on this page is a claim the site does not support. */}
+          {isEcomMarketing ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="Results" />
+              </div>
+              <div className="lg:col-span-8 lg:col-start-5">
+                <section>
+                  <h2 className="max-w-2xl font-display text-h3">
+                    Ecommerce marketing expert in Kathmandu, with results you can check
+                  </h2>
+                  <p className="mt-5 max-w-2xl leading-relaxed text-muted">
+                    As an ecommerce marketing expert in Nepal I publish the numbers behind
+                    the work, so you can judge it before hiring me:
+                  </p>
+                  <dl className="mt-6 grid max-w-2xl gap-4 sm:grid-cols-3">
+                    {[
+                      { value: '143', label: 'WhatsApp chats in 2 days from one Meta Ads campaign' },
+                      { value: 'NPR 5–7', label: 'Cost per WhatsApp chat on that campaign' },
+                      { value: '15,000+', label: 'Monthly organic visits for Nano Store' },
+                    ].map((stat) => (
+                      <Card key={stat.label} className="p-5">
+                        <dt className="text-sm text-muted">{stat.label}</dt>
+                        <dd className="mt-2 font-display text-h3 text-ink">{stat.value}</dd>
+                      </Card>
+                    ))}
+                  </dl>
+                  <p className="mt-6 max-w-2xl leading-relaxed text-muted">
+                    Read how they were done:{' '}
+                    <Link
+                      href="/blog/meta-ads-whatsapp-chats-nepal"
+                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      Meta Ads that start WhatsApp chats in Nepal
+                    </Link>{' '}
+                    and{' '}
+                    <Link
+                      href="/work/nano-store-ecommerce-seo"
+                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      the Nano Store ecommerce case study
+                    </Link>
+                    .
+                  </p>
+                </section>
+              </div>
+            </div>
+          ) : null}
 
           {/* Long-form body. Headings are written as questions because that is
               the shape answer engines and featured snippets extract. */}
@@ -893,13 +985,13 @@ export default async function ServicePage({ params }: PageProps) {
                       {profile.name}
                     </Link>
                     <p className="mt-1 text-sm font-medium text-accent">
-                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal & Kathmandu' : 'Web Development Expert in Kathmandu, Nepal'}
+                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
                     {isEcomMarketing ? (
                       <>
                         <p className="mt-3 leading-relaxed text-muted">
-                          From Facebook and Instagram ads to Google Shopping, WhatsApp and email flows, I plan and run the marketing that brings buyers to your store and brings them back for a second order.
+                          From Facebook and Instagram ads to Google Shopping and WhatsApp, I plan and run the marketing that brings buyers to your store and brings them back for a second order.
                         </p>
                         <p className="mt-3 leading-relaxed text-muted">
                           Every campaign is built around cash on delivery, eSewa and Khalti realities in Nepal, with Pixel and Conversions API tracking and a monthly report on orders, cost per purchase and return on ad spend.
