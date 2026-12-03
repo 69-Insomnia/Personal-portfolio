@@ -58,10 +58,10 @@ const SEO: Record<string, TechSeo> = {
    * Developer in Nepal", which the H1, description and copy still carry.
    */
   shopify: {
-    title: 'Shopify Website Developer in Nepal | Shopify Expert Kathmandu',
+    title: 'Shopify Developer in Nepal | Shopify Website Developer Kathmandu',
     description:
-      'Shopify website developer and expert in Nepal and Kathmandu. Hire a professional freelance Shopify developer for store development with eSewa, Khalti, COD, SEO and fast pages.',
-    h1: 'Shopify Website Developer & Expert in Nepal (Kathmandu)',
+      'Shopify developer in Nepal and Shopify website developer in Kathmandu. Hire a freelance Shopify developer for store builds with eSewa, Khalti, COD, SEO and fast pages.',
+    h1: 'Shopify Developer & Website Developer in Nepal, Kathmandu',
     match: /shopify/i,
     pricingHeading: 'Shopify website development cost in Nepal',
     alternateName: [
@@ -82,10 +82,10 @@ const SEO: Record<string, TechSeo> = {
   },
   // Retargeted 2026-11-29 the same way as Shopify above.
   woocommerce: {
-    title: 'WooCommerce Developer in Nepal | Website Developer Kathmandu',
+    title: 'WooCommerce Developer in Nepal | WooCommerce Website Developer Kathmandu',
     description:
-      'WooCommerce developer and website developer in Nepal and Kathmandu. Hire a freelance WooCommerce expert for store development with eSewa, Khalti, Fonepay, fast hosting and SEO.',
-    h1: 'WooCommerce Developer & Website Developer in Nepal (Kathmandu)',
+      'WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. Hire a freelance WooCommerce developer for stores with eSewa, Khalti, Fonepay and SEO.',
+    h1: 'WooCommerce Developer & Website Developer in Nepal, Kathmandu',
     match: /woocommerce/i,
     pricingHeading: 'WooCommerce website development cost in Nepal',
     alternateName: [
@@ -342,6 +342,18 @@ export default async function TechnologyPage({ params }: PageProps) {
             </div>
           </div>
 
+          {block.explainer ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="In Short" />
+              </div>
+              <section className="lg:col-span-8 lg:col-start-5">
+                <h2 className="max-w-2xl font-display text-h3">{block.explainer.heading}</h2>
+                <p className="mt-5 max-w-2xl leading-relaxed text-muted">{block.explainer.answer}</p>
+              </section>
+            </div>
+          ) : null}
+
           {facts.length ? (
             <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
               <div className="lg:col-span-3">
@@ -401,6 +413,47 @@ export default async function TechnologyPage({ params }: PageProps) {
                   </>
                 ) : null}
               </div>
+            </div>
+          ) : null}
+
+          {block.comparison ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="Compare" />
+              </div>
+              <section className="min-w-0 lg:col-span-8 lg:col-start-5">
+                <h2 className="max-w-2xl font-display text-h3">{block.comparison.heading}</h2>
+                <div className="mt-6 overflow-x-auto rounded-card border border-line">
+                  <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                    <thead className="bg-surface">
+                      <tr>
+                        <th scope="col" className="px-4 py-3 font-semibold text-ink">
+                          <span className="sr-only">Compared on</span>
+                        </th>
+                        {block.comparison.columns.map((column) => (
+                          <th key={column} scope="col" className="px-4 py-3 font-semibold text-ink">
+                            {column}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-line">
+                      {block.comparison.rows.map((row) => (
+                        <tr key={row.label}>
+                          <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
+                            {row.label}
+                          </th>
+                          {row.values.map((value, i) => (
+                            <td key={i} className="px-4 py-3 align-top leading-snug text-muted">
+                              {value}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
             </div>
           ) : null}
 
