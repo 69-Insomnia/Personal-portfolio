@@ -43,7 +43,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
   'web-development': {
     ...EMPTY,
     projects: ['nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
-    posts: ['shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal', 'restaurant-qr-ordering-system-nepal'],
+    posts: ['ecommerce-website-cost-nepal', 'hire-ecommerce-website-developer-nepal', 'ecommerce-website-features-checklist-nepal', 'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal'],
   },
   'seo-services': {
     ...EMPTY,
@@ -143,6 +143,22 @@ const PROJECT_RELATIONS: Record<string, Relations> = {
  * from two sides, and linking them is the clearest single edge on the site.
  */
 const POST_RELATIONS: Record<string, Relations> = {
+  // The three "ecommerce website developer in Nepal" articles (2026-12-05).
+  'ecommerce-website-cost-nepal': {
+    ...EMPTY,
+    services: ['web-development', 'shopify-woocommerce-wordpress'],
+    projects: ['nano-store-ecommerce-seo', 'resthru'],
+  },
+  'ecommerce-website-features-checklist-nepal': {
+    ...EMPTY,
+    services: ['web-development', 'seo-services'],
+    projects: ['nano-store-ecommerce-seo'],
+  },
+  'hire-ecommerce-website-developer-nepal': {
+    ...EMPTY,
+    services: ['web-development', 'shopify-woocommerce-wordpress'],
+    projects: ['nano-store-ecommerce-seo', 'resthru'],
+  },
   'how-to-grow-ecommerce-in-nepal-2026': {
     ...EMPTY,
     // The brief's own instruction: link from the article to the service page

@@ -1,4 +1,5 @@
 import type { BlogPost } from '@/types';
+import { ecommerceDeveloperPosts } from './blog-ecommerce-developer';
 
 /**
  * Articles. Written from real project work: no invented metrics, no client
@@ -20,6 +21,7 @@ import type { BlogPost } from '@/types';
  *    Recount it when the body changes.
  */
 export const blogPosts: BlogPost[] = [
+  ...ecommerceDeveloperPosts,
   {
     slug: "esewa-khalti-payment-integration-guide",
     title: "eSewa and Khalti Payment Integration for Your Website: A Practical Guide for Nepal",
