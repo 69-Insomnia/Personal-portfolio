@@ -595,7 +595,7 @@ export function breadcrumbNode(items: Array<{ name: string; path: string }>): No
  * into `src/data/pricing.ts`, this begins emitting on its own.
  *
  * `minPrice` inside a `PriceSpecification`, rather than a bare `price`. Every
- * figure on that page is a floor, not a quote — "from NPR 45,000" — and a
+ * figure on that page is a floor, not a quote — "from NPR 40,000" — and a
  * plain `price` property would state it as the actual cost. `minPrice` is the
  * property schema.org provides for exactly this, and getting it wrong is the
  * kind of inaccuracy that a price-sensitive query is most likely to expose.

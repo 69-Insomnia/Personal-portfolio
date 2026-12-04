@@ -25,7 +25,7 @@ export function Expertise({ showAllServices = true, data }: ExpertiseProps) {
         <SectionHeading
           label="Expertise"
           title="What I do"
-          description="Seven things, and they overlap more than a list suggests. Most projects use three or four of them."
+          description="Eleven services, and they overlap more than a list suggests. Most projects use three or four of them."
           action={
             showAllServices ? (
               <Button href="/services" variant="ghost" showArrow className="self-start">

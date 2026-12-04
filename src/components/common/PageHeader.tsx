@@ -31,6 +31,11 @@ interface PageHeaderProps {
   breadcrumb?: Array<{ name: string; path: string }>;
   /** Rendered directly under the description — topic chips, tags. */
   footer?: ReactNode;
+  /**
+   * Show the description as a card instead of the ruled side note, with an
+   * optional line of extra detail (e.g. starting prices) at the bottom.
+   */
+  descriptionCard?: { extra?: ReactNode };
 }
 
 /**
@@ -56,6 +61,7 @@ export function PageHeader({
   meta,
   breadcrumb,
   footer,
+  descriptionCard,
 }: PageHeaderProps) {
   return (
     <Section className="relative overflow-hidden border-b border-line bg-subtle pb-14 pt-32 md:pb-16 md:pt-40 lg:pb-20 lg:pt-44">
@@ -80,7 +86,14 @@ export function PageHeader({
             <RevealText as="h1" text={title} className="mt-6 text-h1" />
             {meta}
           </div>
-          {description ? (
+          {description && descriptionCard ? (
+            <div className="rounded-card border border-line bg-surface p-5 shadow-xs sm:p-6 lg:col-span-5 lg:col-start-8 lg:self-end">
+              <p className="text-[0.975rem] leading-relaxed text-ink">{description}</p>
+              {descriptionCard.extra ? (
+                <div className="mt-4 border-t border-line pt-4 text-sm text-muted">{descriptionCard.extra}</div>
+              ) : null}
+            </div>
+          ) : description ? (
             <p className="measure border-l-2 border-marigold pl-5 text-[0.975rem] leading-relaxed text-muted lg:col-span-4 lg:col-start-9 lg:self-end lg:pl-6">
               {description}
             </p>

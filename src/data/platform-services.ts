@@ -20,7 +20,7 @@ export const PLATFORM_SLUG = 'shopify-woocommerce-wordpress';
 export const PLATFORM_TITLE =
   'Shopify, WooCommerce & WordPress Development in Nepal';
 export const PLATFORM_DESCRIPTION =
-  'Shopify, WooCommerce and WordPress development in Nepal. Compare the three platforms, their prices and local payments (eSewa, Khalti, COD), then choose the right build.';
+  'Shopify, WooCommerce and WordPress developer in Nepal. Stores with eSewa, Khalti and COD from NPR 60,000; WordPress websites from NPR 40,000.';
 
 import { platformBlocks as ecommerceBlocks } from './platform-blocks';
 import { webBlocks } from './platform-blocks-web';
@@ -31,7 +31,7 @@ export const techBlocks = [...ecommerceBlocks, ...webBlocks];
 export type { PlatformBlock } from './platform-blocks';
 
 export const PLATFORM_ANSWER =
-  'Dipendra Guragain is a Shopify developer, WooCommerce developer and WordPress developer in Nepal, based in Kathmandu. He builds online stores and business websites on the platform that fits the business: Shopify for hosted, low-maintenance stores, WooCommerce for stores that need local payment gateways such as eSewa, Khalti and Fonepay and full control, and WordPress for business and content sites. Every build includes SEO foundations, mobile speed work and tracking.';
+  'Dipendra Guragain is a Shopify, WooCommerce and WordPress developer in Nepal, based in Kathmandu. He builds online stores and business websites on the platform that fits the business: Shopify for hosted, low-maintenance stores, WooCommerce for stores that need eSewa, Khalti and Fonepay connected directly and full control, and WordPress for business sites a team can edit. Every build includes SEO foundations, mobile speed work and tracking. Online stores start from NPR 60,000 and WordPress websites from NPR 40,000, with the price fixed before work starts.';
 
 export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
   {
@@ -77,17 +77,17 @@ export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'How much does a Shopify or WooCommerce website cost in Nepal?',
     answer:
-      'Build packages start at NPR 40,000 (Basic: theme setup, 5 pages, 20 products, mobile responsive, basic SEO), then NPR 75,000 (Professional), NPR 150,000 (Custom) and NPR 250,000+ (Advanced, with custom development, automation, migration and integrations). Monthly services are Basic SEO at NPR 20,000, Advanced SEO at NPR 35,000, Basic maintenance at NPR 8,000 and Advanced maintenance at NPR 15,000. I confirm a fixed price before the build begins.',
+      'Shopify and WooCommerce store packages start at NPR 60,000 and WordPress websites at NPR 40,000 (Basic: theme setup, 5 pages, mobile responsive, basic SEO), then NPR 75,000 (Professional), NPR 150,000 (Custom) and NPR 250,000+ (Advanced, with custom development, automation, migration and integrations). Monthly services are Basic SEO at NPR 20,000, Advanced SEO at NPR 35,000, Basic maintenance at NPR 8,000 and Advanced maintenance at NPR 15,000. I confirm a fixed price before the build begins.',
   },
   {
     question: 'What is the price of a Shopify website in Nepal?',
     answer:
-      'A Shopify store starts at NPR 40,000 for the Basic package and goes to NPR 75,000 for Professional, NPR 150,000 for Custom (custom Liquid sections, advanced product pages, integrations) and NPR 250,000+ for Advanced. SEO costs NPR 20,000 or NPR 35,000 a month and maintenance NPR 8,000 or NPR 15,000 a month.',
+      'A Shopify store starts at NPR 60,000 for the Basic package and goes to NPR 75,000 for Professional, NPR 150,000 for Custom (custom Liquid sections, advanced product pages, integrations) and NPR 250,000+ for Advanced. SEO costs NPR 20,000 or NPR 35,000 a month and maintenance NPR 8,000 or NPR 15,000 a month.',
   },
   {
     question: 'What is the price of a WooCommerce website in Nepal?',
     answer:
-      'A WooCommerce store uses the same packages: NPR 40,000 Basic, NPR 75,000 Professional, NPR 150,000 Custom and NPR 250,000+ Advanced. Monthly SEO and maintenance services are priced separately, from NPR 8,000 a month.',
+      'A WooCommerce store uses the same packages: NPR 60,000 Basic, NPR 75,000 Professional, NPR 150,000 Custom and NPR 250,000+ Advanced. Monthly SEO and maintenance services are priced separately, from NPR 8,000 a month.',
   },
   {
     question: 'What is the price of a WordPress website in Nepal?',
@@ -140,7 +140,7 @@ export const PLATFORM_KEYWORD_FAQS: Array<{ question: string; answer: string }> 
   {
     question: 'Can I hire a freelance Shopify developer in Nepal?',
     answer:
-      'Yes. I work as a Shopify freelancer in Nepal, so you deal with the person building your store rather than an account manager. Scope and price are fixed before work starts, builds start at NPR 40,000, and you review everything on a development store before launch.',
+      'Yes. I work as a Shopify freelancer in Nepal, so you deal with the person building your store rather than an account manager. Scope and price are fixed before work starts, builds start at NPR 60,000, and you review everything on a development store before launch.',
   },
   {
     question: 'What is the difference between a Shopify expert and a Shopify developer?',
@@ -180,7 +180,7 @@ export const PLATFORM_KEYWORD_FAQS: Array<{ question: string; answer: string }> 
   {
     question: 'Can I hire a freelance WooCommerce developer in Nepal?',
     answer:
-      'Yes. I work as a WooCommerce freelancer in Nepal, so you deal with the person building your store rather than an account manager. Scope and price are fixed before work starts, builds start at NPR 40,000, and you review everything on a staging copy before launch.',
+      'Yes. I work as a WooCommerce freelancer in Nepal, so you deal with the person building your store rather than an account manager. Scope and price are fixed before work starts, builds start at NPR 60,000, and you review everything on a staging copy before launch.',
   },
   {
     question: 'Can WooCommerce accept eSewa, Khalti and Fonepay in Nepal?',
@@ -248,7 +248,7 @@ export const WEB_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'How much does website development cost in Nepal?',
     answer:
-      'Web development packages start at NPR 30,000 for a Basic site, then NPR 70,000 (Professional), NPR 130,000 (Custom) and NPR 200,000+ (Advanced web applications). Monthly SEO is NPR 20,000 or NPR 35,000 and maintenance NPR 8,000 or NPR 15,000. A fixed price is confirmed before the build starts.',
+      'Web development packages start at NPR 40,000 for a Basic site, then NPR 70,000 (Professional), NPR 130,000 (Custom) and NPR 200,000+ (Advanced web applications). Monthly SEO is NPR 20,000 or NPR 35,000 and maintenance NPR 8,000 or NPR 15,000. A fixed price is confirmed before the build starts.',
   },
   {
     question: 'Which is better for my website: React, Next.js, Node.js or Laravel?',

@@ -20,7 +20,7 @@ import { mailtoUrl, whatsappUrl } from '@/utils/links';
  * years it cannot support is the fastest way to lose the room in a client call.
  */
 /** Split by hand — the breaks are a typographic decision, not the measure's. */
-const HEADLINE = ['Web Development, SEO,', 'Marketing & Ecommerce Growth --', 'All in One.'];
+const HEADLINE = ['Web Development, SEO,', 'Marketing & Ecommerce Growth,', 'All in One.'];
 
 const BIO = [
   "I'm Dipendra Guragain, a Web Developer, SEO Specialist, and Ecommerce Growth enthusiast based in Kathmandu, Nepal. I work across web development, search engine optimization (SEO), Google Ads, Meta Ads, and digital marketing, helping businesses build their online presence, reach the right audience, and grow their sales.",

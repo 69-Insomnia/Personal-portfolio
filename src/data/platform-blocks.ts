@@ -71,14 +71,14 @@ export const platformBlocks: PlatformBlock[] = [
     explainer: {
       heading: 'What does a Shopify developer in Nepal do?',
       answer:
-        'A Shopify developer in Nepal builds and sets up online stores on Shopify for businesses that sell to Nepali customers. Dipendra Guragain is a freelance Shopify developer and Shopify website developer in Kathmandu. The work covers choosing or customising the theme, building mobile-first product and collection pages, and planning checkout around how people in Nepal pay: Shopify Payments is not offered in Nepal, so stores use cash on delivery, bank transfer, and eSewa or Khalti through apps or a custom flow. A Shopify website developer also sets up delivery zones and shipping rates, SEO-ready collections, metadata and schema, and GA4 and Meta Pixel tracking tested with a real order. New stores are built on a development store you review before launch, and existing stores can be migrated from WooCommerce or Instagram selling without losing the URLs that already rank. Packages start at NPR 40,000, with the price fixed before work begins.',
+        'A Shopify developer in Nepal builds and sets up online stores on Shopify for businesses that sell to Nepali customers. Dipendra Guragain is a freelance Shopify developer and Shopify website developer in Kathmandu. The work covers choosing or customising the theme, building mobile-first product and collection pages, and planning checkout around how people in Nepal pay: Shopify Payments is not offered in Nepal, so stores use cash on delivery, bank transfer, and eSewa or Khalti through apps or a custom flow. A Shopify website developer also sets up delivery zones and shipping rates, SEO-ready collections, metadata and schema, and GA4 and Meta Pixel tracking tested with a real order. New stores are built on a development store you review before launch, and existing stores can be migrated from WooCommerce or Instagram selling without losing the URLs that already rank. Packages start at NPR 60,000, with the price fixed before work begins.',
     },
     comparison: {
       heading: 'Freelance Shopify developer vs agency vs doing it yourself in Nepal',
       columns: ['Freelance Shopify developer', 'Agency', 'Do it yourself'],
       rows: [
         { label: 'Who you work with', values: ['The person who builds the store', 'An account manager, with the build passed to a team', 'Only you'] },
-        { label: 'Price', values: ['Fixed before work starts, from NPR 40,000', 'Usually higher, to cover the team and overheads', 'Shopify plan and apps only'] },
+        { label: 'Price', values: ['Fixed before work starts, from NPR 60,000', 'Usually higher, to cover the team and overheads', 'Shopify plan and apps only'] },
         { label: 'Local payments', values: ['COD, bank transfer and eSewa or Khalti planned before design', 'Depends on the agency', 'You set up and test them yourself'] },
         { label: 'SEO and tracking', values: ['Collections, schema, GA4 and Meta Pixel included', 'Often sold as a separate service', 'Up to you'] },
         { label: 'After launch', values: ['Support window, monthly maintenance optional', 'Support contract', 'You fix issues yourself'] },
@@ -174,7 +174,7 @@ export const platformBlocks: PlatformBlock[] = [
     explainer: {
       heading: 'What does a WooCommerce developer in Nepal do?',
       answer:
-        'A WooCommerce developer in Nepal builds online stores on WordPress with the WooCommerce plugin, for businesses that want full control over checkout, hosting and data. Dipendra Guragain is a freelance WooCommerce developer and WooCommerce website developer in Kathmandu. The main reason Nepali stores choose WooCommerce is payments: eSewa, Khalti and Fonepay can be connected directly and tested end to end with real orders, alongside bank transfer and cash on delivery. A WooCommerce website developer also writes the checkout rules a store actually needs, such as delivery by district, minimum orders, wholesale prices or deposit payments, and sets up fast hosting, security, backups and updates so plugins do not break the store. Every build includes SEO-ready categories and product pages and GA4 and Meta Pixel tracking. Packages start at NPR 40,000, with the scope and price fixed before work begins.',
+        'A WooCommerce developer in Nepal builds online stores on WordPress with the WooCommerce plugin, for businesses that want full control over checkout, hosting and data. Dipendra Guragain is a freelance WooCommerce developer and WooCommerce website developer in Kathmandu. The main reason Nepali stores choose WooCommerce is payments: eSewa, Khalti and Fonepay can be connected directly and tested end to end with real orders, alongside bank transfer and cash on delivery. A WooCommerce website developer also writes the checkout rules a store actually needs, such as delivery by district, minimum orders, wholesale prices or deposit payments, and sets up fast hosting, security, backups and updates so plugins do not break the store. Every build includes SEO-ready categories and product pages and GA4 and Meta Pixel tracking. Packages start at NPR 60,000, with the scope and price fixed before work begins.',
     },
     comparison: {
       heading: 'WooCommerce vs Shopify for an online store in Nepal',
@@ -185,7 +185,7 @@ export const platformBlocks: PlatformBlock[] = [
         { label: 'Checkout rules', values: ['Delivery by district, minimum orders, wholesale and deposit payments', 'Limited to what Shopify and its apps allow'] },
         { label: 'Maintenance', values: ['Plugin, WordPress and security updates needed', 'Platform updates handled by Shopify'] },
         { label: 'Best for', values: ['Stores that need local gateways and full control', 'First stores and small teams that want low maintenance'] },
-        { label: 'Starting price', values: ['From NPR 40,000', 'From NPR 40,000'] },
+        { label: 'Starting price', values: ['From NPR 60,000', 'From NPR 60,000'] },
       ],
     },
     hire: {

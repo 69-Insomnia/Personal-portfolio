@@ -20,10 +20,11 @@ export interface MonthlyService {
   npr: number;
 }
 
-const packages = (custom: string): PricePackage[] => [
+/** `basicNpr`: stores (Shopify, WooCommerce) start at NPR 60,000, WordPress sites at NPR 40,000. */
+const packages = (custom: string, basicNpr: number): PricePackage[] => [
   {
     name: 'Basic',
-    npr: 40000,
+    npr: basicNpr,
     included: 'Theme setup, 5 pages, 20 products, mobile responsive, basic SEO',
   },
   {
@@ -45,9 +46,16 @@ const packages = (custom: string): PricePackage[] => [
 ];
 
 export const PACKAGES_BY_PLATFORM: Record<string, PricePackage[]> = {
-  shopify: packages('Custom Liquid sections, advanced product pages, integrations, custom design'),
-  woocommerce: packages('Custom theme sections, advanced product pages, integrations, custom design'),
-  wordpress: packages('Custom theme sections, advanced page layouts, integrations, custom design'),
+  shopify: packages('Custom Liquid sections, advanced product pages, integrations, custom design', 60000),
+  woocommerce: packages('Custom theme sections, advanced product pages, integrations, custom design', 60000),
+  wordpress: packages('Custom theme sections, advanced page layouts, integrations, custom design', 40000).map(
+    (pack) =>
+      pack.name === 'Basic'
+        ? { ...pack, included: 'Theme setup, 5 pages, mobile responsive, contact form, basic SEO' }
+        : pack.name === 'Professional'
+          ? { ...pack, included: 'Customized theme, 10–15 pages, blog, service pages, analytics' }
+          : pack,
+  ),
 };
 
 export const MONTHLY_SERVICES: MonthlyService[] = [
@@ -81,13 +89,13 @@ export const PLATFORM_BLURB: Record<string, { place: string; sets: string }> = {
 };
 
 /**
- * Web-development packages. The owner set the two ends (NPR 30,000 basic,
+ * Web-development packages. The owner set the two ends (NPR 40,000 basic,
  * NPR 200,000 advanced); the two middle tiers are interpolated.
  */
 const webPackages = (): PricePackage[] => [
   {
     name: 'Basic',
-    npr: 30000,
+    npr: 40000,
     included: 'Up to 5 pages, responsive design, contact form, basic SEO and launch',
   },
   {

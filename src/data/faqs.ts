@@ -39,7 +39,7 @@ export const faqs: FAQ[] = [
   {
     question: 'Do you build custom websites, or work with WordPress and Shopify?',
     answer:
-      'Both, and the choice follows the job. Shopify or WooCommerce when someone other than me has to edit the store afterwards; React or Next.js when the project needs to be fast and bespoke. Store builds are quoted per project — the figure follows the catalogue size and how much has to be migrated, not a rate card.',
+      'Both, and the choice follows the job. Shopify or WooCommerce when someone other than me has to edit the store afterwards; React or Next.js when the project needs to be fast and bespoke. Websites start from NPR 40,000 and online stores from NPR 60,000, and the final price is fixed in writing before work starts.',
   },
   {
     question: 'Do you work with ecommerce businesses?',

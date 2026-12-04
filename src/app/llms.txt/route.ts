@@ -1,3 +1,4 @@
+import { PLATFORM_ANSWER, PLATFORM_SLUG } from '@/data/platform-services';
 import { formatNpr, serviceStartingPrice } from '@/data/pricing';
 import { profile } from '@/data/profile';
 import { site } from '@/data/seo';
@@ -124,7 +125,7 @@ to be one.
 ${profile.availability ? `- Availability: ${profile.availabilityText}\n` : ''}
 ## Services
 
-${services.map((s) => `- [${s.title}](${abs(`/services/${s.slug}`)}): ${summary('service', s.slug, s.shortDescription)}`).join('\n')}
+${services.map((s) => `- [${s.title}](${abs(`/services/${s.slug}`)}): ${seo.get(seoKey('service', s.slug))?.aiAnswer ?? (s.slug === PLATFORM_SLUG ? PLATFORM_ANSWER : summary('service', s.slug, s.shortDescription))}`).join('\n')}
 
 ## Technology pages
 

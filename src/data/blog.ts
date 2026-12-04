@@ -413,7 +413,7 @@ export const blogPosts: BlogPost[] = [
       "• They promise a number one ranking on Google. Nobody can promise that.",
       "• They have no plan for what happens after the launch day.",
       "## What does an ecommerce store cost in Nepal?",
-      "I can't honestly give you one market-wide number, because it depends on how many products you have, which platform you use, how many payment methods you need and whether you want custom features. What I can do is publish my own starting prices. A website or web application starts from NPR 45,000, and an ecommerce store from NPR 60,000, both as one-off projects. You can see the full breakdown on my [pricing page](/pricing).",
+      "I can't honestly give you one market-wide number, because it depends on how many products you have, which platform you use, how many payment methods you need and whether you want custom features. What I can do is publish my own starting prices. A website or web application starts from NPR 40,000, and an ecommerce store from NPR 60,000, both as one-off projects. You can see the full breakdown on my [pricing page](/pricing).",
       "What pushes a price up: a large product catalogue, moving content from an old site, custom features, and extra payment or delivery integrations. What keeps it down: a clear brief, ready product photos and descriptions, and deciding the scope before the build starts.",
       "## My view, as a freelancer",
       "If you are a small or mid-sized business in Nepal building one online store, a freelancer who has built real stores, who will put the scope and price in writing, and who hands you full ownership at the end is usually the best value. If your project is bigger than one person can safely carry, hire an agency and be honest with yourself about why.",
@@ -714,7 +714,7 @@ export const blogPosts: BlogPost[] = [
       "• Switching off an ad after one weak day, or leaving a bad one running for a month.",
       "• Spreading a small budget across too many campaigns, so none gets enough data to work.",
       "## What does managing ads cost?",
-      "My ad management starts from NPR 25,000 a month for Google Ads and for Meta Ads, as listed on my [pricing page](/pricing). Your ad budget is separate and is paid directly to Google and Meta, so you always see exactly what was spent. If you want ads, search, content and conversion planned together under one strategy, see my [digital marketing service](/services/digital-marketing).",
+      "My ad management starts from NPR 15,000 a month for Google Ads and for Meta Ads, as listed on my [pricing page](/pricing). Your ad budget is separate and is paid directly to Google and Meta, so you always see exactly what was spent. If you want ads, search, content and conversion planned together under one strategy, see my [digital marketing service](/services/digital-marketing).",
       "## So which should you pick?",
       "If people already search for what you sell, start with Google Ads. If your product is visual or new, or you want WhatsApp conversations, start with Meta Ads. If you are not sure, tell me about your business on the [contact page](/contact), and I will tell you which one I would test first and why. If you are an online store, my guide to [growing ecommerce in Nepal](/blog/how-to-grow-ecommerce-in-nepal-2026) shows how ads fit into the bigger picture."
     ],

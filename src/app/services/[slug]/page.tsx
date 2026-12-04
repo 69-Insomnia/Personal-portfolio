@@ -3,11 +3,13 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { SkillCard } from '@/components/cards/SkillCard';
-import { AnswerBlock, FaqBlock, StatBlock } from '@/components/common/GeoBlocks';
+import { FaqBlock, StatBlock } from '@/components/common/GeoBlocks';
 import { JsonLd } from '@/components/common/JsonLd';
 import { PlatformCards } from '@/components/common/PlatformSections';
 import { PageHeader } from '@/components/common/PageHeader';
 import { RelatedBlock } from '@/components/common/RelatedBlock';
+import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
+import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { Container } from '@/components/ui/Container';
@@ -161,6 +163,43 @@ const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
   },
 ];
 
+/** Extra questions for the two thinnest service pages (2026-12-04). */
+const LOCAL_SEO_FAQ_BOOSTERS = [
+  {
+    question: 'How long does local SEO take in Kathmandu?',
+    answer:
+      'A complete, verified Google Business Profile can start showing in more searches within a few weeks. Moving up in Google Maps for competitive searches in Kathmandu usually takes three to six months of steady work on reviews, local pages and consistent business details.',
+  },
+  {
+    question: 'What is a Google Business Profile and why does it matter?',
+    answer:
+      'It is the free listing that shows your business in Google Maps and the local results, with your hours, phone number, photos and reviews. For a business that serves a place, it is often the first thing a customer sees, so it decides many calls and visits before anyone opens your website.',
+  },
+  {
+    question: 'Do you do local SEO for businesses outside Kathmandu?',
+    answer:
+      'Yes. The same work applies in Lalitpur, Bhaktapur, Pokhara, Chitwan, Butwal, Biratnagar and other cities: a complete Business Profile, location pages and reviews from real customers in that area. It runs remotely over WhatsApp, email and calls.',
+  },
+];
+
+const CRO_FAQ_BOOSTERS = [
+  {
+    question: 'What is a good conversion rate for a website in Nepal?',
+    answer:
+      'It depends on the business, the price of what you sell and where the traffic comes from, so a single target number is misleading. The useful comparison is your own rate before and after each change, measured on the same kind of traffic.',
+  },
+  {
+    question: 'Should I fix conversion or buy more traffic first?',
+    answer:
+      'Usually conversion first. If a slow page or a broken mobile form is losing visitors, more ads only buy more of the same loss. Fixing the biggest leaks makes every later visitor, from SEO or ads, worth more.',
+  },
+  {
+    question: 'Does CRO work for Shopify and WooCommerce stores?',
+    answer:
+      'Yes. The common fixes are the same on both: faster product pages on mobile, clearer prices and delivery information, trust signals such as cash on delivery, and a shorter checkout. The platform changes how a fix is built, not what gets fixed.',
+  },
+];
+
 function mergeFaqs(base: Array<{ question: string; answer: string }>, extras: Array<{ question: string; answer: string }>) {
   const seen = new Set<string>();
   const merged: Array<{ question: string; answer: string }> = [];
@@ -192,7 +231,11 @@ function mergeFaqs(base: Array<{ question: string; answer: string }>, extras: Ar
  * "Contact for a quote", which is a real answer, not a placeholder.
  */
 function QuickFacts({ service }: { service: Service }) {
-  const price = formatNpr(serviceStartingPrice(service.slug, service.fromNpr));
+  const price = formatNpr(
+    service.slug === PLATFORM_SLUG
+      ? (service.fromNpr ?? PACKAGES_BY_PLATFORM.wordpress[0].npr)
+      : serviceStartingPrice(service.slug, service.fromNpr),
+  );
   const covers = service.capabilities.slice(0, 3).join(', ');
   const more = service.capabilities.length - 3;
 
@@ -354,8 +397,36 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     );
   }
 
+  // Titles pinned to each page's H1 keyword. The AI search title used to end
+  // "& Local SEO Services", which competed with /services/local-seo.
+  const pinnedTitle = PINNED_TITLES[slug];
+  if (pinnedTitle) {
+    return buildMetadata(
+      {
+        ...serviceSEO(service, meta),
+        title: pinnedTitle,
+        ogTitle: pinnedTitle,
+        twitterTitle: pinnedTitle,
+      },
+      settings,
+    );
+  }
+
   return buildMetadata(serviceSEO(service, meta), settings);
 }
+
+const PINNED_TITLES: Record<string, string> = {
+  'ai-search': 'AI SEO Expert in Nepal | AI Search Optimization Kathmandu',
+  'cro-website-optimisation': 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
+  'local-seo': 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
+};
+
+/** Visible H1 for the same three pages, matching the pinned titles. */
+const PINNED_H1: Record<string, string> = {
+  'ai-search': 'AI SEO Expert in Nepal (Kathmandu)',
+  'cro-website-optimisation': 'CRO Expert in Nepal (Kathmandu)',
+  'local-seo': 'Local SEO Expert in Nepal (Kathmandu)',
+};
 
 export default async function ServicePage({ params }: PageProps) {
   const { slug } = await params;
@@ -453,11 +524,11 @@ export default async function ServicePage({ params }: PageProps) {
                 ? 'Meta Ads Expert in Nepal (Kathmandu)'
                 : isPlatformPage
           ? 'Shopify, WooCommerce & WordPress Developer in Nepal'
-          : service.title;
+          : PINNED_H1[service.slug] ?? service.title;
   const pageDescription = isDigitalMarketing
     ? DM_SIDE_NOTE
     : service.slug === 'web-development'
-      ? 'Ecommerce website developer in Nepal and Kathmandu — also a website designer and development company for businesses that need a custom build. Online stores, business websites and web apps with Shopify, WooCommerce, React and Next.js.'
+      ? 'Ecommerce website developer and designer in Nepal, based in Kathmandu. I build online stores, business websites and custom web apps with Shopify, WooCommerce, WordPress, React and Next.js: fast, SEO-ready and set up for eSewa, Khalti and cash on delivery.'
       : service.shortDescription;
   const body = service.body ?? [];
 
@@ -510,7 +581,11 @@ export default async function ServicePage({ params }: PageProps) {
       ? mergeFaqs(PLATFORM_FAQS, serviceFaqs)
       : service.slug === 'ecommerce-marketing'
         ? mergeFaqs(serviceFaqs, ECOMMERCE_MARKETING_FAQ_BOOSTERS)
-        : serviceFaqs;
+        : service.slug === 'local-seo'
+          ? mergeFaqs(serviceFaqs, LOCAL_SEO_FAQ_BOOSTERS)
+          : service.slug === 'cro-website-optimisation'
+            ? mergeFaqs(serviceFaqs, CRO_FAQ_BOOSTERS)
+            : serviceFaqs;
   const answerBlock = (isPlatformPage ? PLATFORM_ANSWER : undefined) ?? seoMeta?.aiAnswer ??
     (service.slug === 'web-development'
       ? 'Dipendra Guragain is a web developer in Nepal and a website developer in Kathmandu building responsive business websites, ecommerce websites and custom web applications for businesses that need a faster, better-converting online presence. The work covers planning, UX and layout, frontend development, backend integration, ecommerce setup, analytics tracking and launch support. For projects that need more flexibility, I build with React and Next.js. For businesses that need simpler day-to-day editing, I can build on WordPress or Shopify. The goal is always a secure, SEO-friendly, performance-focused website that is easy to maintain and ready to support real business growth in Nepal.'
@@ -522,7 +597,7 @@ export default async function ServicePage({ params }: PageProps) {
       ? 'I am an ecommerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, social media and WhatsApp campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
     : service.slug === 'web-development'
       ? 'I help businesses in Kathmandu and across Nepal build modern, high-performing websites that combine clean design, seamless functionality, and SEO-friendly development to turn visitors into customers.'
-      : `I help businesses in Kathmandu and across Nepal with ${service.title.toLowerCase()} that is practical, well-structured and built around the goals of the business rather than a generic template.`;
+      : `I work with businesses in Kathmandu and across Nepal, and every project is planned around the goals of the business rather than a generic template, with one person accountable from the first call to the monthly report.`;
 
   /**
    * The page's Q&A as structured data, from the same array `FaqBlock` renders
@@ -636,6 +711,35 @@ export default async function ServicePage({ params }: PageProps) {
         ]}
         title={pageTitle}
         description={pageDescription}
+        descriptionCard={
+          service.slug === 'web-development'
+            ? {
+                extra: (
+                  <p>
+                    React &amp; Next.js websites from{' '}
+                    <strong className="font-semibold text-ink">
+                      {formatPrice(PACKAGES_BY_PLATFORM.nextjs[0].npr)}
+                    </strong>
+                  </p>
+                ),
+              }
+            : isPlatformPage
+            ? {
+                extra: (
+                  <p>
+                    WordPress websites from{' '}
+                    <strong className="font-semibold text-ink">
+                      {formatPrice(PACKAGES_BY_PLATFORM.wordpress[0].npr)}
+                    </strong>{' '}
+                    · Online stores from{' '}
+                    <strong className="font-semibold text-ink">
+                      {formatPrice(PACKAGES_BY_PLATFORM.shopify[0].npr)}
+                    </strong>
+                  </p>
+                ),
+              }
+            : {}
+        }
       />
 
       <Section>
@@ -650,23 +754,38 @@ export default async function ServicePage({ params }: PageProps) {
             <div className="lg:col-span-3">
               <SectionLabel label="Overview" />
             </div>
-            <div className="lg:col-span-8 lg:col-start-5">
-              <Reveal>
-                <p className="max-w-2xl text-lead text-muted">{service.description}</p>
-              </Reveal>
-
-              {/* The passage written to be quoted, when the admin has written
-                  one. Rendered outside `Reveal` — this block exists for
-                  crawlers that do not run scripts, and `Reveal` ships
-                  `opacity:0` in the raw HTML. See `src/components/common/
-                  GeoBlocks.tsx`. */}
+            {/* Card layout for every service page: the intro in one card, the
+              quotable answer in a highlighted card. Not wrapped in Reveal, so
+              both are visible in the raw HTML for crawlers. */}
+            <div className="grid gap-4 lg:col-span-8 lg:col-start-5">
+              <div className="rounded-card border border-line bg-surface px-4 py-5 sm:p-6 lg:p-7">
+                <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-muted">
+                  About me
+                </p>
+                <p className="mt-2.5 max-w-2xl text-[0.9375rem] leading-[1.65] text-ink sm:text-base lg:text-[1.0625rem]">{service.description}</p>
+              </div>
               {answerBlock ? (
-                <div className="mt-8">
-                  <AnswerBlock answer={answerBlock} />
+                <div className="rounded-card border border-accent/30 bg-accent-soft px-4 py-5 sm:p-6 lg:p-7">
+                  <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-accent">
+                    In short
+                  </p>
+                  <p className="mt-2.5 max-w-2xl text-[0.9375rem] leading-[1.65] text-ink sm:text-base lg:text-[1.0625rem]">{answerBlock}</p>
                 </div>
               ) : null}
             </div>
           </div>
+
+          {/* Website cost breakdown, from the prices the site already publishes. */}
+          {service.slug === 'web-development' || isPlatformPage ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="Cost Breakdown" />
+              </div>
+              <div className="min-w-0 lg:col-span-8 lg:col-start-5">
+                <WebsiteCostBreakdown variant={isPlatformPage ? 'platform' : 'web'} />
+              </div>
+            </div>
+          ) : null}
 
           {/* One block per platform, each carrying its own "developer in
               Nepal" heading. Server-rendered, no Reveal, so crawlers that do
@@ -760,7 +879,7 @@ export default async function ServicePage({ params }: PageProps) {
               </div>
               <div className="lg:col-span-8 lg:col-start-5">
                 <Reveal>
-                  <p className="max-w-2xl text-lead text-ink">{service.bestFor}</p>
+                  <div className="rounded-card border border-line bg-surface px-4 py-5 sm:p-6 lg:p-7"><p className="max-w-2xl text-[0.9375rem] leading-[1.65] text-ink sm:text-base lg:text-[1.0625rem]">{service.bestFor}</p></div>
                 </Reveal>
               </div>
             </div>
@@ -785,6 +904,7 @@ export default async function ServicePage({ params }: PageProps) {
               already published elsewhere on the site (homepage stats, the
               Nano Store case study and the Meta Ads WhatsApp article), so
               nothing on this page is a claim the site does not support. */}
+
           {isEcomMarketing ? (
             <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
               <div className="lg:col-span-3">
@@ -840,10 +960,10 @@ export default async function ServicePage({ params }: PageProps) {
               <div className="lg:col-span-3">
                 <SectionLabel label="In Detail" />
               </div>
-              <div className="flex flex-col gap-12 lg:col-span-8 lg:col-start-5">
+              <div className="flex flex-col gap-5 lg:col-span-8 lg:col-start-5">
                 {body.map((section, index) => (
                   <Reveal key={section.heading} delay={index * 0.05}>
-                    <section>
+                    <section className="rounded-card border border-line bg-surface px-4 py-5 sm:p-6 lg:p-7">
                       <h2 className="max-w-2xl font-display text-h3">{section.heading}</h2>
                       <div className="mt-5 flex flex-col gap-5">
                         {section.paragraphs.map((paragraph) => (

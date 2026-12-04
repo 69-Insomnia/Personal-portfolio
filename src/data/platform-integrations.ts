@@ -40,28 +40,23 @@ const whatsapp: Integration = {
   name: 'WhatsApp',
   text: 'Chat button and order updates for customers.',
 };
-const klaviyo: Integration = {
-  id: 'email',
-  name: 'Email marketing',
-  text: 'Klaviyo, Mailchimp and similar tools for abandoned-cart and newsletter flows.',
-};
 
 export const INTEGRATIONS_BY_PLATFORM: Record<string, { heading: string; items: Integration[] }> = {
   shopify: {
     heading: 'Shopify supports GA4 and the tools you already use',
-    items: [ga4, gtm, gsc, merchant, meta, tiktok, whatsapp, klaviyo],
+    items: [ga4, gtm, gsc, merchant, meta, tiktok, whatsapp],
   },
   woocommerce: {
     heading: 'WooCommerce connects to GA4 and your marketing tools',
-    items: [ga4, gtm, gsc, merchant, meta, tiktok, whatsapp, klaviyo],
+    items: [ga4, gtm, gsc, merchant, meta, tiktok, whatsapp],
   },
   wordpress: {
     heading: 'WordPress works with GA4 and your lead tools',
-    items: [ga4, gtm, gsc, meta, whatsapp, klaviyo],
+    items: [ga4, gtm, gsc, meta, whatsapp],
   },
 };
 
-const webItems = [ga4, gtm, gsc, meta, whatsapp, klaviyo];
+const webItems = [ga4, gtm, gsc, meta, whatsapp];
 for (const [id, name] of [
   ['react', 'React'],
   ['nextjs', 'Next.js'],
@@ -80,7 +75,6 @@ const webWording: Record<string, string> = {
   ga4: 'Track visits, sign-ups, enquiries and where they come from.',
   gtm: 'Manage tracking tags without editing the code each time.',
   whatsapp: 'Chat button and enquiry or order updates for customers.',
-  email: 'Klaviyo, Mailchimp and similar tools for welcome, follow-up and newsletter flows.',
 };
 for (const id of ['react', 'nextjs', 'nodejs', 'laravel']) {
   INTEGRATIONS_BY_PLATFORM[id].items = webItems.map((item) => ({
@@ -128,10 +122,5 @@ export const INTEGRATION_DETAILS: Record<string, string[]> = {
     'Click-to-chat button on key pages with a pre-filled message',
     'Link tracked as a conversion in GA4',
     'Order or enquiry notifications, where your platform supports them',
-  ],
-  email: [
-    'Sign-up form or checkout opt-in connected to your email tool',
-    'Welcome, abandoned-cart or follow-up flows planned with you',
-    'Consent and unsubscribe handled correctly',
   ],
 };

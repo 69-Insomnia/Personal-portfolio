@@ -672,7 +672,7 @@ export function serviceSEO(service: Service, meta?: SeoMeta): SEOData {
     ? 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer'
     : service.seoTitle ?? `${service.title} in Kathmandu, Nepal | ${profile.name}`;
   const seoDescription = isWebDevelopment
-    ? 'Ecommerce website developer in Nepal and Kathmandu building online stores with Shopify, WooCommerce, React and Next.js, eSewa, Khalti and COD checkout. Stores from NPR 40,000.'
+    ? 'Ecommerce website developer in Kathmandu, Nepal. Online stores and websites with Shopify, WooCommerce, React and Next.js. Websites from NPR 40,000.'
     : service.description.replace(/\s+/g, ' ').trim();
   let description = seoDescription;
 

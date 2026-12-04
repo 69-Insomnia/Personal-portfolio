@@ -58,9 +58,9 @@ const serviceOrder: UnnumberedService[] = [
     title: 'Web Development Services',
     seoTitle: 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer',
     shortDescription:
-      'Ecommerce website developer in Kathmandu, Nepal building online stores, business websites and custom web apps with Shopify, WooCommerce, React and Next.js. Stores from NPR 40,000.',
+      'Ecommerce website developer in Kathmandu, Nepal building online stores, business websites and custom web apps with Shopify, WooCommerce, React and Next.js. Stores from NPR 60,000.',
     description:
-      "I am Dipendra Guragain, an ecommerce website developer in Nepal working from Kathmandu. I help businesses, startups and online brands build websites that are easy to trust, quick to load, and designed to turn visitors into enquiries or sales. My work covers responsive business websites, online stores and custom web applications, with a clear focus on performance, usability, SEO readiness and long-term maintainability. The process runs from planning, UX and structure through front-end development, backend integration, payment setup, analytics and launch support. Whether you need a business website, a React or Next.js landing page, a Shopify or WooCommerce store set up for local payments such as eSewa and Khalti, or a WordPress site your team can manage after launch, I build with the right technology for the job and for what the business needs next.",
+      "I'm Dipendra Guragain, an ecommerce website developer in Nepal, based in Kathmandu. I build online stores, business websites and custom web apps that load fast, rank on Google and turn visitors into enquiries and sales. Every project covers planning, design, development, local payments, SEO, tracking and launch support, built on the platform that fits your business: Shopify, WooCommerce, WordPress, React or Next.js.",
     body: [
       {
         heading: 'What does an ecommerce website developer in Nepal do?',
@@ -78,7 +78,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'How much does an ecommerce website cost in Nepal?',
         paragraphs: [
-          'Ecommerce website packages start at NPR 40,000 for a Basic store (theme setup, five pages, about 20 products, mobile responsive, basic SEO), then NPR 75,000 for Professional, NPR 150,000 for Custom and NPR 250,000+ for Advanced builds with custom development, migration and integrations. A fixed price is agreed in writing before the work starts.',
+          'Ecommerce website packages start at NPR 60,000 for a Basic store (theme setup, five pages, about 20 products, mobile responsive, basic SEO), then NPR 75,000 for Professional, NPR 150,000 for Custom and NPR 250,000+ for Advanced builds with custom development, migration and integrations. A fixed price is agreed in writing before the work starts.',
           'Platform detail and package contents are on the Shopify and WooCommerce pages, so you can compare what each store type includes before you contact me.',
         ],
       },
@@ -143,7 +143,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'How is a website project priced?',
         paragraphs: [
-          'Web development starts from NPR 45,000 for a focused business site. The final figure follows the number of pages, how custom the design and features are, and whether the project includes an online store or a custom application. Ecommerce and web application work is quoted per project once the catalogue size and any data migration are known.',
+          'Web development starts from NPR 40,000 for a focused business site. The final figure follows the number of pages, how custom the design and features are, and whether the project includes an online store or a custom application. Ecommerce and web application work is quoted per project once the catalogue size and any data migration are known.',
           'Every quote states what is included, how payment is scheduled and what support follows launch, so the number agreed is the number to plan around. The pricing page sets out the starting figure for each service.',
         ],
       },
@@ -160,7 +160,7 @@ const serviceOrder: UnnumberedService[] = [
     bestFor:
       'Businesses in Nepal and Kathmandu that need a professional website developer for a business website, ecommerce website or custom web platform.',
     // Published starting price. The UI renders this value in the service card and comparison table.
-    fromNpr: 45000,
+    fromNpr: 40000,
     icon: 'code',
   },
   {

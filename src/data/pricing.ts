@@ -63,7 +63,7 @@ export const oneOffTiers: PricingTier[] = [
     id: 'web-development',
     name: 'Website or web application',
     serviceSlug: 'web-development',
-    fromNpr: 45000,
+    fromNpr: 40000,
     unit: 'one-off',
     summary:
       'A marketing site, a web application or an online store, built to load fast on the phones your visitors actually use.',
@@ -135,7 +135,7 @@ export const monthlyTiers: PricingTier[] = [
     id: 'google-ads',
     name: 'Google Ads management',
     serviceSlug: 'google-ads',
-    fromNpr: 25000,
+    fromNpr: 15000,
     unit: 'per month',
     summary:
       'Search, Display, YouTube and remarketing campaigns, managed against conversions rather than impressions.',
@@ -153,7 +153,7 @@ export const monthlyTiers: PricingTier[] = [
     id: 'meta-ads',
     name: 'Meta Ads management',
     serviceSlug: 'meta-ads',
-    fromNpr: 25000,
+    fromNpr: 15000,
     unit: 'per month',
     summary:
       'Facebook and Instagram campaigns built around audience structure, disciplined creative testing and tracking that is actually correct.',

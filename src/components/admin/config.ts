@@ -439,7 +439,7 @@ export const COLLECTIONS: Record<string, Collection> = {
         name: 'from_npr',
         label: 'Starting price (NPR)',
         type: 'price',
-        placeholder: '45000',
+        placeholder: '40000',
         help: 'Whole rupees. Leave blank for “Contact for a quote” — do not enter 0, which would publish a real price of zero.',
       },
       {

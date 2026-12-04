@@ -60,7 +60,7 @@ const SEO: Record<string, TechSeo> = {
   shopify: {
     title: 'Shopify Developer in Nepal | Shopify Website Developer Kathmandu',
     description:
-      'Shopify developer in Nepal and Shopify website developer in Kathmandu. Hire a freelance Shopify developer for store builds with eSewa, Khalti, COD, SEO and fast pages.',
+      'Shopify developer in Nepal and Shopify website developer in Kathmandu. Stores with eSewa, Khalti, COD, SEO and fast pages, from NPR 60,000.',
     h1: 'Shopify Developer & Website Developer in Nepal, Kathmandu',
     match: /shopify/i,
     pricingHeading: 'Shopify website development cost in Nepal',
@@ -82,7 +82,7 @@ const SEO: Record<string, TechSeo> = {
   },
   // Retargeted 2026-11-29 the same way as Shopify above.
   woocommerce: {
-    title: 'WooCommerce Developer in Nepal | WooCommerce Website Developer Kathmandu',
+    title: 'WooCommerce Developer in Nepal | Website Developer Kathmandu',
     description:
       'WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. Hire a freelance WooCommerce developer for stores with eSewa, Khalti, Fonepay and SEO.',
     h1: 'WooCommerce Developer & Website Developer in Nepal, Kathmandu',
@@ -101,7 +101,7 @@ const SEO: Record<string, TechSeo> = {
     ],
   },
   wordpress: {
-    title: 'WordPress Developer in Nepal | WordPress Website Developer Kathmandu',
+    title: 'WordPress Developer in Nepal | Website Developer Kathmandu',
     description:
       'WordPress developer in Nepal and WordPress website developer in Kathmandu. Hire a freelance WordPress developer for fast, SEO-ready websites your team can edit.',
     h1: 'WordPress Developer & Website Developer in Nepal, Kathmandu',
@@ -119,28 +119,28 @@ const SEO: Record<string, TechSeo> = {
   react: {
     title: 'React Developer in Nepal | React Web Apps Kathmandu',
     description:
-      'React developer in Nepal and Kathmandu. Fast web apps, dashboards and interactive tools with clean API integration. Packages from NPR 30,000.',
+      'React developer in Nepal and Kathmandu. Fast web apps, dashboards and interactive tools with clean API integration. Packages from NPR 40,000.',
     h1: 'React Developer in Nepal',
     match: /react/i,
   },
   nextjs: {
     title: 'Next.js Developer in Nepal | Next.js Development Kathmandu',
     description:
-      'Next.js developer in Nepal and Kathmandu. Fast, SEO-ready websites, blogs and online stores with server-rendered pages. Packages from NPR 30,000.',
+      'Next.js developer in Nepal and Kathmandu. Fast, SEO-ready websites, blogs and online stores with server-rendered pages. Packages from NPR 40,000.',
     h1: 'Next.js Developer in Nepal',
     match: /next\.?js/i,
   },
   nodejs: {
     title: 'Node.js Developer in Nepal | Backend & API Development',
     description:
-      'Node.js developer in Nepal and Kathmandu. Backends, APIs, eSewa and Khalti payment integration, SMS and automation. Packages from NPR 30,000.',
+      'Node.js developer in Nepal and Kathmandu. Backends, APIs, eSewa and Khalti payment integration, SMS and automation. Packages from NPR 40,000.',
     h1: 'Node.js Developer in Nepal',
     match: /node\.?js/i,
   },
   laravel: {
     title: 'Laravel Developer in Nepal | PHP Web App Development',
     description:
-      'Laravel and PHP developer in Nepal and Kathmandu. Admin panels, CRMs and business systems with user roles and reports. Packages from NPR 30,000.',
+      'Laravel and PHP developer in Nepal and Kathmandu. Admin panels, CRMs and business systems with user roles and reports. Packages from NPR 40,000.',
     h1: 'Laravel Developer in Nepal',
     match: /laravel|php/i,
   },
