@@ -9,6 +9,8 @@ import { PlatformCards } from '@/components/common/PlatformSections';
 import { PageHeader } from '@/components/common/PageHeader';
 import { RelatedBlock } from '@/components/common/RelatedBlock';
 import { KeywordLinks } from '@/components/common/KeywordLinks';
+import { ServiceProof } from '@/components/common/ServiceProof';
+import { SERVICE_PROOF } from '@/data/service-proof';
 import { SERVICE_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
@@ -786,6 +788,24 @@ export default async function ServicePage({ params }: PageProps) {
           {linkedSlugs.length ? (
             <div className="mt-6 lg:grid lg:grid-cols-12">
               <KeywordLinks slugs={linkedSlugs} className="lg:col-span-8 lg:col-start-5" />
+            </div>
+          ) : null}
+
+          {/* Results from real projects, only where a case study backs them. */}
+          {SERVICE_PROOF[service.slug]?.length ? (
+            <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-3">
+                <SectionLabel label="Results" />
+              </div>
+              <div className="min-w-0 lg:col-span-8 lg:col-start-5">
+                <h2 className="max-w-2xl font-display text-h3">Proof from real projects</h2>
+                <div className="mt-6">
+                  <ServiceProof
+                    items={SERVICE_PROOF[service.slug]}
+                    currentPath={`/services/${service.slug}`}
+                  />
+                </div>
+              </div>
             </div>
           ) : null}
 
