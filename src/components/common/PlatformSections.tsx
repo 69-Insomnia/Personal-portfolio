@@ -24,12 +24,13 @@ export function PlatformCards({ group }: { group?: 'web' }) {
           <div className="flex items-center gap-3">
             <PlatformLogo id={block.id} className="h-9 w-9 shrink-0" />
             <div className="min-w-0">
-              <p className="font-mono text-[0.5625rem] font-medium uppercase leading-tight tracking-[0.1em] text-accent">
+              {/* The keyword phrase is the heading; the visual order is unchanged. */}
+              <h2 className="font-mono text-[0.5625rem] font-medium uppercase leading-tight tracking-[0.1em] text-accent">
                 {block.eyebrow}
-              </p>
-              <h2 className="mt-0.5 font-display text-base font-semibold leading-tight text-ink">
-                {block.title}
               </h2>
+              <p className="mt-0.5 font-display text-base font-semibold leading-tight text-ink">
+                {block.title}
+              </p>
             </div>
           </div>
           <p className="mt-3 text-[0.8125rem] leading-snug text-muted">{block.summary}</p>

@@ -19,6 +19,8 @@ import { SectionLabel } from '@/components/ui/SectionLabel';
 import { blogPosts, getPostBySlug } from '@/data/blog';
 import { getImageAlt, getPost, getPosts, getProjects, getRedirect, getSeo, getServices, getSiteSettings } from '@/lib/content';
 import { relatedToPost } from '@/lib/related';
+import Link from 'next/link';
+import { POST_PRIMARY_SERVICE, SERVICE_ANCHORS } from '@/data/service-anchors';
 import { AnswerBlock, FaqBlock, StatBlock } from '@/components/common/GeoBlocks';
 import { articleNode, customJsonLdNodes, definedTermNodes, definedTermSetNode, faqPageNode, webPageNode } from '@/lib/structured-data';
 import { postSEO, site } from '@/data/seo';
@@ -91,6 +93,10 @@ export default async function BlogPostPage({ params }: PageProps) {
     )
     .slice(0, 2);
 
+  const primarySlug = POST_PRIMARY_SERVICE[post.slug];
+  const primaryService = primarySlug && SERVICE_ANCHORS[primarySlug]
+    ? { slug: primarySlug, ...SERVICE_ANCHORS[primarySlug] }
+    : null;
   const { services: relatedServices, projects: relatedProjects } = relatedToPost(post.slug, {
     services: allServices,
     projects: allProjects,
@@ -165,6 +171,18 @@ export default async function BlogPostPage({ params }: PageProps) {
             <SectionLabel label="Article" />
           </div>
           <div className="flex flex-col gap-6 lg:col-span-8 lg:col-start-5">
+            {primaryService ? (
+              <p className="rounded-card border border-accent/30 bg-accent-soft px-4 py-3 text-sm leading-relaxed text-ink">
+                Need this done for your business? See my service page:{' '}
+                <Link
+                  href={`/services/${primaryService.slug}`}
+                  className="font-semibold underline decoration-accent/50 underline-offset-2 hover:text-accent"
+                >
+                  {primaryService.anchor}
+                </Link>
+                , based in Kathmandu, with what is included and the prices.
+              </p>
+            ) : null}
             <ArticleBody content={post.content ?? []} />
 
             {/* The quotable passage, when one has been written — rendered

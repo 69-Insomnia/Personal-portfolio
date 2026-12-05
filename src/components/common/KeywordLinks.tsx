@@ -1,0 +1,49 @@
+import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
+import { SERVICE_ANCHORS } from '@/data/service-anchors';
+
+/**
+ * A card of internal links to service pages, each using the page's target
+ * phrase as its anchor text. Server-rendered and not wrapped in Reveal, so the
+ * links are in the raw HTML for crawlers.
+ */
+export function KeywordLinks({
+  slugs,
+  title = 'Related services',
+  className = '',
+}: {
+  slugs: string[];
+  title?: string;
+  className?: string;
+}) {
+  const items = slugs.flatMap((slug) => {
+    const anchor = SERVICE_ANCHORS[slug];
+    return anchor ? [{ slug, ...anchor }] : [];
+  });
+  if (items.length === 0) return null;
+
+  return (
+    <nav
+      aria-label={title}
+      className={`rounded-card border border-line bg-surface px-4 py-5 sm:p-6 ${className}`}
+    >
+      <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-muted">
+        {title}
+      </p>
+      <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+        {items.map((item) => (
+          <li key={item.slug}>
+            <Link
+              href={`/services/${item.slug}`}
+              className="group inline-flex items-start gap-1 font-semibold text-ink underline decoration-line underline-offset-2 transition-colors hover:text-accent"
+            >
+              {item.anchor}
+              <ArrowUpRight size={14} aria-hidden className="mt-1 shrink-0" />
+            </Link>
+            <p className="mt-0.5 text-sm leading-snug text-muted">{item.note}</p>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}

@@ -1,0 +1,92 @@
+/**
+ * Keyword anchors for internal links to each service page.
+ *
+ * Each anchor is the search phrase the page targets, so a link reading
+ * "Google Ads expert in Nepal" tells Google what the linked page is about,
+ * which a card titled "Google Ads" does not. The 2026-12-05 SEO report found
+ * blog and technology pages outranking the service pages they should support.
+ * These anchors, used in `KeywordLinks`, point that strength at the service
+ * pages.
+ */
+export interface ServiceAnchor {
+  anchor: string;
+  note: string;
+}
+
+export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
+  'web-development': {
+    anchor: 'Ecommerce website developer in Nepal',
+    note: 'Online stores and React or Next.js websites built in Kathmandu.',
+  },
+  'shopify-woocommerce-wordpress': {
+    anchor: 'Shopify, WooCommerce and WordPress developer in Nepal',
+    note: 'Stores with eSewa, Khalti and cash on delivery, and WordPress websites.',
+  },
+  'seo-services': {
+    anchor: 'SEO expert in Nepal',
+    note: 'Technical SEO, content and links that bring visitors from Google.',
+  },
+  'ai-search': {
+    anchor: 'AI SEO expert in Nepal',
+    note: 'Get cited in ChatGPT, Google AI Overviews and Perplexity answers.',
+  },
+  'local-seo': {
+    anchor: 'Local SEO expert in Nepal',
+    note: 'Google Business Profile and Maps rankings for Kathmandu businesses.',
+  },
+  'cro-website-optimisation': {
+    anchor: 'CRO expert in Nepal',
+    note: 'Turn more of your existing visitors into orders and enquiries.',
+  },
+  'google-ads': {
+    anchor: 'Google Ads expert in Nepal',
+    note: 'Search and Shopping campaigns with conversion tracking set up first.',
+  },
+  'meta-ads': {
+    anchor: 'Meta Ads expert in Nepal',
+    note: 'Facebook and Instagram ads for leads, WhatsApp chats and sales.',
+  },
+  'digital-marketing': {
+    anchor: 'Digital marketing expert in Nepal',
+    note: 'SEO, ads and social media run as one plan with one monthly report.',
+  },
+  'ecommerce-growth': {
+    anchor: 'Ecommerce growth expert in Nepal',
+    note: 'More profitable orders for online stores, from traffic to checkout.',
+  },
+  'ecommerce-marketing': {
+    anchor: 'Ecommerce marketing expert in Nepal',
+    note: 'Ads, social media and WhatsApp campaigns measured in orders.',
+  },
+};
+
+/**
+ * Which service pages each service page links to, strongest need first.
+ * Pages close to Google's first page (hub, ecommerce-marketing, CRO,
+ * Google Ads) get links from the site's best-ranking page, ecommerce-growth.
+ */
+export const SERVICE_LINKS: Record<string, string[]> = {
+  'ecommerce-growth': ['shopify-woocommerce-wordpress', 'ecommerce-marketing', 'cro-website-optimisation', 'google-ads', 'web-development'],
+  'ecommerce-marketing': ['meta-ads', 'google-ads', 'cro-website-optimisation', 'ecommerce-growth'],
+  'web-development': ['shopify-woocommerce-wordpress', 'seo-services', 'cro-website-optimisation', 'ecommerce-growth'],
+  'shopify-woocommerce-wordpress': ['web-development', 'ecommerce-growth', 'seo-services', 'cro-website-optimisation'],
+  'seo-services': ['local-seo', 'ai-search', 'web-development', 'ecommerce-growth'],
+  'ai-search': ['seo-services', 'local-seo', 'web-development'],
+  'local-seo': ['seo-services', 'ai-search', 'google-ads'],
+  'cro-website-optimisation': ['web-development', 'google-ads', 'meta-ads', 'ecommerce-growth'],
+  'google-ads': ['meta-ads', 'cro-website-optimisation', 'digital-marketing'],
+  'meta-ads': ['google-ads', 'ecommerce-marketing', 'digital-marketing'],
+  'digital-marketing': ['seo-services', 'google-ads', 'meta-ads', 'local-seo'],
+};
+
+/** Blog post → the service page it should send its strength to, first. */
+export const POST_PRIMARY_SERVICE: Record<string, string> = {
+  'digital-marketing-expert-nepal': 'digital-marketing',
+  'ecommerce-website-cost-nepal': 'web-development',
+  'ecommerce-website-features-checklist-nepal': 'web-development',
+  'hire-ecommerce-website-developer-nepal': 'web-development',
+  'how-to-grow-ecommerce-in-nepal-2026': 'ecommerce-growth',
+  'ecommerce-seo-checklist-nepal': 'seo-services',
+  'meta-ads-whatsapp-chats-nepal': 'meta-ads',
+  'google-ads-vs-meta-ads-nepal': 'google-ads',
+};

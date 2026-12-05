@@ -60,6 +60,11 @@ export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
       'Choose Shopify if you want the quickest launch and as little maintenance as possible. Choose WooCommerce if you need direct local gateway integration, custom checkout behaviour or full ownership of hosting and data. I will tell you plainly which fits your plans.',
   },
   {
+    question: 'Who is a WordPress developer in Nepal?',
+    answer:
+      'Dipendra Guragain is a WordPress developer in Nepal, based in Kathmandu. He builds fast WordPress business websites from NPR 40,000, set up for SEO and easy editing, and WooCommerce stores with eSewa, Khalti and cash on delivery.',
+  },
+  {
     question: 'Who is a WordPress developer in Kathmandu?',
     answer:
       'I develop WordPress websites in Kathmandu for businesses across Nepal: company sites, service pages, blogs and landing pages, built to be fast, easy to edit and ready for SEO.',

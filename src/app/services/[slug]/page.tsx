@@ -8,6 +8,8 @@ import { JsonLd } from '@/components/common/JsonLd';
 import { PlatformCards } from '@/components/common/PlatformSections';
 import { PageHeader } from '@/components/common/PageHeader';
 import { RelatedBlock } from '@/components/common/RelatedBlock';
+import { KeywordLinks } from '@/components/common/KeywordLinks';
+import { SERVICE_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 import { Button } from '@/components/ui/Button';
@@ -486,7 +488,12 @@ export default async function ServicePage({ params }: PageProps) {
   const isPlatformPage = service.slug === PLATFORM_SLUG;
   const ECOMMERCE_GROWTH_H1 = 'Ecommerce Growth Expert in Nepal';
 
-  const related = allServices.filter((item) => item.slug !== service.slug).slice(0, 3);
+  const linkedSlugs = SERVICE_LINKS[service.slug] ?? [];
+  const curated = linkedSlugs.flatMap((slug) => allServices.filter((item) => item.slug === slug));
+  const related = [
+    ...curated,
+    ...allServices.filter((item) => item.slug !== service.slug && !linkedSlugs.includes(item.slug)),
+  ].slice(0, 3);
   const { projects: relatedProjects, posts: relatedPosts } = relatedToService(service.slug, {
     projects: allProjects,
     posts: allPosts,
@@ -774,6 +781,13 @@ export default async function ServicePage({ params }: PageProps) {
               ) : null}
             </div>
           </div>
+
+          {/* Keyword-anchored links to the closest related services. */}
+          {linkedSlugs.length ? (
+            <div className="mt-6 lg:grid lg:grid-cols-12">
+              <KeywordLinks slugs={linkedSlugs} className="lg:col-span-8 lg:col-start-5" />
+            </div>
+          ) : null}
 
           {/* Website cost breakdown, from the prices the site already publishes. */}
           {service.slug === 'web-development' || isPlatformPage ? (
