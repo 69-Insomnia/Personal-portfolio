@@ -79,6 +79,16 @@ export const SERVICE_LINKS: Record<string, string[]> = {
   'digital-marketing': ['seo-services', 'google-ads', 'meta-ads', 'local-seo'],
 };
 
+/**
+ * Technology pages each service page also links to. /technologies/woocommerce
+ * ranks ~8 for "woocommerce developer nepal" while the hub sits at ~33, so the
+ * strongest service pages send that phrase to the technology page.
+ */
+export const SERVICE_TECH_LINKS: Record<string, string[]> = {
+  'ecommerce-growth': ['woocommerce'],
+  'web-development': ['woocommerce', 'shopify'],
+};
+
 /** Blog post → the service page it should send its strength to, first. */
 export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'digital-marketing-expert-nepal': 'digital-marketing',

@@ -641,7 +641,11 @@ export default async function TechnologyPage({ params }: PageProps) {
                       className="flex items-center gap-3 rounded-card border border-line bg-surface p-4 transition-all hover:-translate-y-0.5 hover:shadow-md"
                     >
                       <PlatformLogo id={item.id} className="h-9 w-9 shrink-0" />
-                      <span className="text-sm font-semibold text-ink">{item.title}</span>
+                      {/* The keyword phrase is the link text; the title follows. */}
+                      <span className="flex flex-col">
+                        <span className="text-sm font-semibold text-ink">{item.eyebrow}</span>
+                        <span className="text-xs text-muted">{item.title}</span>
+                      </span>
                     </Link>
                   </li>
                 ))}

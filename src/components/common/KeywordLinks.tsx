@@ -1,25 +1,34 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { SERVICE_ANCHORS } from '@/data/service-anchors';
+import { techBlocks } from '@/data/platform-services';
 
 /**
- * A card of internal links to service pages, each using the page's target
- * phrase as its anchor text. Server-rendered and not wrapped in Reveal, so the
+ * A card of internal links to service pages (and, via `techIds`, technology
+ * pages), each using the page's target phrase as its anchor text. Server-rendered and not wrapped in Reveal, so the
  * links are in the raw HTML for crawlers.
  */
 export function KeywordLinks({
   slugs,
+  techIds = [],
   title = 'Related services',
   className = '',
 }: {
   slugs: string[];
+  techIds?: string[];
   title?: string;
   className?: string;
 }) {
-  const items = slugs.flatMap((slug) => {
-    const anchor = SERVICE_ANCHORS[slug];
-    return anchor ? [{ slug, ...anchor }] : [];
-  });
+  const items = [
+    ...slugs.flatMap((slug) => {
+      const anchor = SERVICE_ANCHORS[slug];
+      return anchor ? [{ href: `/services/${slug}`, ...anchor }] : [];
+    }),
+    ...techIds.flatMap((id) => {
+      const block = techBlocks.find((item) => item.id === id);
+      return block ? [{ href: `/technologies/${id}`, anchor: block.eyebrow, note: block.summary }] : [];
+    }),
+  ];
   if (items.length === 0) return null;
 
   return (
@@ -32,9 +41,9 @@ export function KeywordLinks({
       </p>
       <ul className="mt-3 grid gap-3 sm:grid-cols-2">
         {items.map((item) => (
-          <li key={item.slug}>
+          <li key={item.href}>
             <Link
-              href={`/services/${item.slug}`}
+              href={item.href}
               className="group inline-flex items-start gap-1 font-semibold text-ink underline decoration-line underline-offset-2 transition-colors hover:text-accent"
             >
               {item.anchor}

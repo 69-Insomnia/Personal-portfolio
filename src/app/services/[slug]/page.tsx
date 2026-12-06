@@ -11,7 +11,7 @@ import { RelatedBlock } from '@/components/common/RelatedBlock';
 import { KeywordLinks } from '@/components/common/KeywordLinks';
 import { ServiceProof } from '@/components/common/ServiceProof';
 import { SERVICE_PROOF } from '@/data/service-proof';
-import { SERVICE_LINKS } from '@/data/service-anchors';
+import { SERVICE_LINKS, SERVICE_TECH_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 import { Button } from '@/components/ui/Button';
@@ -787,7 +787,7 @@ export default async function ServicePage({ params }: PageProps) {
           {/* Keyword-anchored links to the closest related services. */}
           {linkedSlugs.length ? (
             <div className="mt-6 lg:grid lg:grid-cols-12">
-              <KeywordLinks slugs={linkedSlugs} className="lg:col-span-8 lg:col-start-5" />
+              <KeywordLinks slugs={linkedSlugs} techIds={SERVICE_TECH_LINKS[service.slug]} className="lg:col-span-8 lg:col-start-5" />
             </div>
           ) : null}
 
