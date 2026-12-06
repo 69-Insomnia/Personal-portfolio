@@ -83,10 +83,13 @@ export const SERVICE_LINKS: Record<string, string[]> = {
  * Technology pages each service page also links to. /technologies/woocommerce
  * ranks ~8 for "woocommerce developer nepal" while the hub sits at ~33, so the
  * strongest service pages send that phrase to the technology page.
+ * The hub links to all three with their "<platform> developer in Nepal"
+ * phrases; its platform cards only use the bare names ("Shopify").
  */
 export const SERVICE_TECH_LINKS: Record<string, string[]> = {
   'ecommerce-growth': ['woocommerce'],
-  'web-development': ['woocommerce', 'shopify'],
+  'web-development': ['woocommerce', 'shopify', 'wordpress'],
+  'shopify-woocommerce-wordpress': ['shopify', 'woocommerce', 'wordpress'],
 };
 
 /** Blog post → the service page it should send its strength to, first. */

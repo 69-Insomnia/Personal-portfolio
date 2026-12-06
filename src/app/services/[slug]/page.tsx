@@ -393,8 +393,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   // Pinned so the page targets "ecommerce marketing expert in Nepal /
   // Kathmandu" only; the database title used to add "Kathmandu Specialist".
+  // Kept under 60 characters so Google shows it in full (the brand suffix
+  // pushed it to 66).
   if (slug === 'ecommerce-marketing') {
-    const title = 'Ecommerce Marketing Expert in Nepal, Kathmandu | Dipendra Guragain';
+    const title = 'Ecommerce Marketing Expert in Nepal | Kathmandu';
     return buildMetadata(
       { ...serviceSEO(service, meta), title, ogTitle: title, twitterTitle: title },
       settings,

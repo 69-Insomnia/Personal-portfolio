@@ -5,7 +5,6 @@ import { Reveal } from '@/components/ui/Reveal';
 import { RevealText } from '@/components/ui/RevealText';
 import { Section } from '@/components/ui/Section';
 import { Contact } from '@/sections/Contact';
-import { FAQ } from '@/sections/FAQ';
 import { profile } from '@/data/profile';
 import { buildMetadata } from '@/utils/metadata';
 import { contactSEO, withSeoMeta } from '@/data/seo';
@@ -60,7 +59,6 @@ export default function ContactPage() {
       </Section>
 
       <Contact showHeading={false} />
-      <FAQ />
     </>
   );
 }
