@@ -5,6 +5,7 @@ import { Icon } from '@/components/common/Icon';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SectionHeading } from '@/components/ui/SectionHeading';
+import { SERVICE_ANCHORS } from '@/data/service-anchors';
 import type { Service } from '@/types';
 
 /**
@@ -142,7 +143,9 @@ export function Services({ data }: { data: Service[] }) {
                       isFeatured ? 'text-inverse-accent' : 'text-accent',
                     ].join(' ')}
                   >
-                    Learn more
+                    {/* The page's target phrase, not "Learn more", so the
+                        home page's link tells Google what each page is for. */}
+                    {SERVICE_ANCHORS[service.slug]?.anchor ?? 'Learn more'}
                     <ArrowRight
                       size={15}
                       aria-hidden

@@ -48,19 +48,41 @@ export function WebsiteCostBreakdown({
     : PACKAGES_BY_PLATFORM.wordpress;
   const store = PACKAGES_BY_PLATFORM.shopify[0];
   const [basic, professional, customPack, advanced] = packages;
+  // First row on the web page, last on the hub.
+  const storeRow = (
+    <tr>
+      <th scope="row" className={th}>
+        Online store
+        <span className="mt-0.5 block text-xs font-normal text-muted">
+          Shopify or WooCommerce
+        </span>
+      </th>
+      <td className={td}>
+        {store.included}, with local payments such as cash on delivery, eSewa
+        and Khalti
+      </td>
+      <td className={price}>From {formatPrice(store.npr)}</td>
+    </tr>
+  );
 
   return (
     <section>
+      {/* The web variant leads with the online store price: the page targets
+          "ecommerce website developer in Nepal", and that searcher wants to
+          know what a store costs before what a React site costs. */}
       <h2 className="max-w-2xl font-display text-h3">
         {isWeb
-          ? "How much does a React or Next.js website cost in Nepal?"
+          ? "Ecommerce website and web development prices in Nepal"
           : "How much does a WordPress, Shopify or WooCommerce website cost in Nepal?"}
       </h2>
       <p className="mt-5 max-w-2xl leading-relaxed text-muted">
         {isWeb ? (
           <>
-            A React or Next.js website in Nepal costs from{" "}
-            {formatPrice(basic.npr)} for a fast business site of up to 5 pages,{" "}
+            An ecommerce website in Nepal on Shopify or WooCommerce, with
+            eSewa, Khalti and cash on delivery, costs from{" "}
+            {formatPrice(store.npr)}. A custom React or Next.js website costs
+            from {formatPrice(basic.npr)} for a fast business site of up to 5
+            pages,{" "}
             {formatPrice(professional.npr)} for 10–15 pages with a custom design
             and CMS, {formatPrice(customPack.npr)} for custom features such as
             user accounts and payments, and {formatPrice(advanced.npr, true)}{" "}
@@ -82,7 +104,7 @@ export function WebsiteCostBreakdown({
 
       <h3 className="mt-8 font-display text-base font-semibold text-ink">
         {isWeb
-          ? "React and Next.js website prices"
+          ? "Online store and custom website prices"
           : "Website and online store prices"}
       </h3>
       <div className="mt-3 overflow-x-auto rounded-card border border-line">
@@ -101,6 +123,7 @@ export function WebsiteCostBreakdown({
             </tr>
           </thead>
           <tbody className="divide-y divide-line">
+            {isWeb ? storeRow : null}
             {packages.map((pack, index) => (
               <tr key={pack.name}>
                 <th scope="row" className={th}>
@@ -114,21 +137,7 @@ export function WebsiteCostBreakdown({
                 <td className={price}>{formatPrice(pack.npr, pack.open)}</td>
               </tr>
             ))}
-            {!isWeb ? (
-              <tr>
-                <th scope="row" className={th}>
-                  Online store
-                  <span className="mt-0.5 block text-xs font-normal text-muted">
-                    Shopify or WooCommerce
-                  </span>
-                </th>
-                <td className={td}>
-                  {store.included}, with local payments such as cash on
-                  delivery, eSewa and Khalti
-                </td>
-                <td className={price}>From {formatPrice(store.npr)}</td>
-              </tr>
-            ) : null}
+            {!isWeb ? storeRow : null}
           </tbody>
         </table>
       </div>
@@ -177,7 +186,7 @@ export function WebsiteCostBreakdown({
             </Link>
             , or{" "}
             <Link href="/services/web-development" className={linkClass}>
-              React and Next.js website prices
+              custom ecommerce website development prices
             </Link>
             .
           </>

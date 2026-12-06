@@ -85,66 +85,22 @@ const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
   },
 ];
 
+/**
+ * Extra web-development questions, on top of the ones stored with the page.
+ * Trimmed 2026-12-06 from 14 to 3: the others re-asked questions the page
+ * already answers in other words ("website developer in Kathmandu" three
+ * ways, "full stack", "web design", "freelance", "company", "best", payment
+ * methods), which reads as keyword stuffing and gives AI answers near-copies
+ * to choose between. The React/Next.js question went too: this page targets
+ * ecommerce, and /technologies/react and /nextjs own that phrase. Only add a
+ * question here if nothing on the page answers it yet.
+ */
 const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
-  {
-    question: 'Who is a professional website developer in Nepal?',
-    answer:
-      'I provide website development services from Kathmandu for businesses across Nepal, handling strategy, design, development and launch support as one workflow.',
-  },
-  {
-    question: 'Where can I find a website developer in Kathmandu?',
-    answer:
-      'I work with businesses in Kathmandu and across Nepal, building business websites, custom web apps and ecommerce websites that are responsive, SEO-friendly and built to convert.',
-  },
-  {
-    question: 'Who provides ecommerce website development in Nepal?',
-    answer:
-      'I develop ecommerce websites in Nepal for product-driven businesses that need a faster, cleaner shopping experience, clearer product pages and a more reliable online sales flow.',
-  },
-  {
-    question: 'Which web developer specializes in React and Next.js in Nepal?',
-    answer:
-      'I build custom React and Next.js websites for businesses that need performance, flexibility and a tailored build rather than a template-driven setup.',
-  },
   {
     question: 'Who can build an SEO-friendly ecommerce website in Nepal?',
     answer:
       'I build ecommerce and business websites with clean information architecture, technical SEO foundations, fast loading pages and conversion-focused design that helps the site perform well in search.',
   },
-  {
-    question: 'Can I hire a freelance web developer in Nepal for a full project?',
-    answer:
-      'Yes. Most projects run end-to-end: discovery, UX and UI design, frontend and backend implementation, SEO-ready structure, analytics setup, launch and post-launch fixes.',
-  },
-  {
-    question: 'Do you work as a full stack developer in Nepal?',
-    answer:
-      'Yes. I handle frontend architecture, backend integrations, CMS or ecommerce setup, API wiring, and deployment so the website and the business logic are delivered together.',
-  },
-  {
-    question: 'Do you also provide web design in Nepal?',
-    answer:
-      'Yes. I design the information structure, page layouts and conversion paths before development, so the finished site stays fast, readable and easy to use on mobile.',
-  },
-  {
-    question: 'Are you available as a website developer in Kathmandu?',
-    answer:
-      'Yes. I am based in Kathmandu and work with local and remote clients across Nepal, with project communication through WhatsApp, email and scheduled calls.',
-  },
-  {
-    question: 'Which payment methods do you support for an ecommerce website in Nepal?',
-    answer:
-      'Checkout can be set up with eSewa and Khalti wallets, Fonepay, cards, bank transfer and cash on delivery. Which of those a store can actually use depends on the platform: WooCommerce and custom builds integrate the gateways directly, while a Shopify store uses the payment apps available to it.',
-  },
-  /**
-   * The five phrases added for the "ecommerce website developer in Nepal"
-   * cluster: designer, bare "developer", the "company" framing (twice, Nepal
-   * and Kathmandu), and the "best" superlative. Answered honestly for a
-   * one-person practice rather than claiming to be a team or an agency —
-   * the FAQ says what's true and lets the reader decide if that's what they
-   * want, which is also why "best" is answered as a question to ask rather
-   * than a claim about myself.
-   */
   {
     question: 'Do you work as an ecommerce website designer as well as a developer in Nepal?',
     answer:
@@ -154,16 +110,6 @@ const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
     question: 'Who is an ecommerce developer in Nepal?',
     answer:
       'An ecommerce developer in Nepal builds and maintains the online store itself — product pages, checkout, payment integration and the backend behind it — on Shopify, WooCommerce or a custom build. That is the core of what I do, alongside the SEO and design work the store needs around it.',
-  },
-  {
-    question: 'Are you an ecommerce website development company in Nepal, or a freelancer?',
-    answer:
-      'I work as a freelancer, not a company with account managers — you work directly with the person building the site. For an ecommerce website development company in Kathmandu, that usually means a bigger team and a higher cost for the same work; for a single build, a freelancer is often the simpler and cheaper route to the same result.',
-  },
-  {
-    question: 'How do I find the best ecommerce website developer in Nepal?',
-    answer:
-      'Ask to see real ecommerce stores they built, not just a portfolio screenshot, and ask who specifically worked on each one. Check whether they handle payment integration (eSewa, Khalti, Fonepay) and SEO themselves or outsource it, and get a fixed scope and price before the build starts rather than an open-ended hourly estimate.',
   },
 ];
 
@@ -422,6 +368,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 const PINNED_TITLES: Record<string, string> = {
+  // Pinned so the social title matches; the database og:title still ended
+  // "| Web Development Services".
+  'web-development': 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer',
   'ai-search': 'AI SEO Expert in Nepal | AI Search Optimization Kathmandu',
   'cro-website-optimisation': 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
   'local-seo': 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
@@ -698,6 +647,14 @@ export default async function ServicePage({ params }: PageProps) {
               : {}),
             // The category, not the database title, on the retargeted page.
             ...(isDigitalMarketing ? { serviceType: DM_SERVICE_TYPE } : {}),
+            // The database title "Web Development Services" did not name the
+            // query this page targets; the schema now matches the H1.
+            ...(service.slug === 'web-development'
+              ? {
+                  name: 'Ecommerce Website Development in Nepal',
+                  serviceType: 'Ecommerce Website Development',
+                }
+              : {}),
           },
           ...dmNodes,
           ...(pageNode ? [pageNode] : []),
@@ -727,7 +684,11 @@ export default async function ServicePage({ params }: PageProps) {
             ? {
                 extra: (
                   <p>
-                    React &amp; Next.js websites from{' '}
+                    Online stores from{' '}
+                    <strong className="font-semibold text-ink">
+                      {formatPrice(PACKAGES_BY_PLATFORM.shopify[0].npr)}
+                    </strong>{' '}
+                    · Websites from{' '}
                     <strong className="font-semibold text-ink">
                       {formatPrice(PACKAGES_BY_PLATFORM.nextjs[0].npr)}
                     </strong>
