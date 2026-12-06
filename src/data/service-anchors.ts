@@ -23,8 +23,8 @@ export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
     note: 'Stores with eSewa, Khalti and cash on delivery, and WordPress websites.',
   },
   'seo-services': {
-    anchor: 'SEO expert in Nepal',
-    note: 'Technical SEO, content and links that bring visitors from Google.',
+    anchor: 'Ecommerce SEO expert in Nepal',
+    note: 'Technical SEO, product and category pages and content that bring orders from Google.',
   },
   'ai-search': {
     anchor: 'AI SEO expert in Nepal',
@@ -66,7 +66,7 @@ export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
  * Google Ads) get links from the site's best-ranking page, ecommerce-growth.
  */
 export const SERVICE_LINKS: Record<string, string[]> = {
-  'ecommerce-growth': ['shopify-woocommerce-wordpress', 'ecommerce-marketing', 'cro-website-optimisation', 'google-ads', 'web-development'],
+  'ecommerce-growth': ['seo-services', 'shopify-woocommerce-wordpress', 'ecommerce-marketing', 'cro-website-optimisation', 'google-ads', 'web-development'],
   'ecommerce-marketing': ['meta-ads', 'google-ads', 'cro-website-optimisation', 'ecommerce-growth'],
   'web-development': ['shopify-woocommerce-wordpress', 'seo-services', 'cro-website-optimisation', 'ecommerce-growth'],
   'shopify-woocommerce-wordpress': ['web-development', 'ecommerce-growth', 'seo-services', 'cro-website-optimisation'],
@@ -89,4 +89,17 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'ecommerce-seo-checklist-nepal': 'seo-services',
   'meta-ads-whatsapp-chats-nepal': 'meta-ads',
   'google-ads-vs-meta-ads-nepal': 'google-ads',
+};
+
+/**
+ * Case study → the service page it proves. The Nano Store case study shares
+ * the phrase "ecommerce SEO expert in Nepal" with /services/seo-services, so
+ * it links there with that phrase to say which page should rank for it.
+ */
+export const PROJECT_PRIMARY_SERVICE: Record<string, string> = {
+  'nano-store-ecommerce-seo': 'seo-services',
+  resthru: 'web-development',
+  'trip-zone': 'web-development',
+  starglobalvision: 'web-development',
+  'poms-penthouse': 'cro-website-optimisation',
 };

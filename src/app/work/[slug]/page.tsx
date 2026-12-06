@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { PlaceholderBadge } from '@/components/common/PlaceholderBadge';
 import { JsonLd } from '@/components/common/JsonLd';
@@ -17,6 +18,7 @@ import { getImageAlt, getPosts, getProject, getProjects, getRedirect, getSeo, ge
 import { relatedToProject } from '@/lib/related';
 import { customJsonLdNodes, projectNode } from '@/lib/structured-data';
 import { projectSEO } from '@/data/seo';
+import { PROJECT_PRIMARY_SERVICE, SERVICE_ANCHORS } from '@/data/service-anchors';
 import { buildMetadata } from '@/utils/metadata';
 import { projectImageAlt } from '@/utils/images';
 
@@ -168,6 +170,11 @@ export default async function ProjectPage({ params }: PageProps) {
     )
     .slice(0, 2);
 
+  const primarySlug = PROJECT_PRIMARY_SERVICE[project.slug];
+  const primaryService = primarySlug && SERVICE_ANCHORS[primarySlug]
+    ? { slug: primarySlug, ...SERVICE_ANCHORS[primarySlug] }
+    : null;
+
   const { services: relatedServices, posts: relatedPosts } = relatedToProject(project.slug, {
     services: allServices,
     posts: allPosts,
@@ -312,6 +319,20 @@ export default async function ProjectPage({ params }: PageProps) {
                   </ul>
                 </section>
               </Reveal>
+            ) : null}
+
+            {/* Not in Reveal, so crawlers see the keyword link. */}
+            {primaryService ? (
+              <p className="rounded-card border border-accent/30 bg-accent-soft px-4 py-3 text-sm leading-relaxed text-ink">
+                Want results like these for your business? See my service page:{' '}
+                <Link
+                  href={`/services/${primaryService.slug}`}
+                  className="font-semibold underline decoration-accent/50 underline-offset-2 hover:text-accent"
+                >
+                  {primaryService.anchor}
+                </Link>
+                , based in Kathmandu, with what is included and the prices.
+              </p>
             ) : null}
 
             {project.images && project.images.length > 0 ? (
