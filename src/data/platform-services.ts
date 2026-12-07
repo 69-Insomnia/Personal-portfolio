@@ -16,11 +16,15 @@ export const PLATFORM_SLUG = 'shopify-woocommerce-wordpress';
  * with all three. "Development" rather than "Developer" keeps it off the exact
  * "<platform> Developer in Nepal" phrases; the hub targets the three-platform
  * comparison intent and links down to each technology page.
+ *
+ * 2026-12-07: the hub ranked ~8 with 44 impressions and 0 clicks in a week,
+ * so the title and description lead with prices and local payments to earn
+ * the click.
  */
 export const PLATFORM_TITLE =
-  'Shopify, WooCommerce & WordPress Development in Nepal';
+  'Shopify, WooCommerce & WordPress Development in Nepal: Prices';
 export const PLATFORM_DESCRIPTION =
-  'Shopify, WooCommerce and WordPress developer in Nepal. Stores with eSewa, Khalti and COD from NPR 60,000; WordPress websites from NPR 40,000.';
+  'Shopify and WooCommerce stores from NPR 60,000, WordPress sites from NPR 40,000, with eSewa, Khalti and COD set up. See what each package includes.';
 
 import { platformBlocks as ecommerceBlocks } from './platform-blocks';
 import { webBlocks } from './platform-blocks-web';

@@ -51,6 +51,12 @@ interface TechSeo {
   alternateName?: string[];
 }
 
+/*
+ * 2026-12-07: titles and H1s no longer say "Website Developer in Nepal,
+ * Kathmandu". Those words made these three pages compete with
+ * /services/web-development ("Ecommerce Website Developer in Nepal"), so each
+ * page now keeps only its own platform phrase.
+ */
 const SEO: Record<string, TechSeo> = {
   /*
    * Retargeted 2026-11-29 to lead with "Shopify Expert in Nepal" and the hiring
@@ -58,10 +64,10 @@ const SEO: Record<string, TechSeo> = {
    * Developer in Nepal", which the H1, description and copy still carry.
    */
   shopify: {
-    title: 'Shopify Developer in Nepal | Shopify Website Developer Kathmandu',
+    title: 'Shopify Developer in Nepal | Shopify Expert in Kathmandu',
     description:
       'Shopify developer in Nepal and Shopify website developer in Kathmandu. Stores with eSewa, Khalti, COD, SEO and fast pages, from NPR 60,000.',
-    h1: 'Shopify Developer & Website Developer in Nepal, Kathmandu',
+    h1: 'Shopify Developer in Nepal (Kathmandu)',
     match: /shopify/i,
     pricingHeading: 'Shopify website development cost in Nepal',
     alternateName: [
@@ -82,10 +88,10 @@ const SEO: Record<string, TechSeo> = {
   },
   // Retargeted 2026-11-29 the same way as Shopify above.
   woocommerce: {
-    title: 'WooCommerce Developer in Nepal | Website Developer Kathmandu',
+    title: 'WooCommerce Developer in Nepal | WooCommerce Expert Kathmandu',
     description:
       'WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. Hire a freelance WooCommerce developer for stores with eSewa, Khalti, Fonepay and SEO.',
-    h1: 'WooCommerce Developer & Website Developer in Nepal, Kathmandu',
+    h1: 'WooCommerce Developer in Nepal (Kathmandu)',
     match: /woocommerce/i,
     pricingHeading: 'WooCommerce website development cost in Nepal',
     alternateName: [
@@ -101,10 +107,10 @@ const SEO: Record<string, TechSeo> = {
     ],
   },
   wordpress: {
-    title: 'WordPress Developer in Nepal | Website Developer Kathmandu',
+    title: 'WordPress Developer in Nepal | WordPress Expert Kathmandu',
     description:
       'WordPress developer in Nepal and WordPress website developer in Kathmandu. Hire a freelance WordPress developer for fast, SEO-ready websites your team can edit.',
-    h1: 'WordPress Developer & Website Developer in Nepal, Kathmandu',
+    h1: 'WordPress Developer in Nepal (Kathmandu)',
     match: /wordpress/i,
     pricingHeading: 'WordPress website development cost in Nepal',
     alternateName: [
