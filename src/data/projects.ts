@@ -71,6 +71,29 @@ export const projects: Project[] = [
     isPlaceholder: false,
   },
   {
+    slug: 'digital-store',
+    title: 'Digital Store',
+    category: 'Ecommerce',
+    secondaryCategories: ['Web Development', 'SEO'],
+    description:
+      'Ecommerce website for a Nepali tech retailer: 168 products across DJI, Insta360, Samsung, Apple and K&F Concept, with variants, deals, EMI pricing, wishlist, cart and checkout by eSewa, Khalti or cash on delivery.',
+    image: '/images/project-digitalstore.png',
+    technologies: ['React', 'Vite', 'Vercel', 'Product Schema'],
+    year: '2026',
+    overview:
+      'Digital Store is an online shop for genuine tech in Nepal: DJI cameras and drones, Insta360 cameras, Samsung phones, Apple iPhones and K&F Concept accessories. I built the full store, from the homepage and catalogue to the cart, checkout, customer accounts and the admin panel behind it.\n\nThe catalogue holds 168 products, each with prices in rupees, the original price and saving, stock status, specifications, a gallery and selectable options such as colour or bundle.',
+    challenge:
+      'Shoppers in Nepal buying a phone, camera or drone worth Rs. 1 lakh or more want three things before they pay: proof the product is genuine, a clear price including any discount, and a way to pay that suits them, often in instalments.\n\nThe store had to show a large catalogue across six brands without becoming hard to browse, and make price, savings, EMI and stock visible on every product, on phone as well as desktop.',
+    approach:
+      '### Key features\n\n• Hero carousel and side banners for flagship launches, each with the price, the saving and the EMI per month.\n• Shop by category, brand pages and a mega menu for DJI Cameras, DJI Drones, Insta360 Cameras, Samsung Phones, Apple iPhones and K&F Concept Accessories.\n• Deals of the day with a countdown, discount badges and the rupee saving on each card.\n• Trending, new arrivals and top picks per category on the homepage.\n• Product variants ("Choose options"), out-of-stock states, wishlist and product compare.\n• Search, cart and checkout with eSewa, Khalti, bank transfer or cash on delivery, plus order tracking.\n• Free delivery over Rs. 50,000, a chat button and a bottom navigation bar on mobile.',
+    development:
+      'Built as a React application with Vite and deployed on Vercel, with serverless API routes serving the product list and banners. The product list is preloaded in the HTML so it downloads in parallel with the app code, and fonts load without blocking the first paint.\n\n### Pages\n\n• Product, category, brand, sale, search and all-products pages.\n• Cart, checkout and order pages.\n• Login, registration, account and wishlist.\n• Blog, About, FAQ, Contact, returns, privacy and terms.\n• An admin panel for managing products and homepage banners.',
+    marketing:
+      'Search basics are built in: a keyword-led title ("Buy Authentic Phones, Laptops, Audio & DJI Cameras in Nepal"), a meta description, robots set to index and follow, Open Graph and Twitter cards for shared links, robots.txt and a sitemap. Product pages carry Product, Offer, Brand and BreadcrumbList structured data so Google can show price and stock in search results.',
+    link: 'https://digital-store-ashen-seven.vercel.app/',
+    isPlaceholder: false,
+  },
+  {
     slug: 'resthru',
     title: 'Resthru',
     category: 'Web Development',

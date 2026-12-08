@@ -112,6 +112,7 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
  */
 export const PROJECT_PRIMARY_SERVICE: Record<string, string> = {
   'nano-store-ecommerce-seo': 'seo-services',
+  'digital-store': 'web-development',
   resthru: 'web-development',
   'trip-zone': 'web-development',
   starglobalvision: 'web-development',
