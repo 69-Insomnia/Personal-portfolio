@@ -19,7 +19,10 @@ import type { Service } from '@/types';
  * `data` comes from `getServices()` (the database); there is no static-file
  * fallback, so a failed read renders no band rather than stale repo copy.
  */
-const HOMEPAGE_SLUGS = ['ecommerce-growth', 'web-development', 'seo-services', 'digital-marketing'];
+// ecommerce-marketing replaced digital-marketing on 2026-12-08: it ranks 6.6 against
+// 82, matches the homepage's "ecommerce expert" focus, and Google had found it
+// only through the sitemap. digital-marketing stays reachable from /services.
+const HOMEPAGE_SLUGS = ['ecommerce-growth', 'web-development', 'seo-services', 'ecommerce-marketing'];
 
 function pickHomepageServices(all: Service[]): Service[] {
   const chosen = HOMEPAGE_SLUGS.map((slug) => all.find((service) => service.slug === slug)).filter(

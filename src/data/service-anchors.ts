@@ -103,6 +103,7 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'meta-ads-whatsapp-chats-nepal': 'meta-ads',
   'google-ads-vs-meta-ads-nepal': 'google-ads',
   'geo-vs-seo-how-to-get-your-website-cited-by-ai-search': 'ai-search',
+  'best-ecommerce-marketing-for-small-businesses-2026': 'ecommerce-marketing',
 };
 
 /**
