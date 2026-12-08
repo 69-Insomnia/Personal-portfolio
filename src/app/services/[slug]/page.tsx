@@ -150,6 +150,38 @@ const CRO_FAQ_BOOSTERS = [
   },
 ];
 
+/**
+ * ai-search (2026-12-08): ranked ~79 with 3 impressions a week. These answer
+ * the "AI SEO expert in Nepal" questions the page did not cover, each
+ * self-contained so an AI answer can quote it on its own.
+ */
+const AI_SEARCH_FAQ_BOOSTERS = [
+  {
+    question: 'What does an AI SEO expert in Nepal do?',
+    answer:
+      'An AI SEO expert in Nepal helps a business get mentioned and cited when Google AI Overviews, ChatGPT, Perplexity and Copilot answer questions about its services. The work starts with Google rankings, because AI answers draw mostly on pages that already rank, then adds clear answers, structured data, original data and open access for AI crawlers.',
+  },
+  {
+    question: 'How can I check if my business appears in AI answers?',
+    answer:
+      'Google Search Console now has a "Generative AI features" report that shows how often your pages appear in AI Overviews and AI Mode, and the clicks they get. For ChatGPT and Perplexity, ask them the questions your customers ask and note which sites they cite. Repeat the same questions each month so you can see the change.',
+  },
+  {
+    question: 'Why does my website not show up in ChatGPT search?',
+    answer:
+      'ChatGPT search relies heavily on Bing\'s index, so a site Bing has not indexed is hard for it to find. Verify the site in Bing Webmaster Tools, submit the sitemap, send IndexNow pings when pages change, and make sure robots.txt does not block OAI-SearchBot or Bingbot.',
+  },
+  {
+    question: 'How long does it take to appear in Google AI Overviews?',
+    answer:
+      'About as long as it takes to reach Google\'s first page for the question, because most cited pages already rank there. On this website, the ecommerce growth page reached the top three for its main search and then appeared in AI Overviews and AI Mode 513 times between 31 October and 6 December 2026.',
+  },
+];
+
+/** "In short" box for ai-search, leading with the page's target phrase. */
+const AI_SEARCH_ANSWER =
+  'Dipendra Guragain is an AI SEO expert in Nepal, based in Kathmandu. He helps businesses get mentioned and cited when Google AI Overviews, AI Mode, ChatGPT, Perplexity and Copilot answer questions about their services. The work starts with Google rankings, because AI answers draw mostly on pages that already rank, then adds self-contained answers, original data, structured data, Bing indexing for ChatGPT search, and open access for AI crawlers. His own website appeared in Google AI Overviews and AI Mode 727 times between 31 October and 6 December 2026. AI search optimization starts from NPR 10,000.';
+
 function mergeFaqs(base: Array<{ question: string; answer: string }>, extras: Array<{ question: string; answer: string }>) {
   const seen = new Set<string>();
   const merged: Array<{ question: string; answer: string }> = [];
@@ -359,6 +391,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         title: pinnedTitle,
         ogTitle: pinnedTitle,
         twitterTitle: pinnedTitle,
+        ...(PINNED_DESCRIPTIONS[slug]
+          ? {
+              description: PINNED_DESCRIPTIONS[slug],
+              ogDescription: PINNED_DESCRIPTIONS[slug],
+              twitterDescription: PINNED_DESCRIPTIONS[slug],
+            }
+          : {}),
       },
       settings,
     );
@@ -366,6 +405,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return buildMetadata(serviceSEO(service, meta), settings);
 }
+
+/** Meta descriptions pinned in code, leading with the page's target phrase. */
+const PINNED_DESCRIPTIONS: Record<string, string> = {
+  'ai-search':
+    'AI SEO expert in Nepal: get your business cited in Google AI Overviews, ChatGPT and Perplexity with rankings, clear answers and schema. From NPR 10,000.',
+};
 
 const PINNED_TITLES: Record<string, string> = {
   // Pinned so the social title matches; the database og:title still ended
@@ -489,7 +534,9 @@ export default async function ServicePage({ params }: PageProps) {
     ? DM_SIDE_NOTE
     : service.slug === 'web-development'
       ? 'Ecommerce website developer and designer in Nepal, based in Kathmandu. I build online stores, business websites and custom web apps with Shopify, WooCommerce, WordPress, React and Next.js: fast, SEO-ready and set up for eSewa, Khalti and cash on delivery.'
-      : service.shortDescription;
+      : service.slug === 'ai-search'
+        ? 'AI SEO expert in Nepal, based in Kathmandu. I help businesses get cited in Google AI Overviews, ChatGPT, Perplexity and Copilot, starting with the Google rankings those answers draw on.'
+        : service.shortDescription;
   const body = service.body ?? [];
 
   /**
@@ -545,8 +592,10 @@ export default async function ServicePage({ params }: PageProps) {
           ? mergeFaqs(serviceFaqs, LOCAL_SEO_FAQ_BOOSTERS)
           : service.slug === 'cro-website-optimisation'
             ? mergeFaqs(serviceFaqs, CRO_FAQ_BOOSTERS)
-            : serviceFaqs;
-  const answerBlock = (isPlatformPage ? PLATFORM_ANSWER : undefined) ?? seoMeta?.aiAnswer ??
+            : service.slug === 'ai-search'
+              ? mergeFaqs(AI_SEARCH_FAQ_BOOSTERS, serviceFaqs)
+              : serviceFaqs;
+  const answerBlock = (isPlatformPage ? PLATFORM_ANSWER : service.slug === 'ai-search' ? AI_SEARCH_ANSWER : undefined) ?? seoMeta?.aiAnswer ??
     (service.slug === 'web-development'
       ? 'Dipendra Guragain is a web developer in Nepal and a website developer in Kathmandu building responsive business websites, ecommerce websites and custom web applications for businesses that need a faster, better-converting online presence. The work covers planning, UX and layout, frontend development, backend integration, ecommerce setup, analytics tracking and launch support. For projects that need more flexibility, I build with React and Next.js. For businesses that need simpler day-to-day editing, I can build on WordPress or Shopify. The goal is always a secure, SEO-friendly, performance-focused website that is easy to maintain and ready to support real business growth in Nepal.'
       : undefined);

@@ -56,7 +56,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     ...EMPTY,
     // No project is presented as AI-search work, and claiming one would be.
     // The article is the honest lead here.
-    posts: ['technical-seo-foundations'],
+    posts: ['geo-vs-seo-how-to-get-your-website-cited-by-ai-search', 'technical-seo-foundations'],
   },
   'meta-ads': {
     ...EMPTY,

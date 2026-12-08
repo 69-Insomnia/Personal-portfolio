@@ -102,6 +102,7 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'ecommerce-seo-checklist-nepal': 'seo-services',
   'meta-ads-whatsapp-chats-nepal': 'meta-ads',
   'google-ads-vs-meta-ads-nepal': 'google-ads',
+  'geo-vs-seo-how-to-get-your-website-cited-by-ai-search': 'ai-search',
 };
 
 /**

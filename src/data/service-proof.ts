@@ -3,8 +3,8 @@
  *
  * Every figure here comes from a published case study (the `projects` table)
  * or from Google Search Console for this site. Services with no project that
- * demonstrates them (Google Ads, Meta Ads, ecommerce marketing, AI search and
- * the Shopify/WooCommerce/WordPress hub) have no entry. An invented result
+ * demonstrates them (Google Ads, Meta Ads, ecommerce marketing and the
+ * Shopify/WooCommerce/WordPress hub) have no entry. An invented result
  * would be worse than no card. Add an entry when a real project gives one.
  *
  * Sources (checked 2026-12-05):
@@ -12,6 +12,9 @@
  *    ranking keywords.
  *  - This site: Search Console, /services/ecommerce-growth, query "ecommerce
  *    growth expert in nepal", average position 3.2 (6 Nov–3 Dec 2026).
+ *  - This site, AI answers: Search Console "Generative AI features" report,
+ *    31 Oct–6 Dec 2026: 727 impressions and 48 clicks site-wide, 513
+ *    impressions for /services/ecommerce-growth (checked 2026-12-08).
  *  - Resthru, POM's Penthouse, Trip Zone, Star Global Vision: counts and
  *    features stated in each case study's text.
  */
@@ -38,6 +41,18 @@ const OWN_SITE: ProofItem = {
   value: 'Top 3',
   label: 'on Google for "ecommerce growth expert in Nepal" for this website',
   source: 'Google Search Console, Nov–Dec 2026',
+  href: '/services/ecommerce-growth',
+};
+const OWN_AI_APPEARANCES: ProofItem = {
+  value: '727',
+  label: 'appearances in Google AI Overviews and AI Mode for this website, 513 of them for the ecommerce growth page',
+  source: 'Google Search Console, 31 Oct–6 Dec 2026',
+  href: '/services/ecommerce-growth',
+};
+const OWN_AI_CLICKS: ProofItem = {
+  value: '48',
+  label: 'visits from Google AI answers to this website in the same five weeks',
+  source: 'Google Search Console, 31 Oct–6 Dec 2026',
   href: '/services/ecommerce-growth',
 };
 const RESTHRU: ProofItem = {
@@ -72,4 +87,5 @@ export const SERVICE_PROOF: Record<string, ProofItem[]> = {
   'web-development': [RESTHRU, TRIP_ZONE, STAR_GLOBAL],
   'cro-website-optimisation': [POMS_ONE_TAP, TRIP_ZONE],
   'local-seo': [STAR_GLOBAL],
+  'ai-search': [OWN_AI_APPEARANCES, OWN_AI_CLICKS, OWN_SITE],
 };
