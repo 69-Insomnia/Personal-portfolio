@@ -638,7 +638,16 @@ const serviceOrder: UnnumberedService[] = [
         ],
       },
     ],
-    capabilities: ecommerceCapabilities,
+    capabilities: [
+      'Meta & Instagram Ads',
+      'Google Shopping Ads',
+      'WhatsApp Marketing',
+      'TikTok Ads',
+      'Influencer Campaigns',
+      'Festive Sale Campaigns',
+      'Retargeting',
+      'Conversion Tracking',
+    ],
     deliverables: [
       'Ecommerce marketing audit and channel plan',
       'Meta, Instagram and Google Shopping campaigns',
