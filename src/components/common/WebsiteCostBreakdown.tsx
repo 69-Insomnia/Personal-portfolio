@@ -72,7 +72,7 @@ export function WebsiteCostBreakdown({
           know what a store costs before what a React site costs. */}
       <h2 className="max-w-2xl font-display text-h3">
         {isWeb
-          ? "Ecommerce website and web development prices in Nepal"
+          ? "How much does an ecommerce website developer in Nepal charge?"
           : "How much does a WordPress, Shopify or WooCommerce website cost in Nepal?"}
       </h2>
       <p className="mt-5 max-w-2xl leading-relaxed text-muted">

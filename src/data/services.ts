@@ -96,10 +96,10 @@ const serviceOrder: UnnumberedService[] = [
       // repeated the platform FAQ and the React/Next.js technology pages.
       // One search per page: "ecommerce website developer in Nepal".
       {
-        heading: 'What does a website development project include?',
+        heading: 'What does an ecommerce website project include?',
         paragraphs: [
-          'The work covers business websites and landing pages, ecommerce stores, custom web applications, and the maintenance that keeps a launched site healthy. A typical project includes information architecture, page design, frontend and backend development, CMS or store setup, API and payment integration, analytics tracking and launch support.',
-          'Most builds use React and Next.js when the site has to be fast and bespoke, WordPress when a team needs to publish content without calling a developer, and Shopify or WooCommerce when the product catalogue is the centre of the business. Speed work, SEO-friendly structure and post-launch fixes sit inside the same engagement rather than being a separate service ordered later.',
+          'An ecommerce project covers the store itself, the business pages around it, and the maintenance that keeps a launched store healthy. A typical project includes information architecture, product and category structure, page design, frontend and backend development, store setup, payment and API integration, analytics tracking and launch support.',
+          'Most stores run on Shopify or WooCommerce, where the product catalogue is the centre of the business; React and Next.js suit stores that need a fully custom build, and WordPress suits a team that mainly publishes content. Speed work, SEO-friendly structure and post-launch fixes sit inside the same engagement rather than being a separate service ordered later.',
         ],
       },
       {
@@ -112,30 +112,30 @@ const serviceOrder: UnnumberedService[] = [
         ],
       },
       {
-        heading: 'Why does website speed and SEO matter for a new build?',
+        heading: 'Why do speed and SEO matter for a new online store?',
         paragraphs: [
           'A website that loads slowly or has weak technical structure will lose visitors before it ever has a chance to convert them. That is why I build with responsive layouts, clean information architecture, semantic HTML, fast performance and SEO-friendly foundations from the start instead of treating these as a final checklist.',
-          'This is especially important for businesses in Nepal and Kathmandu that want better local visibility, stronger brand trust and more enquiries from search. A website built for both speed and search crawlers gives the business a better foundation for growth from day one.',
+          'This matters even more for online stores in Kathmandu and across Nepal, where most buyers shop on a phone and compare several shops before ordering. A store built for both speed and search crawlers gets found, trusted and used from day one.',
         ],
       },
       {
-        heading: 'What makes your approach to web development different?',
+        heading: 'Why work with an independent ecommerce website developer in Kathmandu?',
         paragraphs: [
           'One person owns the project from the first conversation to the launch checklist. The same person who scopes the work writes the code and answers the messages, so nothing is lost in a handoff between a designer, a developer and an account manager. I work from Kathmandu with clients across Nepal, in person when it helps and over WhatsApp, email and calls when it does not.',
           'The build is measured against what the business needs rather than what looks impressive in a portfolio: pages that load quickly on a mobile connection, structure that search engines can read, forms that reach the right inbox, and a layout a visitor can act on. The case studies in Related Work below are real projects, and the scope, timeline and starting price for this service are stated at the top of the page.',
         ],
       },
       {
-        heading: 'How does a website project run from brief to launch?',
+        heading: 'How does an ecommerce website project run from brief to launch?',
         paragraphs: [
-          'It starts with a short conversation about what the site has to do and who it is for, followed by a written scope, a timeline and a fixed quote. Then comes structure and layout, the build, content and product data, and a round of testing on real devices before the site goes live.',
+          'It starts with a short conversation about what the store has to sell and who it is for, followed by a written scope, a timeline and a fixed quote. Then comes structure and layout, the build, content and product data, and a round of testing on real devices before the site goes live.',
           'You get something to react to at each stage instead of one reveal at the end. After launch the site is handed over with the access it needs, analytics already recording, and a window for the fixes and adjustments that only appear once real visitors arrive.',
         ],
       },
       {
-        heading: 'How is a website project priced?',
+        heading: 'How is an ecommerce website project priced?',
         paragraphs: [
-          'Web development starts from NPR 40,000 for a focused business site. The final figure follows the number of pages, how custom the design and features are, and whether the project includes an online store or a custom application. Ecommerce and web application work is quoted per project once the catalogue size and any data migration are known.',
+          'Online stores on Shopify or WooCommerce start from NPR 60,000, and focused business websites from NPR 40,000. The final figure follows the number of pages, how custom the design and features are, and whether the project includes an online store or a custom application. Ecommerce and web application work is quoted per project once the catalogue size and any data migration are known.',
           'Every quote states what is included, how payment is scheduled and what support follows launch, so the number agreed is the number to plan around. The pricing page sets out the starting figure for each service.',
         ],
       },

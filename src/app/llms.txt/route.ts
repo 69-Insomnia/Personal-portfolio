@@ -6,6 +6,16 @@ import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/con
 import { techBlocks } from '@/data/platform-services';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 
+
+/**
+ * The name an AI tool should know a service by. web-development's card title
+ * is "Web Development Services", but the page is about the search
+ * "ecommerce website developer in Nepal" (2026-12-09).
+ */
+function serviceLabel(s: { slug: string; title: string }): string {
+  return s.slug === 'web-development' ? 'Ecommerce Website Developer in Nepal' : s.title;
+}
+
 /**
  * `/llms.txt` — a plain-text summary of the site for language models.
  *
@@ -90,7 +100,7 @@ export async function GET() {
       const deliverables = (s.deliverables ?? []).join('; ') || '—';
 
       return [
-        `[${cell(s.title)}](${abs(`/services/${s.slug}`)})`,
+        `[${cell(serviceLabel(s))}](${abs(`/services/${s.slug}`)})`,
         cell(deliverables),
         cell(s.timeline ?? '—'),
         cell(price),
@@ -125,7 +135,7 @@ to be one.
 ${profile.availability ? `- Availability: ${profile.availabilityText}\n` : ''}
 ## Services
 
-${services.map((s) => `- [${s.title}](${abs(`/services/${s.slug}`)}): ${seo.get(seoKey('service', s.slug))?.aiAnswer ?? (s.slug === PLATFORM_SLUG ? PLATFORM_ANSWER : summary('service', s.slug, s.shortDescription))}`).join('\n')}
+${services.map((s) => `- [${serviceLabel(s)}](${abs(`/services/${s.slug}`)}): ${seo.get(seoKey('service', s.slug))?.aiAnswer ?? (s.slug === PLATFORM_SLUG ? PLATFORM_ANSWER : summary('service', s.slug, s.shortDescription))}`).join('\n')}
 
 ## Technology pages
 

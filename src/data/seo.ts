@@ -496,39 +496,23 @@ export function projectSEO(project: Project, meta?: SeoMeta): SEOData {
  * target list in one place in the repo.
  */
 export const serviceKeywords: Record<string, string[]> = {
+  // 2026-12-09: ecommerce searches only, including Google's "people also
+  // search for" variants (best, freelance). The generic "web developer"
+  // terms pulled the page toward a second search it was not ranking for.
   'web-development': [
-    'Ecommerce Website Development',
     'Ecommerce Website Developer in Nepal',
     'Ecommerce Website Developer in Kathmandu',
     'Ecommerce Web Developer in Nepal',
     'Ecommerce Web Developer in Kathmandu',
-    'Ecommerce Website Development in Nepal',
-    'Ecommerce Website Development in Kathmandu',
+    'Best Ecommerce Website Developer in Nepal',
+    'Freelance Ecommerce Website Developer in Nepal',
+    'Hire Ecommerce Website Developer in Nepal',
+    'Online Store Developer in Nepal',
+    'Shopify and WooCommerce Store Developer in Nepal',
     'Ecommerce Website Design in Nepal',
     'Ecommerce Website Design in Kathmandu',
-    'Best Ecommerce Website Developer in Nepal',
-    'Best Ecommerce Web Developer in Kathmandu',
-    'Ecommerce Website Development Company in Nepal',
-    'Ecommerce Website Development Company in Kathmandu',
-    'Hire Ecommerce Web Developer in Nepal',
-    'Professional Ecommerce Developer in Kathmandu',
     'Custom Ecommerce Website Development in Nepal',
-    'Web Development',
-    'Web Developer in Nepal',
-    'Web Developer in Kathmandu',
-    'Website Developer in Nepal',
     'Website Developer in Kathmandu',
-    'Website Development Services in Nepal',
-    'Website Development Services in Kathmandu',
-    'Best Web Developer in Nepal',
-    'Best Web Developer in Kathmandu',
-    'Best Website Developer in Nepal',
-    'Best Website Developer in Kathmandu',
-    'Professional Web Developer in Nepal',
-    'Professional Website Developer in Kathmandu',
-    'Freelance Web Developer in Nepal',
-    'Hire Web Developer in Kathmandu',
-    'Custom Website Development in Nepal',
   ],
   'seo-services': [
     'Ecommerce SEO Expert in Nepal',
@@ -672,7 +656,7 @@ export function serviceSEO(service: Service, meta?: SeoMeta): SEOData {
     ? 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer'
     : service.seoTitle ?? `${service.title} in Kathmandu, Nepal | ${profile.name}`;
   const seoDescription = isWebDevelopment
-    ? 'Ecommerce website developer in Kathmandu, Nepal. Online stores and websites with Shopify, WooCommerce, React and Next.js. Websites from NPR 40,000.'
+    ? 'Ecommerce website developer in Nepal and Kathmandu building online stores on Shopify and WooCommerce with eSewa, Khalti and COD. Stores from NPR 60,000.'
     : service.description.replace(/\s+/g, ' ').trim();
   let description = seoDescription;
 

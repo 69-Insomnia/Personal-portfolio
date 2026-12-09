@@ -746,6 +746,28 @@ export default async function ServicePage({ params }: PageProps) {
               ? {
                   name: 'Ecommerce Website Development in Nepal',
                   serviceType: 'Ecommerce Website Development',
+                  // The names people search for this service by.
+                  alternateName: [
+                    'Ecommerce Website Developer in Nepal',
+                    'Ecommerce Website Developer in Kathmandu',
+                    'Online Store Development in Nepal',
+                  ],
+                  // 2026-12-09: the four published store packages, each a
+                  // floor price ("from"), as the page's price table shows
+                  // them. Replaces the single starting price, so AI answers
+                  // and Google can quote the tiers rather than one number.
+                  offers: PACKAGES_BY_PLATFORM.shopify.map((pack) => ({
+                    '@type': 'Offer',
+                    name: `${pack.name} online store`,
+                    description: `${pack.included}. Shopify or WooCommerce, with cash on delivery, eSewa and Khalti.`,
+                    url: `${site.url}/services/web-development`,
+                    availability: 'https://schema.org/InStock',
+                    priceSpecification: {
+                      '@type': 'PriceSpecification',
+                      priceCurrency: 'NPR',
+                      minPrice: pack.npr,
+                    },
+                  })),
                 }
               : {}),
           },
@@ -1224,7 +1246,7 @@ export default async function ServicePage({ params }: PageProps) {
                       {profile.name}
                     </Link>
                     <p className="mt-1 text-sm font-medium text-accent">
-                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : 'Web Development Expert in Kathmandu, Nepal'}
+                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
                     {isEcomMarketing ? (
@@ -1234,6 +1256,15 @@ export default async function ServicePage({ params }: PageProps) {
                         </p>
                         <p className="mt-3 leading-relaxed text-muted">
                           Every campaign is built around cash on delivery, eSewa and Khalti realities in Nepal, with Pixel and Conversions API tracking and a monthly report on orders, cost per purchase and return on ad spend.
+                        </p>
+                      </>
+                    ) : service.slug === 'web-development' ? (
+                      <>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          I build online stores for brands in Kathmandu and across Nepal on Shopify, WooCommerce and Next.js, with cash on delivery, eSewa and Khalti checkout planned from the first wireframe.
+                        </p>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          Every store ships with fast mobile pages, product structured data and GA4 and Meta Pixel tracking tested with a real order, so it can be found on Google and in AI search, and you can see what sells.
                         </p>
                       </>
                     ) : (
