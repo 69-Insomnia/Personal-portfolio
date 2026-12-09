@@ -63,21 +63,13 @@ interface PageProps {
 }
 
 /**
- * Extra FAQs for /services/ecommerce-marketing, which targets "ecommerce
- * marketing expert in Nepal" and "… in Kathmandu". Appended after the
- * admin's FAQs.
+ * Extra FAQs for /services/ecommerce-marketing, appended after the admin's.
+ * Trimmed 2026-12-09 from 3 to 1: "Can I hire an ecommerce marketing expert
+ * in Nepal?" and "Where can I find an ecommerce marketing expert in
+ * Kathmandu?" re-asked the page's own "Are you an ecommerce marketing expert
+ * in Kathmandu?" section in other words.
  */
 const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
-  {
-    question: 'Can I hire an ecommerce marketing expert in Nepal?',
-    answer:
-      'Yes. Dipendra Guragain is an ecommerce marketing expert in Nepal, based in Kathmandu, who works only with online stores: Meta and Google Ads, social media and WhatsApp campaigns, all measured in orders, cost per purchase and return on ad spend.',
-  },
-  {
-    question: 'Where can I find an ecommerce marketing expert in Kathmandu?',
-    answer:
-      'I am based in Kathmandu and work with online stores in the valley and across Nepal. You can meet in Kathmandu or work over WhatsApp and video calls, and you deal directly with the person running your campaigns.',
-  },
   {
     question: 'What results has your ecommerce marketing produced?',
     answer:
@@ -94,22 +86,18 @@ const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
  * to choose between. The React/Next.js question went too: this page targets
  * ecommerce, and /technologies/react and /nextjs own that phrase. Only add a
  * question here if nothing on the page answers it yet.
+ *
+ * Trimmed again 2026-12-09 from 3 to 1. "Who can build an SEO-friendly
+ * ecommerce website in Nepal?" repeats the page's SEO section and "Who is an
+ * ecommerce developer in Nepal?" repeats its opening section. The stored FAQs
+ * went from 19 to 5 the same day (scripts/refocus-web-dev-ecommerce-marketing.ts),
+ * so the page now carries 6 real questions instead of 22 keyword variants.
  */
 const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
   {
-    question: 'Who can build an SEO-friendly ecommerce website in Nepal?',
-    answer:
-      'I build ecommerce and business websites with clean information architecture, technical SEO foundations, fast loading pages and conversion-focused design that helps the site perform well in search.',
-  },
-  {
-    question: 'Do you work as an ecommerce website designer as well as a developer in Nepal?',
+    question: 'Do you design the store as well as build it?',
     answer:
       'Yes. Design and development run as one process rather than being handed off between two people: page layout, product and category structure, and the visual design happen alongside the build, so the design decisions are the ones the code actually has to support.',
-  },
-  {
-    question: 'Who is an ecommerce developer in Nepal?',
-    answer:
-      'An ecommerce developer in Nepal builds and maintains the online store itself — product pages, checkout, payment integration and the backend behind it — on Shopify, WooCommerce or a custom build. That is the core of what I do, alongside the SEO and design work the store needs around it.',
   },
 ];
 

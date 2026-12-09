@@ -89,13 +89,12 @@ const serviceOrder: UnnumberedService[] = [
           'Ask also whether the store is built to be found: clean category and product URLs, product schema, fast pages and a structure Google and AI assistants can read. A store that cannot be crawled and understood will struggle to get orders from search however good it looks.',
         ],
       },
-      {
-        heading: 'What does a web developer in Nepal do for a business?',
-        paragraphs: [
-          'A professional web developer helps turn business goals into a useful website. That usually means clarifying what the site has to achieve, structuring the pages around real customer journeys, and building a website that loads quickly on mobile and feels trustworthy across the entire buying process.',
-          'For many businesses in Kathmandu and across Nepal, that means one of three things: a strong service website, a lead-generation landing page, or an ecommerce website with product pages, conversion flow and checkout support. I build each one around the business goal rather than forcing the same template onto every project.',
-        ],
-      },
+      // 2026-12-09: removed "What does a web developer in Nepal do for a
+      // business?" and "How do you choose between React, Next.js, WordPress
+      // and Shopify?". The first pulled the page toward the generic "web
+      // developer" search and repeated the opening section; the second
+      // repeated the platform FAQ and the React/Next.js technology pages.
+      // One search per page: "ecommerce website developer in Nepal".
       {
         heading: 'What does a website development project include?',
         paragraphs: [
@@ -110,13 +109,6 @@ const serviceOrder: UnnumberedService[] = [
           'Yes. I build ecommerce websites for brands that need product pages, clean product information, trust signals and a checkout that works on a phone. Shopify is the fastest route to a store a non-technical team can run; WooCommerce fits a business that already works in WordPress and wants the catalogue inside the same dashboard. Either way the store is judged on product discovery, speed, and how many visitors actually complete a purchase. I also build custom web applications when a business needs more than a static site, such as booking tools, enquiry systems, dashboards or internal workflows.',
           'Checkout is where a store in Nepal loses the most sales, so the payment options are planned early: eSewa and Khalti wallets, Fonepay, cards and bank transfer, and cash on delivery where the business needs it. WooCommerce and custom builds integrate the gateways directly, while a Shopify store uses the payment apps available to it. The setup is part of the build rather than an afterthought.',
           'The store is also given an SEO-friendly structure from the start: clean category and product URLs, product and review schema, internal links between categories, and images and pages that load quickly on a mobile connection. That structure, not the theme, is what lets a new store get found on Google and in AI search results.',
-        ],
-      },
-      {
-        heading: 'How do you choose between React, Next.js, WordPress and Shopify?',
-        paragraphs: [
-          'The right stack depends on how the site will be managed after launch and how custom the experience needs to be. React and Next.js are a strong fit for high-performance brands, custom interfaces and content-heavy marketing websites. WordPress and Shopify are better when a client needs an easier content or product management workflow without a high technical burden.',
-          'The decision is about maintainability, conversion and business needs, not personal preference. A website that is easy to edit and fast to load is more valuable than a technically impressive build that a business cannot manage after launch.',
         ],
       },
       {
@@ -629,6 +621,18 @@ const serviceOrder: UnnumberedService[] = [
         heading: 'Do you work with Shopify, WooCommerce and Daraz sellers?',
         paragraphs: [
           'Yes. I connect Shopify and WooCommerce catalogues to Meta and Google, set up the pixel and server-side events, and build campaigns around the products with the best margins. Brands that also sell on Daraz or through social pages can use the same campaigns to grow their own store, so they depend less on marketplace fees and algorithm changes.',
+        ],
+      },
+      // 2026-12-09: a topic only this page covers. The page shared "ecommerce
+      // expert in Nepal" with the homepage and ecommerce-growth and had no
+      // impressions for any "ecommerce marketing" search; festive campaigns
+      // are acquisition work, the half of the funnel this page owns.
+      {
+        heading: 'How do you plan Dashain, Tihar and New Year campaigns for an online store?',
+        paragraphs: [
+          'Festive season is the busiest time of year for many online stores in Nepal, and also when Facebook and Instagram ad costs rise because more brands compete for the same buyers. Stores that start planning in the final week pay the highest prices for the least-prepared campaigns.',
+          'The plan starts several weeks before the festival: confirm the offers and the stock behind them, build audiences from past buyers and site visitors, prepare the ad creatives and product feeds, and set up WhatsApp broadcast lists for customers who have ordered before. Delivery cut-off dates go on the ads and product pages so buyers know what will arrive in time.',
+          'During the festival, budget moves daily toward the products and audiences that are producing delivered orders, not just clicks. Afterwards, past buyers get a follow-up offer by WhatsApp and retargeting ads, because the second order is where festive customers become regular ones.',
         ],
       },
       {

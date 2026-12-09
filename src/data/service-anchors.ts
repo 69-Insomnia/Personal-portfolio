@@ -74,9 +74,12 @@ export const SERVICE_LINKS: Record<string, string[]> = {
   'ai-search': ['seo-services', 'local-seo', 'web-development'],
   'local-seo': ['seo-services', 'ai-search', 'google-ads'],
   'cro-website-optimisation': ['web-development', 'google-ads', 'meta-ads', 'ecommerce-growth'],
-  'google-ads': ['meta-ads', 'cro-website-optimisation', 'digital-marketing'],
-  'meta-ads': ['google-ads', 'ecommerce-marketing', 'digital-marketing'],
-  'digital-marketing': ['seo-services', 'google-ads', 'meta-ads', 'local-seo'],
+  // 2026-12-09: the two ad pages and digital-marketing now all send
+  // "Ecommerce marketing expert in Nepal" to ecommerce-marketing, which had
+  // only ecommerce-growth, meta-ads and one homepage link pointing at it.
+  'google-ads': ['meta-ads', 'ecommerce-marketing', 'cro-website-optimisation', 'digital-marketing'],
+  'meta-ads': ['ecommerce-marketing', 'google-ads', 'digital-marketing'],
+  'digital-marketing': ['seo-services', 'google-ads', 'meta-ads', 'ecommerce-marketing', 'local-seo'],
 };
 
 /**
@@ -99,6 +102,9 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'ecommerce-website-features-checklist-nepal': 'web-development',
   'hire-ecommerce-website-developer-nepal': 'web-development',
   'how-to-grow-ecommerce-in-nepal-2026': 'ecommerce-growth',
+  // Ranks ~8.5 for "whatsapp marketing in nepal"; covers orders, eSewa,
+  // Khalti and COD, so its strength goes to the store-marketing page.
+  'whatsapp-marketing-automation-nepal': 'ecommerce-marketing',
   'ecommerce-seo-checklist-nepal': 'seo-services',
   'meta-ads-whatsapp-chats-nepal': 'meta-ads',
   'google-ads-vs-meta-ads-nepal': 'google-ads',

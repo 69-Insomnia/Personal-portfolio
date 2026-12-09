@@ -42,7 +42,10 @@ const EMPTY: Relations = { services: [], projects: [], posts: [] };
 const SERVICE_RELATIONS: Record<string, Relations> = {
   'web-development': {
     ...EMPTY,
-    projects: ['nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
+    // Digital Store first (2026-12-09): a full online store build with eSewa,
+    // Khalti and COD checkout, the most direct proof for "ecommerce website
+    // developer in Nepal". Nano Store is SEO work on a store, not a build.
+    projects: ['digital-store', 'nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
     posts: ['ecommerce-website-cost-nepal', 'hire-ecommerce-website-developer-nepal', 'ecommerce-website-features-checklist-nepal', 'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal'],
   },
   'seo-services': {
@@ -79,7 +82,10 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
   'ecommerce-marketing': {
     ...EMPTY,
     projects: ['nano-store-ecommerce-seo'],
-    posts: ['best-ecommerce-marketing-for-small-businesses-2026', 'meta-ads-whatsapp-chats-nepal', 'how-meta-ads-work-2026'],
+    // The WhatsApp guide ranks ~8.5 for "whatsapp marketing in nepal", so this
+    // page links to it rather than adding a WhatsApp section that would
+    // compete with it (2026-12-09).
+    posts: ['best-ecommerce-marketing-for-small-businesses-2026', 'whatsapp-marketing-automation-nepal', 'meta-ads-whatsapp-chats-nepal', 'how-meta-ads-work-2026'],
   },
   'digital-marketing': {
     ...EMPTY,
