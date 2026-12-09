@@ -1,11 +1,13 @@
 /**
  * One-off (2026-12-09): same treatment as
  * scripts/tune-web-development-ecommerce-keywords.ts, for
- * /services/ecommerce-marketing. Title and description are left as they are
- * (both already name ecommerce marketing in Nepal and Kathmandu).
+ * /services/ecommerce-marketing. The title is left as it is.
  *
- * - keywords: the set from src/data/seo.ts (adds "best" and "hire" variants)
- * - body: the price heading from src/data/services.ts
+ * - keywords: the set from src/data/seo.ts ("best" and "hire" ecommerce
+ *   marketing expert in Nepal and in Kathmandu)
+ * - meta, OG and Twitter descriptions: lead with "Hire an ecommerce marketing
+ *   expert in Nepal and Kathmandu"
+ * - body: price heading, plus the choose-the-best and how-to-hire sections
  *
  * Saves the current rows to docs/backups/ first. Idempotent.
  * Run: npx tsx scripts/tune-ecommerce-marketing-keywords.ts
@@ -16,8 +18,11 @@ import { services } from '../src/data/services';
 import { serviceKeywords } from '../src/data/seo';
 
 const SLUG = 'ecommerce-marketing';
+const DESCRIPTION =
+  'Hire an ecommerce marketing expert in Nepal and Kathmandu: Meta and Google Ads, social and WhatsApp campaigns for online stores. From NPR 15,000 a month.';
 
 async function main() {
+  if (DESCRIPTION.length > 160) throw new Error(`description ${DESCRIPTION.length} chars`);
   const s = services.find((x) => x.slug === SLUG);
   const kw = serviceKeywords[SLUG];
   if (!s || !kw?.length) throw new Error('service or keywords missing');
@@ -31,7 +36,8 @@ async function main() {
     const svc = await client.query(`select body, updated_at from services where slug=$1`, [SLUG]);
     if (meta.rowCount !== 1 || svc.rowCount !== 1) throw new Error('rows missing');
     mkdirSync('docs/backups', { recursive: true });
-    const file = 'docs/backups/2026-12-09-tune-ecommerce-marketing-keywords.json';
+    // Second run the same day keeps the first backup and adds this one.
+    const file = 'docs/backups/2026-12-09-tune-ecommerce-marketing-keywords-2.json';
     writeFileSync(file, JSON.stringify({ seo_meta: meta.rows[0], services: svc.rows[0] }, null, 2));
     console.log('backup written', file);
 
@@ -39,9 +45,10 @@ async function main() {
     await client.query(`update services set body=$2, updated_at=now() where slug=$1`,
       [SLUG, JSON.stringify(s.body ?? [])]);
     await client.query(
-      `update seo_meta set keywords=$2, focus_keyword=$3, updated_at=now()
+      `update seo_meta set keywords=$2, focus_keyword=$3, meta_description=$4, og_description=$4,
+         twitter_description=$4, updated_at=now()
        where entity_type='service' and entity_slug=$1`,
-      [SLUG, kw, kw[0]]);
+      [SLUG, kw, kw[0], DESCRIPTION]);
     await client.query('commit');
     console.log('ok', SLUG, 'keywords', kw.length, 'sections', (s.body ?? []).length);
   } catch (e) {

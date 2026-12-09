@@ -623,6 +623,24 @@ const serviceOrder: UnnumberedService[] = [
           'Yes. I connect Shopify and WooCommerce catalogues to Meta and Google, set up the pixel and server-side events, and build campaigns around the products with the best margins. Brands that also sell on Daraz or through social pages can use the same campaigns to grow their own store, so they depend less on marketplace fees and algorithm changes.',
         ],
       },
+      // 2026-12-09: "best" and "hire" ecommerce marketing expert in Nepal /
+      // Kathmandu, answered as a buyer's checklist and the actual hiring
+      // steps rather than a claim to be the best.
+      {
+        heading: 'How do you choose the best ecommerce marketing expert in Nepal?',
+        paragraphs: [
+          'The best ecommerce marketing expert in Nepal for your store is the one who can show results on stores like yours and explain how they were measured. Ask for real campaigns with numbers you can check, not screenshots of reach or likes.',
+          'Then check four things: whether tracking (Meta Pixel, Conversions API and GA4) is set up before any money is spent; whether results are reported in orders, cost per purchase and return on ad spend, including cash on delivery returns; whether they understand eSewa, Khalti and WhatsApp-first buyers; and whether they refuse to guarantee a fixed return on ad spend.',
+          'If you are looking for the best ecommerce marketing expert in Kathmandu specifically, ask to meet in person and to see the reports for a store they work on now. The same checks apply anywhere in Nepal.',
+        ],
+      },
+      {
+        heading: 'How do you hire an ecommerce marketing expert in Nepal or Kathmandu?',
+        paragraphs: [
+          'To hire an ecommerce marketing expert in Nepal, start with a short call about your store, products, margins and current ads. I then audit your tracking and past campaigns and send a written scope with the channels, the monthly fee and what the monthly report will show.',
+          'Setup takes one to two weeks for tracking, catalogue feeds and the first campaigns, then the work runs monthly with no long lock-in. If you want to hire an ecommerce marketing expert in Kathmandu, we can meet in person; stores elsewhere in Nepal work with me over WhatsApp and video calls.',
+        ],
+      },
       // 2026-12-09: a topic only this page covers. The page shared "ecommerce
       // expert in Nepal" with the homepage and ecommerce-growth and had no
       // impressions for any "ecommerce marketing" search; festive campaigns
