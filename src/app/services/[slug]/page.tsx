@@ -770,6 +770,33 @@ export default async function ServicePage({ params }: PageProps) {
                   })),
                 }
               : {}),
+            // 2026-12-09: same treatment as web-development. The monthly fee
+            // is a floor, per month, with ad spend paid to Meta or Google.
+            ...(service.slug === 'ecommerce-marketing'
+              ? {
+                  name: 'Ecommerce Marketing in Nepal',
+                  serviceType: 'Ecommerce Marketing',
+                  alternateName: [
+                    'Ecommerce Marketing Expert in Nepal',
+                    'Ecommerce Marketing Expert in Kathmandu',
+                    'Ecommerce Marketing Services in Nepal',
+                  ],
+                  offers: {
+                    '@type': 'Offer',
+                    name: 'Ecommerce marketing management',
+                    description:
+                      'Monthly management of one to two channels (Meta, Instagram, Google Search and Shopping, WhatsApp) for an online store, with a monthly report. Ad spend is paid directly to Meta or Google.',
+                    url: `${site.url}/services/ecommerce-marketing`,
+                    availability: 'https://schema.org/InStock',
+                    priceSpecification: {
+                      '@type': 'UnitPriceSpecification',
+                      priceCurrency: 'NPR',
+                      minPrice: 15000,
+                      unitText: 'MONTH',
+                    },
+                  },
+                }
+              : {}),
           },
           ...dmNodes,
           ...(pageNode ? [pageNode] : []),

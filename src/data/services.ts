@@ -636,7 +636,7 @@ const serviceOrder: UnnumberedService[] = [
         ],
       },
       {
-        heading: 'How is ecommerce marketing priced?',
+        heading: 'How much does an ecommerce marketing expert in Nepal charge?',
         paragraphs: [
           'Ecommerce marketing starts from NPR 15,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking and catalogue feeds is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in.',
         ],

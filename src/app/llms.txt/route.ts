@@ -10,10 +10,13 @@ import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 /**
  * The name an AI tool should know a service by. web-development's card title
  * is "Web Development Services", but the page is about the search
- * "ecommerce website developer in Nepal" (2026-12-09).
+ * "ecommerce website developer in Nepal" (2026-12-09). Same for
+ * ecommerce-marketing ("Ecommerce Marketing Services").
  */
 function serviceLabel(s: { slug: string; title: string }): string {
-  return s.slug === 'web-development' ? 'Ecommerce Website Developer in Nepal' : s.title;
+  if (s.slug === 'web-development') return 'Ecommerce Website Developer in Nepal';
+  if (s.slug === 'ecommerce-marketing') return 'Ecommerce Marketing Expert in Nepal';
+  return s.title;
 }
 
 /**

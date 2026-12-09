@@ -582,16 +582,20 @@ export const serviceKeywords: Record<string, string[]> = {
     'Ecommerce Growth Specialist in Nepal',
     'Ecommerce Growth Specialist in Kathmandu',
   ],
+  // 2026-12-09: adds Google's "people also search for" variant (best) and
+  // the hire phrasing; drops "Ecommerce Digital Marketing in Nepal", which
+  // /services/digital-marketing owns.
   'ecommerce-marketing': [
     'Ecommerce Marketing Expert in Nepal',
     'Ecommerce Marketing Expert in Kathmandu',
+    'Best Ecommerce Marketing Expert in Nepal',
+    'Hire Ecommerce Marketing Expert in Nepal',
     'Ecommerce Marketing Specialist in Nepal',
     'Ecommerce Marketing Specialist in Kathmandu',
     'Ecommerce Marketing Consultant in Nepal',
     'Ecommerce Marketing Services in Nepal',
     'Ecommerce Marketing Services in Kathmandu',
     'Ecommerce Marketing Agency in Kathmandu',
-    'Ecommerce Digital Marketing in Nepal',
     'Online Store Marketing in Nepal',
   ],
   'ai-search': [
