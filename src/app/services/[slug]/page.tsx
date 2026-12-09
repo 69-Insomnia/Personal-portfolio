@@ -43,7 +43,7 @@ import {
   DM_SLUG,
   DM_TITLE,
 } from '@/data/digital-marketing';
-import { getPosts, getProjects, getRedirect, getSeo, getService, getServices, getSiteSettings } from '@/lib/content';
+import { getExperience, getPosts, getProjects, getRedirect, getSeo, getService, getServices, getSiteSettings } from '@/lib/content';
 import { relatedToService } from '@/lib/related';
 import {
   customJsonLdNodes,
@@ -212,6 +212,26 @@ function mergeFaqs(base: Array<{ question: string; answer: string }>, extras: Ar
  * two different numbers. `formatNpr` renders the "no published price" case as
  * "Contact for a quote", which is a real answer, not a placeholder.
  */
+/**
+ * "8 December 2026" in Kathmandu time, from the row's `updated_at`. Returns
+ * undefined for a missing or unparseable value so the page shows no date
+ * rather than a wrong one.
+ */
+function formatUpdated(value: string | undefined): { iso: string; label: string } | undefined {
+  if (!value) return undefined;
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return undefined;
+  return {
+    iso: date.toISOString(),
+    label: date.toLocaleDateString('en-GB', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'Asia/Kathmandu',
+    }),
+  };
+}
+
 function QuickFacts({ service }: { service: Service }) {
   const price = formatNpr(
     service.slug === PLATFORM_SLUG
@@ -454,7 +474,7 @@ export default async function ServicePage({ params }: PageProps) {
     notFound();
   }
 
-  const [allServices, allProjects, allPosts, seoMeta, settings] = await Promise.all([
+  const [allServices, allProjects, allPosts, seoMeta, settings, experience] = await Promise.all([
     getServices(),
     getProjects(),
     getPosts(),
@@ -464,7 +484,19 @@ export default async function ServicePage({ params }: PageProps) {
     // Only the retargeted page uses this (for its `ProfessionalService`
     // `sameAs`), but the read is cached with the rest either way.
     getSiteSettings(),
+    // The roles behind the "Experience" line and the Person's `alumniOf`.
+    getExperience(),
   ]);
+
+  /**
+   * Who is behind the service, stated the way Google's AI Overviews quote
+   * competing specialists ("5+ years", "former Ecommerce Lead at …"). Built
+   * only from the published `experience` rows and the live project count, so
+   * the line can never claim more than the site can show.
+   */
+  const roles = experience.filter((item) => !item.isPlaceholder && item.role && item.company);
+  const liveProjects = allProjects.filter((project) => !project.isPlaceholder).length;
+  const lastUpdated = formatUpdated(service.updatedAt);
 
   /**
    * The one service page with pinned copy. Every branch below — H1, side
@@ -561,7 +593,31 @@ export default async function ServicePage({ params }: PageProps) {
     mainEntityId: `${site.url}/services/${service.slug}/#service`,
     signals: seoMeta?.entitySignals,
     aiAnswer: seoMeta?.aiAnswer,
+    dateModified: lastUpdated?.iso,
   });
+
+  /**
+   * The same `#person` entity the site-wide graph declares, extended here with
+   * the roles from the `experience` table (schema.org Role pattern: an
+   * `OrganizationRole` wrapping the organisation). Same `@id`, so consumers
+   * merge it into the one Person rather than seeing a second one.
+   */
+  const personRolesNode = roles.length
+    ? {
+        '@type': 'Person',
+        '@id': personId,
+        alumniOf: roles.map((item) => ({
+          '@type': 'OrganizationRole',
+          roleName: item.role,
+          description: `${item.role} at ${item.company} for ${item.period.toLowerCase()}`,
+          alumniOf: {
+            '@type': 'Organization',
+            name: item.company,
+            ...(item.url ? { url: item.url } : {}),
+          },
+        })),
+      }
+    : undefined;
   const fallbackFaqs = [
     {
       question: `What does ${service.title.toLowerCase()} include?`,
@@ -707,6 +763,7 @@ export default async function ServicePage({ params }: PageProps) {
           },
           ...dmNodes,
           ...(pageNode ? [pageNode] : []),
+          ...(personRolesNode ? [personRolesNode] : []),
           ...definedTermNodes(terms),
           // The set is emitted only alongside terms, since it exists to give
           // them something to belong to.
@@ -784,6 +841,34 @@ export default async function ServicePage({ params }: PageProps) {
                   About me
                 </p>
                 <p className="mt-2.5 max-w-2xl text-[0.9375rem] leading-[1.65] text-ink sm:text-base lg:text-[1.0625rem]">{service.description}</p>
+                {roles.length ? (
+                  <div className="mt-5 border-t border-line pt-4">
+                    <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-muted">
+                      Experience
+                    </p>
+                    <ul className="mt-2 space-y-1 text-sm leading-snug text-ink">
+                      {roles.map((item) => (
+                        <li key={item.id}>
+                          <span className="font-semibold">{item.role}</span>, {item.company}
+                          {item.period ? <span className="text-muted"> ({item.period.toLowerCase()})</span> : null}
+                        </li>
+                      ))}
+                      {liveProjects > 0 ? (
+                        <li>
+                          <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-accent">
+                            {liveProjects} live projects
+                          </Link>{' '}
+                          <span className="text-muted">with case studies</span>
+                        </li>
+                      ) : null}
+                    </ul>
+                  </div>
+                ) : null}
+                {lastUpdated ? (
+                  <p className="mt-4 text-xs text-muted">
+                    Last updated <time dateTime={lastUpdated.iso}>{lastUpdated.label}</time>
+                  </p>
+                ) : null}
               </div>
               {answerBlock ? (
                 <div className="rounded-card border border-accent/30 bg-accent-soft px-4 py-5 sm:p-6 lg:p-7">

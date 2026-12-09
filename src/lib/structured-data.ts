@@ -413,6 +413,7 @@ export function webPageNode({
   mainEntityId,
   signals,
   aiAnswer,
+  dateModified,
   type = 'WebPage',
 }: {
   url: string;
@@ -421,6 +422,8 @@ export function webPageNode({
   mainEntityId?: string;
   signals?: EntitySignals;
   aiAnswer?: string;
+  /** ISO timestamp of the content's last edit (the database row's `updated_at`). */
+  dateModified?: string;
   /**
    * `ProfilePage` for a page whose main entity is a person's profile — the
    * home route. `ProfilePage` is a `WebPage` subtype, so consumers that look
@@ -430,7 +433,7 @@ export function webPageNode({
   type?: 'WebPage' | 'ProfilePage';
 }): Node | undefined {
   const knowsAbout = signals?.knowsAbout ?? [];
-  if (knowsAbout.length === 0 && !aiAnswer) return undefined;
+  if (knowsAbout.length === 0 && !aiAnswer && !dateModified) return undefined;
 
   const about = [
     ...(mainEntityId ? [{ '@id': mainEntityId }] : []),
@@ -446,6 +449,7 @@ export function webPageNode({
     ...(mainEntityId ? { mainEntity: { '@id': mainEntityId } } : {}),
     ...(about.length > 0 ? { about } : {}),
     ...(aiAnswer ? { abstract: aiAnswer } : {}),
+    ...(dateModified ? { dateModified } : {}),
     inLanguage: 'en',
   };
 }
