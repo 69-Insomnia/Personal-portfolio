@@ -1,4 +1,5 @@
 import type { BlogPost } from '@/types';
+import { ecommerceDevelopmentPosts } from './blog-ecommerce-development';
 import { ecommerceDeveloperPosts } from './blog-ecommerce-developer';
 
 /**
@@ -21,6 +22,7 @@ import { ecommerceDeveloperPosts } from './blog-ecommerce-developer';
  *    Recount it when the body changes.
  */
 export const blogPosts: BlogPost[] = [
+  ...ecommerceDevelopmentPosts,
   ...ecommerceDeveloperPosts,
   {
     slug: "esewa-khalti-payment-integration-guide",

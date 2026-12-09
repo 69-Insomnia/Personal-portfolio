@@ -19,15 +19,17 @@ type Seo = { meta_title: string; meta_description: string; keywords: string[]; a
 
 const SEO: Record<string, Seo> = {
   'ecommerce-website-cost-nepal': {
-    meta_title: 'Ecommerce Website Cost in Nepal (2026 Price Guide)',
+    // SEO set 2026-12-09 to the two searches this post serves: cost, and the
+    // developer quoting it. "ecommerce website development nepal" now belongs
+    // to /blog/ecommerce-website-development-nepal.
+    meta_title: 'Ecommerce Website Cost in Nepal | Ecommerce Website Developer',
     meta_description:
-      'What an ecommerce website costs in Nepal in 2026: Shopify, WooCommerce and custom store prices from NPR 60,000, yearly running costs and what changes the price.',
+      'Ecommerce website cost in Nepal for 2026, from an ecommerce website developer in Nepal: Shopify, WooCommerce and custom store prices from NPR 60,000.',
     keywords: [
       'ecommerce website cost in nepal',
+      'ecommerce website developer in nepal',
       'ecommerce website price in nepal',
       'online store cost nepal',
-      'ecommerce website development nepal',
-      'ecommerce website developer in nepal',
     ],
     ai_answer:
       'An ecommerce website in Nepal costs from NPR 60,000 for a basic Shopify or WooCommerce store with about 20 products, NPR 75,000 for about 50 products, NPR 150,000 for a custom design and NPR 250,000+ for advanced stores, according to Kathmandu ecommerce website developer Dipendra Guragain. A domain and hosting add about NPR 4,000–10,500 a year.',

@@ -98,6 +98,7 @@ export const SERVICE_TECH_LINKS: Record<string, string[]> = {
 /** Blog post → the service page it should send its strength to, first. */
 export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'digital-marketing-expert-nepal': 'digital-marketing',
+  'ecommerce-website-development-nepal': 'web-development',
   'ecommerce-website-cost-nepal': 'web-development',
   'ecommerce-website-features-checklist-nepal': 'web-development',
   'hire-ecommerce-website-developer-nepal': 'web-development',

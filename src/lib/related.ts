@@ -46,7 +46,7 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     // Khalti and COD checkout, the most direct proof for "ecommerce website
     // developer in Nepal". Nano Store is SEO work on a store, not a build.
     projects: ['digital-store', 'nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
-    posts: ['ecommerce-website-cost-nepal', 'hire-ecommerce-website-developer-nepal', 'ecommerce-website-features-checklist-nepal', 'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal'],
+    posts: ['ecommerce-website-development-nepal', 'ecommerce-website-cost-nepal', 'hire-ecommerce-website-developer-nepal', 'ecommerce-website-features-checklist-nepal', 'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal'],
   },
   'seo-services': {
     ...EMPTY,
@@ -104,6 +104,12 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
  * case studies instead of to the service it exists to support.
  */
 const PROJECT_RELATIONS: Record<string, Relations> = {
+  // A full store build: the process guide uses it as its worked example.
+  'digital-store': {
+    ...EMPTY,
+    services: ['web-development', 'shopify-woocommerce-wordpress'],
+    posts: ['ecommerce-website-development-nepal', 'ecommerce-website-features-checklist-nepal', 'esewa-khalti-payment-integration-guide'],
+  },
   'nano-store-ecommerce-seo': {
     ...EMPTY,
     services: ['seo-services', 'ecommerce-growth'],
@@ -149,6 +155,13 @@ const PROJECT_RELATIONS: Record<string, Relations> = {
  * from two sides, and linking them is the clearest single edge on the site.
  */
 const POST_RELATIONS: Record<string, Relations> = {
+  // The process guide (2026-12-09). Digital Store is the build it walks
+  // through as its worked example.
+  'ecommerce-website-development-nepal': {
+    ...EMPTY,
+    services: ['web-development', 'shopify-woocommerce-wordpress'],
+    projects: ['digital-store', 'nano-store-ecommerce-seo'],
+  },
   // The three "ecommerce website developer in Nepal" articles (2026-12-05).
   'ecommerce-website-cost-nepal': {
     ...EMPTY,
