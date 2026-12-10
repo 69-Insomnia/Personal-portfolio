@@ -85,6 +85,7 @@ export const SERVICE_PROOF: Record<string, ProofItem[]> = {
   'ecommerce-growth': [NANO_VISITS, NANO_KEYWORDS, OWN_SITE],
   'digital-marketing': [NANO_VISITS, NANO_KEYWORDS, OWN_SITE],
   'web-development': [RESTHRU, TRIP_ZONE, STAR_GLOBAL],
+  'website-developer-nepal': [TRIP_ZONE, STAR_GLOBAL, POMS_ONE_TAP],
   'cro-website-optimisation': [POMS_ONE_TAP, TRIP_ZONE],
   'local-seo': [STAR_GLOBAL],
   'ai-search': [OWN_AI_APPEARANCES, OWN_AI_CLICKS, OWN_SITE],

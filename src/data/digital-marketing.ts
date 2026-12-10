@@ -36,7 +36,7 @@ export const DM_TITLE =
  * marketing channels, the free-review hook and the WhatsApp number.
  */
 export const DM_DESCRIPTION =
-  'Digital marketing expert in Nepal and Kathmandu for SEO, Google & Meta Ads, content and CRO, run as one strategy. Free first review. WhatsApp 9840814142.';
+  'Hire a digital marketing expert in Nepal and Kathmandu for SEO, Google & Meta Ads, content and CRO, run as one strategy. Free first review. WhatsApp 9840814142.';
 
 /**
  * The single H1, also the last breadcrumb crumb and the WebPage name.
@@ -71,16 +71,25 @@ export const DM_KNOWS_ABOUT = [
   'AI search optimisation',
 ];
 
+/**
+ * 2026-12-10: main keyword first, then "best" and "hire" in Nepal and in
+ * Kathmandu, then the related searches Google lists for the main keyword
+ * ("Best Digital Marketer in Nepal", "Digital marketing packages in Nepal").
+ * Each phrase also appears in the visible text (description, H1, FAQs),
+ * which is what search engines actually read. "SEO services in Kathmandu"
+ * and "Google Ads management in Nepal" are dropped: their own pages own them.
+ */
 export const DM_KEYWORDS = [
   'digital marketing expert in Nepal',
+  'best digital marketing expert in Nepal',
+  'hire digital marketing expert in Nepal',
   'digital marketing expert in Kathmandu',
-  'digital marketing Nepal',
-  'digital marketing Kathmandu',
-  'digital marketing services Nepal',
-  'SEO services in Kathmandu',
-  'Google Ads management in Nepal',
-  'freelance digital marketing expert Nepal',
+  'best digital marketing expert in Kathmandu',
+  'hire digital marketing expert in Kathmandu',
+  'best digital marketer in Nepal',
+  'digital marketing packages in Nepal',
   'digital marketing specialist in Kathmandu',
+  'freelance digital marketing expert in Nepal',
 ];
 
 /** The first-person line under the name in the About card. */
@@ -139,17 +148,17 @@ export const DM_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'How much does digital marketing cost in Nepal?',
     answer:
-      'Digital marketing with me is NPR 15,000 per month, covering the 2-3 week audit and strategy first and then the ongoing monthly work. Your ad budget is separate and is paid directly to Google and Meta. The audit settles which channels you actually need before anything is committed.',
+      'My digital marketing package in Nepal is NPR 15,000 per month, covering the 2-3 week audit and strategy first and then the ongoing monthly work. Your ad budget is separate and is paid directly to Google and Meta. The audit settles which channels you actually need before anything is committed.',
   },
   {
     question: 'How do I choose the best digital marketing expert in Nepal?',
     answer:
-      'Pick the one who ties every channel to sales and enquiries, shows real case studies rather than impressions, and reports on one set of numbers you can check against your own records. The Nano Store and DrillThru case studies show what I changed and what happened next, in the same format I would report for you.',
+      'The best digital marketer in Nepal for your business is the one who ties every channel to sales and enquiries, shows real case studies rather than impressions, and reports on one set of numbers you can check against your own records. If you are looking for the best digital marketing expert in Kathmandu specifically, ask to meet in person and to see a current client report. The Nano Store and DrillThru case studies show what I changed and what happened next, in the same format I would report for you.',
   },
   {
-    question: 'How do I hire you as my digital marketing expert in Kathmandu?',
+    question: 'How do I hire a digital marketing expert in Nepal or Kathmandu?',
     answer:
-      'Send your website or store link through the contact page or WhatsApp 9840814142. I reply with what I would fix first, then run a 2-3 week audit so the plan is based on your real data. You get one plan and one price — NPR 15,000 per month — before any ongoing work starts.',
+      'To hire a digital marketing expert in Nepal, send your website or store link through the contact page or WhatsApp 9840814142. I reply with what I would fix first, then run a 2-3 week audit so the plan is based on your real data. You get one plan and one price — NPR 15,000 per month — before any ongoing work starts. If you want to hire a digital marketing expert in Kathmandu, we can meet in person.',
   },
   {
     question: 'Should I hire a freelance digital marketing expert or an agency in Nepal?',

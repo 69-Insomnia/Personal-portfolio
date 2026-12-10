@@ -48,6 +48,13 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     projects: ['digital-store', 'nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
     posts: ['ecommerce-website-development-nepal', 'ecommerce-website-cost-nepal', 'hire-ecommerce-website-developer-nepal', 'ecommerce-website-features-checklist-nepal', 'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal'],
   },
+  // 2026-12-10: the business-website page. Its examples are the business
+  // sites and the web app; the posts are about how those sites were built.
+  'website-developer-nepal': {
+    ...EMPTY,
+    projects: ['trip-zone', 'starglobalvision', 'poms-penthouse', 'drillthru', 'resthru'],
+    posts: ['whatsapp-booking-site', 'technical-seo-foundations', 'esewa-khalti-payment-integration-guide'],
+  },
   'seo-services': {
     ...EMPTY,
     // Nano Store first: it is the pure SEO case study — product pages,
@@ -121,22 +128,22 @@ const PROJECT_RELATIONS: Record<string, Relations> = {
   },
   drillthru: {
     ...EMPTY,
-    services: ['web-development', 'seo-services', 'digital-marketing', 'google-ads'],
+    services: ['website-developer-nepal', 'seo-services', 'digital-marketing', 'google-ads'],
     posts: ['technical-seo-foundations'],
   },
   'trip-zone': {
     ...EMPTY,
-    services: ['web-development', 'seo-services'],
+    services: ['website-developer-nepal', 'seo-services'],
     posts: ['technical-seo-foundations'],
   },
   starglobalvision: {
     ...EMPTY,
-    services: ['web-development'],
+    services: ['website-developer-nepal'],
     posts: ['technical-seo-foundations'],
   },
   'poms-penthouse': {
     ...EMPTY,
-    services: ['web-development'],
+    services: ['website-developer-nepal'],
     // The article is about this build specifically.
     posts: ['whatsapp-booking-site'],
   },
@@ -144,7 +151,7 @@ const PROJECT_RELATIONS: Record<string, Relations> = {
     ...EMPTY,
     // A full-stack build, so the build service is the edge; no article on the
     // site covers restaurant systems, so there is no honest post to pair.
-    services: ['web-development'],
+    services: ['website-developer-nepal'],
   },
 };
 

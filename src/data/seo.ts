@@ -512,7 +512,25 @@ export const serviceKeywords: Record<string, string[]> = {
     'Ecommerce Website Design in Nepal',
     'Ecommerce Website Design in Kathmandu',
     'Custom Ecommerce Website Development in Nepal',
+  ],
+  // 2026-12-10: the new business-website page. Main keyword first, then best
+  // and hire in Nepal and Kathmandu, then Google's related searches for
+  // "website developer in nepal" (freelance, top, website design in
+  // Kathmandu). "Website Developer in Kathmandu" moved here from
+  // web-development, which now targets ecommerce only.
+  'website-developer-nepal': [
+    'Website Developer in Nepal',
+    'Best Website Developer in Nepal',
+    'Hire Website Developer in Nepal',
     'Website Developer in Kathmandu',
+    'Best Website Developer in Kathmandu',
+    'Hire Website Developer in Kathmandu',
+    'Freelance Website Developer in Nepal',
+    'Top Website Developer in Nepal',
+    'Web Developer in Nepal',
+    'Web Developer in Kathmandu',
+    'Website Design in Kathmandu',
+    'Business Website Development in Nepal',
   ],
   'seo-services': [
     'Ecommerce SEO Expert in Nepal',
@@ -582,23 +600,18 @@ export const serviceKeywords: Record<string, string[]> = {
     'Ecommerce Growth Specialist in Nepal',
     'Ecommerce Growth Specialist in Kathmandu',
   ],
-  // 2026-12-09: adds Google's "people also search for" variant (best) and
-  // the hire phrasing; drops "Ecommerce Digital Marketing in Nepal", which
-  // /services/digital-marketing owns.
+  // 2026-12-10: the owner's keyword set. Main keyword first, then "best" and
+  // "hire", each in Nepal and then in Kathmandu. Every phrase also appears in
+  // the page text (H1, description, the choose-the-best and how-to-hire
+  // sections), which is what search engines read; this list feeds the meta
+  // keywords and the admin focus keyword (the first entry).
   'ecommerce-marketing': [
     'Ecommerce Marketing Expert in Nepal',
-    'Ecommerce Marketing Expert in Kathmandu',
     'Best Ecommerce Marketing Expert in Nepal',
-    'Best Ecommerce Marketing Expert in Kathmandu',
     'Hire Ecommerce Marketing Expert in Nepal',
+    'Ecommerce Marketing Expert in Kathmandu',
+    'Best Ecommerce Marketing Expert in Kathmandu',
     'Hire Ecommerce Marketing Expert in Kathmandu',
-    'Ecommerce Marketing Specialist in Nepal',
-    'Ecommerce Marketing Specialist in Kathmandu',
-    'Ecommerce Marketing Consultant in Nepal',
-    'Ecommerce Marketing Services in Nepal',
-    'Ecommerce Marketing Services in Kathmandu',
-    'Ecommerce Marketing Agency in Kathmandu',
-    'Online Store Marketing in Nepal',
   ],
   'ai-search': [
     'AI SEO Expert in Nepal',

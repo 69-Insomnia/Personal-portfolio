@@ -18,6 +18,10 @@ export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
     anchor: 'Ecommerce website developer in Nepal',
     note: 'Online stores and React or Next.js websites built in Kathmandu.',
   },
+  'website-developer-nepal': {
+    anchor: 'Website developer in Nepal',
+    note: 'Business websites on WordPress, React and Next.js, built in Kathmandu.',
+  },
   'shopify-woocommerce-wordpress': {
     anchor: 'Shopify, WooCommerce and WordPress developer in Nepal',
     note: 'Stores with eSewa, Khalti and cash on delivery, and WordPress websites.',
@@ -69,17 +73,22 @@ export const SERVICE_LINKS: Record<string, string[]> = {
   'ecommerce-growth': ['seo-services', 'shopify-woocommerce-wordpress', 'ecommerce-marketing', 'cro-website-optimisation', 'google-ads', 'web-development'],
   'ecommerce-marketing': ['meta-ads', 'google-ads', 'cro-website-optimisation', 'ecommerce-growth'],
   'web-development': ['shopify-woocommerce-wordpress', 'seo-services', 'cro-website-optimisation', 'ecommerce-growth'],
-  'shopify-woocommerce-wordpress': ['web-development', 'ecommerce-growth', 'seo-services', 'cro-website-optimisation'],
+  // 2026-12-10: the business-website page links out to its neighbours and
+  // gets "Website developer in Nepal" links from the hub, local SEO, CRO and
+  // digital marketing (pages a service business reads). web-development is
+  // left alone while its 9 Dec changes settle.
+  'website-developer-nepal': ['seo-services', 'local-seo', 'cro-website-optimisation', 'web-development'],
+  'shopify-woocommerce-wordpress': ['web-development', 'website-developer-nepal', 'ecommerce-growth', 'seo-services', 'cro-website-optimisation'],
   'seo-services': ['local-seo', 'ai-search', 'web-development', 'ecommerce-growth'],
   'ai-search': ['seo-services', 'local-seo', 'web-development'],
-  'local-seo': ['seo-services', 'ai-search', 'google-ads'],
-  'cro-website-optimisation': ['web-development', 'google-ads', 'meta-ads', 'ecommerce-growth'],
+  'local-seo': ['website-developer-nepal', 'seo-services', 'ai-search', 'google-ads'],
+  'cro-website-optimisation': ['web-development', 'website-developer-nepal', 'google-ads', 'meta-ads', 'ecommerce-growth'],
   // 2026-12-09: the two ad pages and digital-marketing now all send
   // "Ecommerce marketing expert in Nepal" to ecommerce-marketing, which had
   // only ecommerce-growth, meta-ads and one homepage link pointing at it.
   'google-ads': ['meta-ads', 'ecommerce-marketing', 'cro-website-optimisation', 'digital-marketing'],
   'meta-ads': ['ecommerce-marketing', 'google-ads', 'digital-marketing'],
-  'digital-marketing': ['seo-services', 'google-ads', 'meta-ads', 'ecommerce-marketing', 'local-seo'],
+  'digital-marketing': ['seo-services', 'google-ads', 'meta-ads', 'website-developer-nepal', 'ecommerce-marketing', 'local-seo'],
 };
 
 /**
@@ -93,6 +102,7 @@ export const SERVICE_TECH_LINKS: Record<string, string[]> = {
   'ecommerce-growth': ['woocommerce'],
   'web-development': ['woocommerce', 'shopify', 'wordpress'],
   'shopify-woocommerce-wordpress': ['shopify', 'woocommerce', 'wordpress'],
+  'website-developer-nepal': ['wordpress', 'nextjs', 'react'],
 };
 
 /** Blog post → the service page it should send its strength to, first. */
@@ -121,8 +131,10 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
 export const PROJECT_PRIMARY_SERVICE: Record<string, string> = {
   'nano-store-ecommerce-seo': 'seo-services',
   'digital-store': 'web-development',
-  resthru: 'web-development',
-  'trip-zone': 'web-development',
-  starglobalvision: 'web-development',
+  // 2026-12-10: business websites and a web app, so they prove the
+  // business-website page; web-development is ecommerce-only now.
+  resthru: 'website-developer-nepal',
+  'trip-zone': 'website-developer-nepal',
+  starglobalvision: 'website-developer-nepal',
   'poms-penthouse': 'cro-website-optimisation',
 };

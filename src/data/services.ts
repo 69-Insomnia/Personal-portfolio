@@ -156,6 +156,105 @@ const serviceOrder: UnnumberedService[] = [
     icon: 'code',
   },
   {
+    slug: 'website-developer-nepal',
+    /**
+     * Added 2026-12-10. Owns "website developer in Nepal / Kathmandu" and its
+     * best, hire and freelance variants: business websites that bring
+     * enquiries. /services/web-development owns the ecommerce half
+     * ("ecommerce website developer in Nepal"), so the two pages answer
+     * different searches. H1 and title are pinned in services/[slug]/page.tsx.
+     * Prices are the published web packages (src/data/platform-pricing.ts);
+     * the examples are the business-website case studies.
+     */
+    title: 'Business Website Development',
+    shortName: 'Business Websites',
+    seoTitle: 'Website Developer in Nepal | Web Developer in Kathmandu',
+    shortDescription:
+      'Website developer in Nepal and Kathmandu building fast business websites on WordPress, React and Next.js, with SEO, WhatsApp and tracking. From NPR 40,000.',
+    description:
+      "I'm Dipendra Guragain, a website developer in Nepal based in Kathmandu. I design and build business websites for service companies, consultancies, travel and hospitality brands and other businesses that need enquiries rather than an online store. Each site is built on the platform that fits how you will run it: WordPress when your team needs to edit pages and publish posts, or React and Next.js when the site has to be fast, custom or connected to other systems. Every build includes a mobile-first design, page speed work, an SEO-ready structure with schema, a WhatsApp button and enquiry forms that reach the right inbox, and GA4 tracking that shows which pages bring enquiries. Business websites start from NPR 40,000 for up to five pages, with the price fixed in writing before work starts. You work directly with the developer, in Kathmandu or remotely anywhere in Nepal.",
+    body: [
+      {
+        heading: 'What does a website developer in Nepal do?',
+        paragraphs: [
+          'A website developer plans, designs and builds the site a business uses to win customers online. The work starts with what visitors need to find and do, turns that into a page structure and a design, then builds it so it loads quickly on a phone, reads clearly to Google and AI search, and sends every enquiry somewhere it will be answered.',
+          'For businesses in Nepal that usually means a WhatsApp button next to the call to action, enquiry forms that reach the right inbox, Nepali and English content where customers need it, and pages that still load on a mobile connection outside the valley. After launch the developer hands over the access, the analytics and the know-how to keep the site current.',
+        ],
+      },
+      {
+        heading: 'Are you a website developer in Kathmandu?',
+        paragraphs: [
+          'Yes. I am based in Kathmandu and build websites for businesses in the valley and across Nepal. Star Global Vision is a Kathmandu consultancy, Trip Zone is a travel company and POM\'s Penthouse is a serviced-apartment residence in Lakeside, Pokhara; each case study shows what was built and why.',
+          'You work directly with the person designing and building your site, in person in Kathmandu or over WhatsApp, email and calls, with no account manager in between.',
+        ],
+      },
+      {
+        heading: 'What kind of websites do you build?',
+        paragraphs: [
+          'Business and service websites, consultancy and education sites, travel and tour sites with package pages, hotel and apartment sites with WhatsApp booking, landing pages for campaigns, and custom web applications such as the Resthru restaurant system, with QR ordering, a kitchen display and billing.',
+          'Online stores are a separate service: see ecommerce website development for Shopify, WooCommerce and custom stores with eSewa, Khalti and cash on delivery.',
+        ],
+      },
+      {
+        heading: 'How much does a website cost in Nepal?',
+        paragraphs: [
+          'A business website starts from NPR 40,000 for up to five pages with a responsive design, a contact form, basic SEO and launch. A custom React or Next.js website is NPR 70,000 for 10–15 pages with a custom design and a blog or CMS, NPR 130,000 for custom features such as user accounts, a database, integrations and payments, and NPR 200,000 or more for a full web application.',
+          'On top of the build, a .com domain costs about NPR 1,800–2,400 a year (a .com.np domain is free for businesses registered in Nepal) and shared hosting about NPR 2,000–8,000 a year, both in your own name. Optional maintenance starts from NPR 8,000 a month. The price is fixed in writing before work starts.',
+        ],
+      },
+      {
+        heading: 'WordPress, React or Next.js: which is right for a business website?',
+        paragraphs: [
+          'Choose WordPress when someone on your team will add pages, update prices or publish posts without calling a developer. Choose React or Next.js when the site has to be as fast as possible, needs features a theme cannot offer, or connects to other systems such as bookings, payments or a database.',
+          'The choice is about how the site will be run after launch, not which tool is fashionable. A site that is easy to edit and fast to load is worth more than an impressive build a business cannot maintain.',
+        ],
+      },
+      {
+        heading: 'How do you choose the best website developer in Nepal?',
+        paragraphs: [
+          'The best website developer in Nepal for your business is the one who can show live sites they built, and whose sites load quickly on a phone. Open their work on your own mobile before you talk about price.',
+          'Then check four things: that the domain and hosting will be in your name, that the price is fixed in writing with a clear list of pages and features, that the site is built with SEO basics (titles, headings, schema, a sitemap) rather than adding them later, and that someone fixes problems after launch. If you want the best website developer in Kathmandu specifically, ask to meet in person and walk through a live project together.',
+        ],
+      },
+      {
+        heading: 'How do you hire a website developer in Nepal or Kathmandu?',
+        paragraphs: [
+          'To hire a website developer in Nepal, start with a short call about what the site has to do and who it is for. You then get a written scope, a timeline and a fixed quote. The build runs in stages, structure and layout, design, development, content, and testing on real devices, so you have something to react to at each step.',
+          'If you want to hire a website developer in Kathmandu, we can meet in person; businesses elsewhere in Nepal work with me over WhatsApp and video calls. At launch you get the site, the accounts, analytics already recording and a support window for the fixes that only appear once real visitors arrive.',
+        ],
+      },
+      {
+        heading: 'Should you hire a freelance website developer or an agency in Nepal?',
+        paragraphs: [
+          'A freelance website developer in Nepal suits most small and medium businesses: you deal directly with the person building the site, the price usually carries no agency markup, and nothing is lost in handovers between a designer, a developer and an account manager.',
+          'An agency makes sense when a project needs several specialists working at the same time, such as a large content team or ongoing campaigns across many channels. For a business website, one accountable developer is usually faster and cheaper.',
+        ],
+      },
+    ],
+    capabilities: [
+      'Business Websites',
+      'WordPress Development',
+      'React & Next.js',
+      'Responsive Design',
+      'Technical SEO',
+      'Speed Optimisation',
+      'WhatsApp & Enquiry Forms',
+      'GA4 Tracking',
+    ],
+    deliverables: [
+      'Custom-designed, mobile-first business website',
+      'WordPress or Next.js build matched to how you run the site',
+      'SEO-ready structure, titles and schema',
+      'Enquiry forms, WhatsApp button and GA4 tracking',
+      'Speed work tested on a real phone',
+      'Handover with access, guidance and a support window',
+    ],
+    timeline: '3–8 weeks',
+    bestFor: 'A business in Nepal that needs a website that brings enquiries',
+    fromNpr: 40000,
+    icon: 'layers',
+  },
+  {
     slug: 'seo-services',
     title: 'SEO Services',
     seoTitle: 'Ecommerce SEO Expert in Nepal | SEO Services Kathmandu',

@@ -418,6 +418,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 const PINNED_DESCRIPTIONS: Record<string, string> = {
   'ai-search':
     'AI SEO expert in Nepal: get your business cited in Google AI Overviews, ChatGPT and Perplexity with rankings, clear answers and schema. From NPR 10,000.',
+  'website-developer-nepal':
+    'Website developer in Nepal and Kathmandu building fast business websites on WordPress, React and Next.js, with SEO, WhatsApp and tracking. From NPR 40,000.',
 };
 
 const PINNED_TITLES: Record<string, string> = {
@@ -427,6 +429,7 @@ const PINNED_TITLES: Record<string, string> = {
   'ai-search': 'AI SEO Expert in Nepal | AI Search Optimization Kathmandu',
   'cro-website-optimisation': 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
   'local-seo': 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
+  'website-developer-nepal': 'Website Developer in Nepal | Web Developer in Kathmandu',
 };
 
 /** Visible H1 for the same three pages, matching the pinned titles. */
@@ -434,6 +437,7 @@ const PINNED_H1: Record<string, string> = {
   'ai-search': 'AI SEO Expert in Nepal (Kathmandu)',
   'cro-website-optimisation': 'CRO Expert in Nepal (Kathmandu)',
   'local-seo': 'Local SEO Expert in Nepal (Kathmandu)',
+  'website-developer-nepal': 'Website Developer in Nepal (Kathmandu)',
 };
 
 export default async function ServicePage({ params }: PageProps) {
@@ -761,6 +765,31 @@ export default async function ServicePage({ params }: PageProps) {
                     name: `${pack.name} online store`,
                     description: `${pack.included}. Shopify or WooCommerce, with cash on delivery, eSewa and Khalti.`,
                     url: `${site.url}/services/web-development`,
+                    availability: 'https://schema.org/InStock',
+                    priceSpecification: {
+                      '@type': 'PriceSpecification',
+                      priceCurrency: 'NPR',
+                      minPrice: pack.npr,
+                    },
+                  })),
+                }
+              : {}),
+            // 2026-12-10: the business-website page, with the published web
+            // packages as floor prices.
+            ...(service.slug === 'website-developer-nepal'
+              ? {
+                  name: 'Business Website Development in Nepal',
+                  serviceType: 'Website Development',
+                  alternateName: [
+                    'Website Developer in Nepal',
+                    'Website Developer in Kathmandu',
+                    'Web Developer in Nepal',
+                  ],
+                  offers: PACKAGES_BY_PLATFORM.nextjs.map((pack) => ({
+                    '@type': 'Offer',
+                    name: `${pack.name} website`,
+                    description: pack.included,
+                    url: `${site.url}/services/website-developer-nepal`,
                     availability: 'https://schema.org/InStock',
                     priceSpecification: {
                       '@type': 'PriceSpecification',
@@ -1273,7 +1302,7 @@ export default async function ServicePage({ params }: PageProps) {
                       {profile.name}
                     </Link>
                     <p className="mt-1 text-sm font-medium text-accent">
-                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
+                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : service.slug === 'website-developer-nepal' ? 'Website Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
                     {isEcomMarketing ? (
@@ -1283,6 +1312,15 @@ export default async function ServicePage({ params }: PageProps) {
                         </p>
                         <p className="mt-3 leading-relaxed text-muted">
                           Every campaign is built around cash on delivery, eSewa and Khalti realities in Nepal, with Pixel and Conversions API tracking and a monthly report on orders, cost per purchase and return on ad spend.
+                        </p>
+                      </>
+                    ) : service.slug === 'website-developer-nepal' ? (
+                      <>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          I build business websites for companies in Kathmandu and across Nepal on WordPress, React and Next.js, planned around the enquiries the site has to bring in.
+                        </p>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          Every site ships with fast mobile pages, an SEO-ready structure with schema, a WhatsApp button and GA4 tracking, so it can be found on Google and in AI search, and you can see which pages bring customers.
                         </p>
                       </>
                     ) : service.slug === 'web-development' ? (

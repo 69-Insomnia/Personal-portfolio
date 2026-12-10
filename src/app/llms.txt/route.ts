@@ -16,6 +16,7 @@ import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 function serviceLabel(s: { slug: string; title: string }): string {
   if (s.slug === 'web-development') return 'Ecommerce Website Developer in Nepal';
   if (s.slug === 'ecommerce-marketing') return 'Ecommerce Marketing Expert in Nepal';
+  if (s.slug === 'website-developer-nepal') return 'Website Developer in Nepal';
   return s.title;
 }
 
