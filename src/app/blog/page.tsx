@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { PageHeader } from '@/components/common/PageHeader';
 import { FeaturedPostCard } from '@/components/cards/FeaturedPostCard';
 import { BlogIndex } from '@/components/common/BlogIndex';
+import { KeywordLinks } from '@/components/common/KeywordLinks';
 import { Container } from '@/components/ui/Container';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
@@ -48,6 +49,16 @@ export default async function BlogPage() {
               <FeaturedPostCard post={featured} />
             </Reveal>
           ) : null}
+
+          {/* Google ranks /blog for "ecommerce marketing expert in Nepal"
+              (#20 on 11 Dec 2026) because it lists the marketing articles;
+              this hands that relevance to the service pages the articles
+              are about, ecommerce marketing first. */}
+          <KeywordLinks
+            title="Hire me for this work"
+            slugs={['ecommerce-marketing', 'ecommerce-growth', 'web-development', 'seo-services']}
+            className="mt-12"
+          />
 
           {rest.length > 0 ? (
             <div className="mt-16 md:mt-20">
