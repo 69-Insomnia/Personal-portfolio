@@ -686,7 +686,9 @@ export function serviceSEO(service: Service, meta?: SeoMeta): SEOData {
       description = `${description.replace(/[.!?]+$/, '')}, serving Nepal.`;
     } else if (/nepal/i.test(description) && !/kathmandu/i.test(description)) {
       description = `${description} Based in Kathmandu.`;
-    } else {
+    } else if (!/kathmandu|nepal/i.test(description)) {
+      // Only when neither place is named; a description naming both needs
+      // nothing added.
       description = `${description} Based in Kathmandu, Nepal.`;
     }
   }

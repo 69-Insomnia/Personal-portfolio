@@ -90,7 +90,7 @@ const SEO: Record<string, TechSeo> = {
   woocommerce: {
     title: 'WooCommerce Developer in Nepal | WooCommerce Expert Kathmandu',
     description:
-      'WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. Hire a freelance WooCommerce developer for stores with eSewa, Khalti, Fonepay and SEO.',
+      'WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. Hire me for stores with eSewa, Khalti, Fonepay, SEO and fast pages.',
     h1: 'WooCommerce Developer in Nepal (Kathmandu)',
     match: /woocommerce/i,
     pricingHeading: 'WooCommerce website development cost in Nepal',

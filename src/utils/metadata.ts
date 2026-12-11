@@ -78,19 +78,31 @@ export function clampDescription(text: string, limit = DESCRIPTION_LIMIT): strin
   if (clean.length <= limit && clean.length >= 140) return clean;
 
   if (clean.length < 140) {
-    const suffix = /kathmandu/i.test(clean) && !/nepal/i.test(clean)
+    const hasKathmandu = /kathmandu/i.test(clean);
+    const hasNepal = /nepal/i.test(clean);
+    // Already names both places: adding "Based in Kathmandu, Nepal." would
+    // only repeat them.
+    if (hasKathmandu && hasNepal) return clean;
+
+    // ", serving Nepal." continues the last sentence; the other two suffixes
+    // are sentences of their own, so the text before them must end in a full
+    // stop (it used to be stripped, giving "…from NPR 60,000 Based in …").
+    const continues = hasKathmandu;
+    const suffix = continues
       ? ', serving Nepal.'
-      : /nepal/i.test(clean) && !/kathmandu/i.test(clean)
+      : hasNepal
         ? ' Based in Kathmandu.'
         : ' Based in Kathmandu, Nepal.';
-    const prefix = clean.replace(/[.!?]+$/, '');
-    const enriched = `${prefix}${suffix}`;
+    const bare = clean.replace(/[.!?]+$/, '');
+    const end = continues ? '' : /[!?]$/.test(clean) ? clean.slice(-1) : '.';
+    const enriched = `${bare}${end}${suffix}`;
     if (enriched.length <= limit) return enriched;
 
-    const maxPrefixLength = limit - suffix.length;
-    const cutPrefix = prefix.slice(0, maxPrefixLength);
+    const maxPrefixLength = limit - suffix.length - 1;
+    const cutPrefix = bare.slice(0, maxPrefixLength);
     const lastSpace = cutPrefix.lastIndexOf(' ');
-    return `${cutPrefix.slice(0, lastSpace > 0 ? lastSpace : cutPrefix.length).replace(/[,;:.—–-]+$/, '')}${suffix}`;
+    const trimmed = cutPrefix.slice(0, lastSpace > 0 ? lastSpace : cutPrefix.length).replace(/[,;:.—–-]+$/, '');
+    return `${trimmed}${continues ? '' : '.'}${suffix}`;
   }
 
   const cut = clean.slice(0, limit - 1);

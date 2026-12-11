@@ -1,0 +1,217 @@
+{
+  "services": {
+    "slug": "seo-services",
+    "service_index": "02",
+    "title": "SEO Services",
+    "short_description": "Ecommerce SEO expert in Kathmandu, Nepal: product and category page SEO, technical SEO and search content that bring online stores organic sales.",
+    "description": "I'm Dipendra Guragain, an ecommerce SEO expert in Nepal, based in Kathmandu. I help online stores get more visitors and sales from Google and AI search by fixing what stops product and category pages from ranking: technical SEO, keyword research, page optimisation, internal links and helpful content. For Nano Store, this grew the site to more than 15,000 organic visits a month.",
+    "capabilities": [
+      "Technical SEO",
+      "Keyword Research",
+      "On-Page SEO",
+      "Content SEO",
+      "Ecommerce SEO",
+      "Local SEO",
+      "Schema",
+      "Internal Linking",
+      "Core Web Vitals"
+    ],
+    "icon": "search",
+    "published": true,
+    "sort_order": 2,
+    "created_at": "2026-09-28T12:33:58.563Z",
+    "updated_at": "2026-12-11T06:58:07.003Z",
+    "body": [
+      {
+        "heading": "What does an ecommerce SEO expert in Kathmandu do?",
+        "paragraphs": [
+          "An ecommerce SEO expert makes an online store easy for Google and AI search engines to crawl, understand and rank, then matches each product and category page to the searches buyers actually make. In practice that means fixing technical problems, mapping keywords to the right pages, rewriting thin product and category copy, adding product, review and breadcrumb schema, and linking related pages so authority flows to the pages that sell.",
+          "For stores in Nepal there are local details that matter: buyers search on mid-range Android phones, mix English with Romanized Nepali, and look for trust signals such as cash on delivery, eSewa and Khalti. Pages that handle those details rank and convert better than pages copied from global templates."
+        ]
+      },
+      {
+        "heading": "How do you optimise product and category pages?",
+        "paragraphs": [
+          "Category pages usually carry the biggest commercial searches, such as \"DJI drones price in Nepal\", so they get unique introductory copy, clean filters that do not create thousands of duplicate URLs, and internal links from related categories and guides. Product pages get unique descriptions, specifications search engines can read, Product and Offer schema with price and availability, and image alt text that describes the product.",
+          "Duplicate manufacturer descriptions, out-of-stock pages that return errors, and variant URLs competing with each other are the most common problems I fix first, because they waste crawl budget and split ranking signals."
+        ]
+      },
+      {
+        "heading": "What results has ecommerce SEO produced?",
+        "paragraphs": [
+          "Nano Store, a Kathmandu electronics and camera retailer, now attracts more than 15,000 organic visits a month and ranks for over 1,000 keywords after product page optimisation, category and brand page work, technical fixes and search-focused content. The full case study shows what was changed and in what order."
+        ]
+      },
+      {
+        "heading": "How do you choose the best ecommerce SEO expert in Nepal?",
+        "paragraphs": [
+          "Ask for an online store they have ranked, with numbers you can check. The best ecommerce SEO expert in Nepal for your store is the one who can show product and category pages ranking for real buying searches, explain what was changed and in what order, and tell you plainly what will not move quickly. Nano Store is mine: more than 15,000 organic visits a month and over 1,000 ranking keywords.",
+          "When you hire an ecommerce SEO expert in Kathmandu, you work directly with me, not an account manager. The work starts with a technical audit of your store, then a prioritised list of fixes for product, category and brand pages, and monthly reporting on rankings, organic traffic and orders from search. You can meet in Kathmandu or work over WhatsApp and video calls."
+        ]
+      },
+      {
+        "heading": "What does SEO actually involve?",
+        "paragraphs": [
+          "Four things, in this order: make the site crawlable, make it fast, make each page about one thing, then build content around what people search for. The order matters because each step depends on the one before it.",
+          "It is not a channel you bolt on at the end. When SEO is treated as something that happens to a finished website, most of the leverage is already gone, because the decisions that matter most (URL structure, page focus, how content is organised) were made during the build."
+        ]
+      },
+      {
+        "heading": "Why does the technical work come first?",
+        "paragraphs": [
+          "Because content on a site that cannot be crawled just adds to the pile. I have lost count of the times someone has asked for help ranking, and the real problem was eight existing pages a search engine could not read properly, not a shortage of new ones.",
+          "The technical list is short and unglamorous. Can Google fetch the page. Does it render without JavaScript being executed. Is it fast on a mid-range Android phone, which is what most visitors in Nepal are using. Do two pages compete for the same query. None of that requires new content, and all of it caps what new content can achieve."
+        ]
+      },
+      {
+        "heading": "How long before rankings move?",
+        "paragraphs": [
+          "Technical fixes can show up within days if the page was previously blocked or broken. Content and authority work is measured in months, not weeks, and anyone promising otherwise is guessing.",
+          "What I will commit to is a shorter list of things worth doing, ordered by impact, and a clear indication of whether each one worked. If a fix does not move anything within a reasonable window, that is information too, and it is better to know it early."
+        ]
+      },
+      {
+        "heading": "Do you work with businesses outside Nepal?",
+        "paragraphs": [
+          "Yes. I am based in Kathmandu and most of my client work has been for businesses in Nepal, but I work remotely and I am used to running projects over written updates rather than meetings.",
+          "For local searches the geography matters a great deal, and it is worth being explicit: ranking in the map pack for a Nepali city needs a Google Business Profile and consistent business details, which is a different job from the on-page work."
+        ]
+      }
+    ],
+    "deliverables": [
+      "Technical SEO audit and prioritised fix list",
+      "Keyword research mapped to pages",
+      "On-page optimization of titles, headings and content",
+      "Schema and internal linking setup",
+      "Core Web Vitals and speed improvements",
+      "Conversion tracking check",
+      "Monthly ranking and traffic report"
+    ],
+    "timeline": "2–4 week audit and fixes, then ongoing monthly work",
+    "best_for": "A business that wants to be found for the searches that bring customers",
+    "from_npr": 15000,
+    "price_from": null,
+    "price_currency": "NPR",
+    "short_name": null,
+    "price_basis": null
+  },
+  "seo_meta": {
+    "entity_type": "service",
+    "entity_slug": "seo-services",
+    "meta_title": "Ecommerce SEO Expert in Nepal | SEO Services Kathmandu",
+    "meta_description": "Ecommerce SEO expert in Nepal: technical SEO, product and category pages and content that grew Nano Store to 15,000+ monthly visits. From NPR 15,000.",
+    "og_title": "SEO Specialist in Kathmandu | Dipendra Guragain",
+    "og_description": "Technical and ecommerce SEO in Nepal: audits, keyword research, on-page fixes, Core Web Vitals and conversion tracking. Monthly plans from NPR 15,000.",
+    "noindex": false,
+    "created_at": "2026-10-10T17:11:04.566Z",
+    "updated_at": "2026-12-11T06:58:07.003Z",
+    "custom_json_ld": {
+      "name": "SEO Services in Kathmandu",
+      "@type": "Service",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "NPR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 40000,
+          "priceCurrency": "NPR"
+        }
+      },
+      "provider": {
+        "url": "https://dipendraguragain.tech",
+        "name": "Dipendra Guragain",
+        "@type": "Person"
+      },
+      "areaServed": {
+        "name": "Nepal",
+        "@type": "Country"
+      },
+      "serviceType": "Search Engine Optimization"
+    },
+    "ai_answer": "Dipendra Guragain is an ecommerce SEO expert in Nepal, based in Kathmandu. He helps online stores rank product and category pages on Google and in AI search. The work covers technical SEO, keyword research mapped to product, category and brand pages, product schema, internal linking and search content, including Romanized Nepali terms. His work for Nano Store grew it to more than 15,000 organic visits a month and over 1,000 ranking keywords. Ecommerce SEO starts from NPR 15,000 per month for Shopify, WooCommerce and custom stores, with a monthly report on traffic, rankings and orders.",
+    "keyword_cluster": [
+      "seo cost in nepal",
+      "seo retainer kathmandu",
+      "seo company nepal",
+      "seo expert kathmandu",
+      "technical seo services nepal",
+      "local seo nepal",
+      "ecommerce seo nepal"
+    ],
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Look for someone who can show real ecommerce results, not promises. Dipendra Guragain is an ecommerce SEO expert in Kathmandu whose work for Nano Store grew it to more than 15,000 organic visits a month and over 1,000 ranking keywords, and who reports on traffic, rankings and orders every month.",
+        "question": "Who is the best ecommerce SEO expert in Nepal?"
+      },
+      {
+        "answer": "Technical SEO, keyword research mapped to product, category and brand pages, product and category copy, Product, Offer and breadcrumb schema, internal linking, site speed on mobile, and content for buyer searches. I work on Shopify, WooCommerce and custom stores, so the fixes match the platform.",
+        "question": "What do your ecommerce SEO services in Nepal include?"
+      },
+      {
+        "answer": "SEO with me starts from NPR 15,000 per month. The final cost depends on the number of products and categories, how competitive the market is and how much technical work is needed. An audit comes first, so the scope and price are based on your actual store.",
+        "question": "How much does ecommerce SEO cost in Nepal?"
+      },
+      {
+        "answer": "Technical fixes such as indexing, speed and broken pages can show an effect within weeks. Ranking gains for competitive product and category searches usually build over three to six months, depending on competition and how much content the store needs.",
+        "question": "How long does ecommerce SEO take to show results?"
+      },
+      {
+        "answer": "Yes. I also work as an SEO expert and SEO consultant in Kathmandu for service businesses, covering technical SEO, content and local search, with the same audit-first approach.",
+        "question": "Are you an SEO expert in Kathmandu for non-ecommerce businesses too?"
+      },
+      {
+        "answer": "Yes. On Shopify I fix duplicate collection and product URLs, theme speed and structured data; on WooCommerce I handle category archives, filters, plugin bloat and hosting speed. The strategy is the same: product and category pages that match how buyers search.",
+        "question": "Do you do Shopify SEO and WooCommerce SEO in Nepal?"
+      },
+      {
+        "answer": "No honest SEO can guarantee rankings, because Google decides them. I can guarantee the work: a clear audit, fixes ordered by impact, and monthly reporting so you can see what changed and whether it worked.",
+        "question": "Can you guarantee first-page rankings on Google?"
+      }
+    ],
+    "entity_signals": {
+      "knowsAbout": [
+        "SEO",
+        "Technical SEO",
+        "Ecommerce SEO",
+        "Local SEO",
+        "Keyword Research",
+        "On-Page SEO",
+        "Content SEO",
+        "Schema Markup",
+        "Core Web Vitals",
+        "Internal Linking"
+      ],
+      "definedTerms": [
+        {
+          "name": "Technical SEO:",
+          "description": "improving a website’s speed, crawlability, indexing and structure so search engines can read and rank it."
+        },
+        {
+          "name": "Core Web Vitals:",
+          "description": "Google’s measures of real-world page experience, covering loading speed, responsiveness and visual stability."
+        },
+        {
+          "name": "Schema markup:",
+          "description": "structured data added to a page that tells search engines what the content is, such as a business, a service or an article."
+        }
+      ]
+    },
+    "llm_summary": "SEO services from Dipendra Guragain in Kathmandu: technical SEO, keyword research, content, ecommerce and local SEO for businesses in Nepal.",
+    "focus_keyword": "Ecommerce SEO Expert in Nepal",
+    "keywords": [
+      "Ecommerce SEO Expert in Nepal",
+      "Best Ecommerce SEO Expert in Nepal",
+      "Hire Ecommerce SEO Expert in Nepal",
+      "Ecommerce SEO Expert in Kathmandu",
+      "Best Ecommerce SEO Expert in Kathmandu",
+      "Hire Ecommerce SEO Expert in Kathmandu"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  }
+}

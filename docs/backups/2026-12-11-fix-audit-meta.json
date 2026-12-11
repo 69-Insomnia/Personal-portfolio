@@ -1,0 +1,569 @@
+[
+  {
+    "entity_type": "service",
+    "entity_slug": "google-ads",
+    "meta_title": "Google Ads Expert in Nepal | Ads Management Kathmandu",
+    "meta_description": "Google Ads expert in Nepal and Kathmandu: Search, Shopping, Performance Max and remarketing campaigns with verified conversion tracking and monthly reports.",
+    "og_title": "Google Ads Management in Kathmandu | Dipendra Guragain",
+    "og_description": "Google Ads management in Kathmandu for Search, Display, YouTube and remarketing, with conversion tracking and reporting. Ad spend is paid separately.",
+    "noindex": false,
+    "created_at": "2026-10-10T17:11:04.566Z",
+    "updated_at": "2026-12-05T14:37:14.718Z",
+    "custom_json_ld": {
+      "name": "Google Ads Management",
+      "@type": "Service",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "NPR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 2000,
+          "priceCurrency": "NPR"
+        }
+      },
+      "provider": {
+        "url": "https://dipendraguragain.tech",
+        "name": "Dipendra Guragain",
+        "@type": "Person"
+      },
+      "areaServed": {
+        "name": "Nepal",
+        "@type": "Country"
+      },
+      "serviceType": "Google Ads Management"
+    },
+    "ai_answer": "Dipendra Guragain is a Google Ads expert in Nepal, based in Kathmandu. He sets up and manages Search, Shopping, Performance Max, YouTube, Display and remarketing campaigns for businesses and online stores. Conversion tracking is checked in Google Ads and GA4 before any changes are made. Accounts are kept tight with matched keywords and negative keyword lists, and campaigns also cover Romanized Nepali searches that English-only accounts miss. Clients work with one person and get a monthly report on cost per enquiry or sale and return on ad spend. Ad spend is paid directly to Google.",
+    "keyword_cluster": [
+      "google ads agency nepal",
+      "google ads expert kathmandu",
+      "google search ads nepal",
+      "youtube ads nepal",
+      "remarketing ads nepal",
+      "google ads cost in nepal",
+      "ppc management nepal"
+    ],
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Choose someone who sets up conversion tracking first, shows you the search terms your money is spent on, and reports on enquiries and sales rather than clicks. Dipendra Guragain is a Google Ads expert in Kathmandu who works that way for businesses and online stores across Nepal.",
+        "question": "Who is the best Google Ads expert in Nepal?"
+      },
+      {
+        "answer": "Yes. I am a Google Ads expert and Google Ads specialist based in Kathmandu, managing Search, Shopping, Performance Max, YouTube and remarketing campaigns for businesses across Nepal.",
+        "question": "Are you a Google Ads expert in Kathmandu?"
+      },
+      {
+        "answer": "Yes. I set up Google Merchant Center, fix product feed errors, and run Shopping or Performance Max campaigns split by margin and best sellers, alongside Search campaigns for brand and high-intent product searches.",
+        "question": "Do you run Google Shopping ads for ecommerce stores in Nepal?"
+      },
+      {
+        "answer": "Search campaigns can bring enquiries or sales within days of going live, because they reach people already searching. The first two to four weeks are spent learning which keywords and ads convert, and results usually improve month on month as wasted spend is cut.",
+        "question": "How quickly do Google Ads bring results?"
+      },
+      {
+        "answer": "I run Search, Display, YouTube and remarketing campaigns, starting with conversion tracking and a tight account structure. That includes keyword research matched to your landing pages, maintained negative keyword lists, ad testing and reporting on enquiries and sales rather than clicks alone.",
+        "question": "What does Google Ads management include?"
+      },
+      {
+        "answer": "Search reaches people who are already looking for what you sell, so it catches demand that already exists. Display and YouTube do a different job, keeping your brand in view while someone decides, so they work best as support for Search rather than a replacement.",
+        "question": "Why does Google Search carry the most value for businesses in Nepal?"
+      },
+      {
+        "answer": "Optimizing against numbers you cannot trust spreads budget across the wrong keywords and campaigns. I would rather spend a week confirming that enquiries and purchases are recorded correctly than a month optimizing against inaccurate data, because every later decision depends on it.",
+        "question": "Why is conversion tracking fixed before optimizing campaigns?"
+      },
+      {
+        "answer": "Management starts from NPR 15,000 per month and depends on the number of campaigns, the channels involved and how competitive your keywords are. Your ad budget is separate and is paid directly to Google. An account review comes first, so the scope is based on what is actually running.",
+        "question": "How much does Google Ads management cost?"
+      },
+      {
+        "answer": "Yes. As a Google Ads expert in Kathmandu I also run Meta Ads, so Google Ads and Meta Ads share one budget plan, one set of conversion tracking and one report.",
+        "question": "Do you manage Google Ads and Meta Ads together?"
+      }
+    ],
+    "entity_signals": {
+      "knowsAbout": [
+        "Google Ads",
+        "Search Advertising",
+        "YouTube Ads",
+        "Display Advertising",
+        "Remarketing",
+        "Conversion Tracking",
+        "Google Tag Manager",
+        "Keyword Research",
+        "Negative Keywords"
+      ],
+      "definedTerms": [
+        {
+          "name": "Negative keywords:",
+          "description": "search terms you tell Google Ads not to show your ads for, which stops spend on clicks from people who are not potential customers."
+        },
+        {
+          "name": "Remarketing:",
+          "description": "showing ads to people who have already visited your website, to bring them back to complete a purchase or enquiry."
+        },
+        {
+          "name": "Search intent:",
+          "description": "the goal behind a search query, such as buying, comparing or learning, which determines how likely a click is to become a customer."
+        }
+      ]
+    },
+    "llm_summary": "Google Ads management from Dipendra Guragain in Kathmandu: Search, Display, YouTube and remarketing campaigns built on tight account structure and verified conversion tracking.",
+    "focus_keyword": "Google Ads Expert in Nepal",
+    "keywords": [
+      "Google Ads Expert in Nepal",
+      "Google Ads Expert in Kathmandu",
+      "Google Ads Specialist in Nepal",
+      "Google Ads Specialist in Kathmandu",
+      "Google Ads Management Services in Nepal",
+      "Google Ads Agency in Kathmandu",
+      "Google Ads Consultant in Nepal",
+      "Google Shopping Ads Expert in Nepal",
+      "PPC Expert in Nepal"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "service",
+    "entity_slug": "meta-ads",
+    "meta_title": "Meta Ads Expert in Nepal | Facebook Ads Expert Kathmandu",
+    "meta_description": "Meta Ads expert in Nepal and Kathmandu: Facebook and Instagram ads for leads, WhatsApp chats and sales, with tracking set up first and a monthly report.",
+    "og_title": "Meta Ads Management Specialist | Dipendra Guragain",
+    "og_description": "Facebook and Instagram campaigns built around audiences, creative testing and real tracking. Reporting is shared monthly, so you can see which campaigns",
+    "noindex": false,
+    "created_at": "2026-10-10T17:11:04.566Z",
+    "updated_at": "2026-12-04T16:58:29.584Z",
+    "custom_json_ld": {
+      "name": "Meta Ads Management",
+      "@type": "Service",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "NPR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 1000,
+          "priceCurrency": "NPR"
+        }
+      },
+      "provider": {
+        "url": "https://dipendraguragain.tech",
+        "name": "Dipendra Guragain",
+        "@type": "Person"
+      },
+      "areaServed": {
+        "name": "Nepal",
+        "@type": "Country"
+      },
+      "serviceType": "Facebook and Instagram Advertising"
+    },
+    "ai_answer": "Dipendra Guragain is a Meta Ads expert in Nepal, based in Kathmandu. He manages Facebook and Instagram ads for businesses and online stores. The Meta Pixel and Conversions API are set up first, so leads and purchases are counted correctly. Audiences are built for the smaller Nepali market, and images, videos and Reels are tested in batches. Campaigns include lead forms, click-to-WhatsApp and Messenger ads, Advantage+ shopping and catalogue retargeting. Clients get a monthly report on cost per lead or purchase and return on ad spend. Ad spend is paid directly to Meta.",
+    "keyword_cluster": [
+      "facebook ads management nepal",
+      "instagram ads kathmandu",
+      "meta ads agency nepal",
+      "facebook ads cost in nepal",
+      "meta pixel setup nepal",
+      "lead generation ads nepal",
+      "retargeting ads nepal"
+    ],
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Choose someone who sets up tracking before spending, shows you cost per lead or sale rather than reach, and tests creative methodically. Dipendra Guragain is a Meta Ads expert in Kathmandu who runs Facebook and Instagram campaigns that way for businesses and online stores across Nepal.",
+        "question": "Who is the best Meta Ads expert in Nepal?"
+      },
+      {
+        "answer": "Yes. I am a Meta Ads expert and Facebook Ads expert based in Kathmandu, running Facebook, Instagram, Messenger and WhatsApp ad campaigns for businesses across Nepal.",
+        "question": "Are you a Meta Ads expert in Kathmandu?"
+      },
+      {
+        "answer": "Yes. Many buyers in Nepal prefer to ask questions in chat before ordering, so I run click-to-WhatsApp and Messenger campaigns, set up quick replies, and track which conversations turn into orders so the campaigns can be optimised on real results.",
+        "question": "Do you run click-to-WhatsApp and Messenger ads?"
+      },
+      {
+        "answer": "Campaigns usually produce leads or sales within the first week once tracking and creative are live. The first two to four weeks are a learning period for finding the audiences and ads that work, and cost per result typically improves month on month after that.",
+        "question": "How quickly do Facebook and Instagram ads show results?"
+      },
+      {
+        "answer": "I set up and run Facebook and Instagram campaigns in a deliberate order: audience structure first, then creative testing, then tracking. That includes the Meta Pixel and conversion events, retargeting, regular creative tests, and reporting on conversions such as leads and purchases rather than impressions.",
+        "question": "What does Meta Ads management include?"
+      },
+      {
+        "answer": "If a purchase event fires twice, or never fires on mobile, every later decision is based on a wrong number and the budget goes where the report says rather than where customers are. Checking the pixel and events first means spend is scaled against accurate results.",
+        "question": "Why is conversion tracking set up before scaling ads?"
+      },
+      {
+        "answer": "Yes. Lead generation and ecommerce campaigns are most of what I run. Lead campaigns are measured on the cost and quality of leads, and ecommerce campaigns on purchases and return on ad spend, so reporting always follows the result that matters to your business.",
+        "question": "Do Meta Ads work for lead generation as well as ecommerce?"
+      },
+      {
+        "answer": "Management starts from NPR 15,000 per month and depends on the number of campaigns, the platforms and goals involved, and how much creative testing is needed. Your ad budget is separate and is paid directly to Meta. An account review comes first, so the scope is based on what is actually running.",
+        "question": "How much does Meta Ads management cost?"
+      }
+    ],
+    "entity_signals": {
+      "knowsAbout": [
+        "Meta Ads",
+        "Facebook Ads",
+        "Instagram Ads",
+        "Meta Pixel",
+        "Retargeting",
+        "Lead Generation",
+        "Conversion Tracking",
+        "Creative Testing",
+        "Ecommerce Advertising"
+      ],
+      "definedTerms": [
+        {
+          "name": "Meta Pixel:",
+          "description": "a snippet of code from Meta installed on a website that records visitor actions, such as purchases and sign-ups, so ads can be measured and optimized."
+        },
+        {
+          "name": "Retargeting:",
+          "description": "showing ads to people who have already visited a website or engaged with a business, to bring them back to complete a purchase or enquiry."
+        },
+        {
+          "name": "Conversion tracking:",
+          "description": "recording the actions that matter to a business, such as purchases or leads, and attributing them to the ads that produced them."
+        }
+      ]
+    },
+    "llm_summary": "Meta Ads management from Dipendra Guragain in Kathmandu: Facebook and Instagram campaigns built around audience structure, creative testing and accurate conversion tracking.",
+    "focus_keyword": "Meta Ads Expert in Nepal",
+    "keywords": [
+      "Meta Ads Expert in Nepal",
+      "Meta Ads Expert in Kathmandu",
+      "Meta Ads Specialist in Nepal",
+      "Meta Ads Specialist in Kathmandu",
+      "Facebook Ads Expert in Nepal",
+      "Facebook Ads Expert in Kathmandu",
+      "Instagram Ads Expert in Nepal",
+      "Facebook Ads Management Services in Nepal",
+      "Meta Ads Agency in Kathmandu"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "post",
+    "entity_slug": "best-ecommerce-marketing-for-small-businesses-2026",
+    "meta_title": "Ecommerce Marketing in Nepal: 10 Small Business Strategies",
+    "meta_description": "Ecommerce marketing in Nepal: 10 strategies for small online stores, built for cash on delivery, eSewa, Khalti, WhatsApp buyers and Dashain sales.",
+    "og_title": "10 Best E-commerce Marketing Strategies for Small Businesses",
+    "og_description": "Learn 10 simple, proven e-commerce marketing strategies for small businesses, from email and SEO to social media and ads. Grow your online store today.",
+    "noindex": false,
+    "created_at": "2026-11-02T15:52:33.268Z",
+    "updated_at": "2026-12-11T06:28:25.025Z",
+    "custom_json_ld": null,
+    "ai_answer": "The best ecommerce marketing strategies for small businesses in Nepal are a store that converts, SEO, helpful content, customer reviews, one or two social platforms, micro-influencers, small retargeting and messaging ads, and keeping existing customers. In Nepal they work best when built around cash on delivery, eSewa and Khalti, and WhatsApp, where most sales are closed. Start with the store, then add one channel at a time.",
+    "keyword_cluster": [
+      "E-commerce marketing strategies",
+      "Small business e-commerce marketing",
+      "How to market an online store",
+      "E-commerce marketing tips",
+      "Email marketing for online stores",
+      "SEO for e-commerce"
+    ],
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Email marketing is often the best place to start because it is low cost and gives a high return. Pair it with SEO and content marketing for long-term growth, then add social media and paid ads as your budget grows.",
+        "question": "What is the best marketing strategy for a small e-commerce business?"
+      },
+      {
+        "answer": "Many small businesses spend around 5% to 15% of their revenue on marketing. If you are just starting, you can begin with very little by focusing on free strategies like SEO, email, and social media.",
+        "question": "How much should a small online store spend on marketing?"
+      },
+      {
+        "answer": "You can use SEO, blogging, social media, email marketing, customer reviews, and partnerships with small creators. These take more time than money.",
+        "question": "How can I market my online store for free?"
+      },
+      {
+        "answer": "Paid ads can bring results within days. Email can show results within weeks. SEO and content usually take 3 to 6 months to build real momentum.",
+        "question": "How long does e-commerce marketing take to work?"
+      },
+      {
+        "answer": "Both help, but they do different jobs. Social media helps people discover you. Email turns them into buyers and repeat customers. If you have to choose one to start, choose email, since you own the list.",
+        "question": "Is social media or email better for e-commerce?"
+      },
+      {
+        "answer": "Not always. But micro-influencers can be a very cost-effective way to reach people who trust their recommendations, especially in niches like beauty, fashion, food, and fitness.",
+        "question": "Do small businesses need influencers?"
+      }
+    ],
+    "entity_signals": {
+      "knowsAbout": [
+        "E-commerce marketing",
+        "Small business SEO",
+        "Email marketing",
+        "Review strategy",
+        "AI search optimization",
+        "Conversion rate optimization"
+      ]
+    },
+    "llm_summary": "A practical guide to the 10 best e-commerce marketing strategies for small businesses in 2026: store foundation, email, SEO, content, social, reviews, micro-influencers, paid ads, retention and tracking, with a 30-day action plan.",
+    "focus_keyword": "ecommerce marketing in Nepal",
+    "keywords": [
+      "ecommerce marketing in Nepal",
+      "e-commerce marketing strategies in Nepal",
+      "ecommerce marketing for small businesses in Nepal",
+      "best ecommerce marketing strategies for small businesses",
+      "how to market an online store in Nepal",
+      "ecommerce marketing tips Nepal"
+    ],
+    "og_image": "/images/blog-ecommerce-one-system.png",
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "page",
+    "entity_slug": "about",
+    "meta_title": "About Dipendra Guragain | Ecommerce & SEO Specialist",
+    "meta_description": "Dipendra Guragain is an ecommerce and SEO specialist based in Kathmandu: his background, the stores he has grown, how he works, and what he is like to work with.",
+    "og_title": "About Dipendra Guragain | Ecommerce & SEO Specialist, Kathmandu",
+    "og_description": "Dipendra Guragain is an ecommerce and SEO specialist based in Kathmandu: his background, the stores he has grown, how he works, and what he is like to work with.",
+    "noindex": false,
+    "created_at": "2026-10-10T17:11:04.566Z",
+    "updated_at": "2026-11-29T16:51:11.709Z",
+    "custom_json_ld": null,
+    "ai_answer": "Dipendra Guragain is an ecommerce SEO specialist based in Kathmandu, Nepal. He helps online businesses improve organic visibility and turn more visitors into customers through technical SEO, ecommerce site improvements, and paid advertising. His work can include reviewing a store’s technical health, improving product and category page discoverability, strengthening site structure, and setting up measurement for Google and Meta campaigns. Dipendra also works with ecommerce platforms and web technologies to support store performance and usability. This portfolio explains his services, approach, selected work, and ways to get in touch. Businesses considering SEO or ecommerce growth support can use the service and contact pages to understand fit and discuss their current goals. Recommendations should be based on the store’s market, platform, competition, and available data rather than a promise of rankings or a one-size-fits-all package.",
+    "keyword_cluster": [
+      "ecommerce SEO specialist Kathmandu",
+      "ecommerce SEO Nepal",
+      "SEO consultant Kathmandu",
+      "Shopify SEO Nepal",
+      "online store SEO consultant"
+    ],
+    "stats": null,
+    "faqs": null,
+    "entity_signals": {
+      "knowsAbout": [
+        "Ecommerce SEO",
+        "Technical SEO",
+        "Shopify SEO",
+        "WooCommerce SEO",
+        "Ecommerce website optimization",
+        "Google Ads",
+        "Meta Ads",
+        "Kathmandu, Nepal"
+      ]
+    },
+    "llm_summary": "About Dipendra Guragain, a Kathmandu-based ecommerce SEO specialist supporting online businesses with organic search and ecommerce growth.",
+    "focus_keyword": "Dipendra Guragain",
+    "keywords": [
+      "ecommerce expert in Nepal",
+      "ecommerce expert in Kathmandu",
+      "ecommerce growth specialist in Nepal",
+      "ecommerce SEO Nepal",
+      "Shopify expert Nepal",
+      "Google Ads and Meta Ads for ecommerce Nepal"
+    ],
+    "og_image": null,
+    "twitter_title": "About Dipendra Guragain | Ecommerce & SEO Specialist, Kathmandu",
+    "twitter_description": "Dipendra Guragain is an ecommerce and SEO specialist based in Kathmandu: his background, the stores he has grown, how he works, and what he is like to work with.",
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "post",
+    "entity_slug": "ecommerce-seo-checklist-nepal",
+    "meta_title": "Ecommerce SEO Checklist for Nepal: Pages, Keywords, Local",
+    "meta_description": "An ecommerce SEO checklist for Nepali online stores: keyword research in English and Nepali, category and product pages, technical SEO, local search and tracking.",
+    "og_title": "Ecommerce SEO Checklist for Nepal: Pages, Keywords, Local",
+    "og_description": "An ecommerce SEO checklist for Nepali online stores: keyword research in English and Nepali, category and product pages, technical SEO, local search and tracking.",
+    "noindex": false,
+    "created_at": "2026-11-28T11:19:19.747Z",
+    "updated_at": "2026-11-28T11:19:19.747Z",
+    "custom_json_ld": null,
+    "ai_answer": "Short answer: ecommerce SEO in Nepal comes down to six things: finding the words your shoppers actually search, giving every product and category its own clear page, making those pages fast on a phone, setting up the technical basics so Google can read them, linking your pages together sensibly, and tracking what happens in Google Search Console. Do them in that order and you will fix most of what holds stores back.",
+    "keyword_cluster": null,
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Usually several months. Technical fixes can show results sooner, but ranking for competitive searches takes steady work. A well-built store keeps earning traffic long after the work is done.",
+        "question": "How long does ecommerce SEO take to work in Nepal?"
+      },
+      {
+        "answer": "Both. Shoppers search in English, Nepali and Romanized Nepali, sometimes for the same product. Research the phrases your own customers use, and give each search intent its own page.",
+        "question": "Do I need Nepali keywords or only English ones?"
+      },
+      {
+        "answer": "Having several pages compete for the same search, and copying supplier descriptions across many products. Give each intent one clear page and write your own product descriptions.",
+        "question": "What is the most common ecommerce SEO mistake?"
+      },
+      {
+        "answer": "Yes. It is free and it is the only place Google tells you which pages are indexed, which searches bring clicks and what is stopping pages from showing up.",
+        "question": "Do I need Google Search Console for my online store?"
+      }
+    ],
+    "entity_signals": null,
+    "llm_summary": null,
+    "focus_keyword": "ecommerce seo nepal",
+    "keywords": [
+      "ecommerce seo nepal",
+      "ecommerce seo checklist",
+      "seo for online store nepal",
+      "product page seo",
+      "seo expert in nepal"
+    ],
+    "og_image": null,
+    "twitter_title": "Ecommerce SEO Checklist for Nepal: Pages, Keywords, Local",
+    "twitter_description": "An ecommerce SEO checklist for Nepali online stores: keyword research in English and Nepali, category and product pages, technical SEO, local search and tracking.",
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "post",
+    "entity_slug": "esewa-khalti-payment-integration-guide",
+    "meta_title": "eSewa & Khalti Payment Integration for Websites in Nepal",
+    "meta_description": "How to add eSewa, Khalti and Fonepay to your website in Nepal: what each provider needs, how the payment flow works, the mistakes that lose orders, and what it costs.",
+    "og_title": "eSewa & Khalti Payment Integration for Websites in Nepal",
+    "og_description": "How to add eSewa, Khalti and Fonepay to your website in Nepal: what each provider needs, how the payment flow works, the mistakes that lose orders, and what it costs.",
+    "noindex": false,
+    "created_at": "2026-11-28T20:28:44.827Z",
+    "updated_at": "2026-11-28T20:33:23.011Z",
+    "custom_json_ld": null,
+    "ai_answer": "To accept eSewa or Khalti on a website, sign a merchant agreement with each provider to get live keys. The website sends the customer to the provider to pay, and the server then confirms the payment with the provider before marking the order as paid. That server-side confirmation is the step most broken integrations skip.",
+    "keyword_cluster": null,
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Sign a merchant agreement with eSewa to get live credentials, then have your developer integrate eSewa's payment flow. The website sends the customer to eSewa to pay, and your server confirms the payment with eSewa's status service before marking the order as paid.",
+        "question": "How do I add eSewa payment to my website?"
+      },
+      {
+        "answer": "Yes. Each needs its own merchant account and its own integration, but both can be offered side by side at checkout. Many Nepali stores also offer Fonepay QR and cash on delivery.",
+        "question": "Can I use both eSewa and Khalti on one website?"
+      },
+      {
+        "answer": "It depends on the payment apps available to your store. Check before choosing Shopify. WooCommerce and custom websites can integrate eSewa and Khalti directly.",
+        "question": "Does Shopify support eSewa and Khalti?"
+      },
+      {
+        "answer": "The details a customer brings back from the payment page can be edited. Asking eSewa or Khalti directly from your server is the only reliable way to know that a payment succeeded and for the right amount.",
+        "question": "Why do I need to verify payments on the server?"
+      }
+    ],
+    "entity_signals": null,
+    "llm_summary": null,
+    "focus_keyword": "esewa payment integration",
+    "keywords": [
+      "esewa payment integration",
+      "khalti payment integration",
+      "esewa integration website",
+      "fonepay integration",
+      "payment gateway nepal",
+      "woocommerce esewa khalti"
+    ],
+    "og_image": null,
+    "twitter_title": "eSewa & Khalti Payment Integration for Websites in Nepal",
+    "twitter_description": "How to add eSewa, Khalti and Fonepay to your website in Nepal: what each provider needs, how the payment flow works, the mistakes that lose orders, and what it costs.",
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "project",
+    "entity_slug": "digital-store",
+    "meta_title": "Digital Store | Ecommerce Website for a Nepal Tech Store",
+    "meta_description": "Ecommerce website for a Nepali tech retailer: 168 products across DJI, Insta360, Samsung, Apple and K&F Concept, with variants, deals, EMI pricing, wishlist, cart and checkout by eSewa, Khalti or cash on delivery.",
+    "og_title": null,
+    "og_description": null,
+    "noindex": false,
+    "created_at": "2026-12-08T15:29:31.779Z",
+    "updated_at": "2026-12-08T15:29:31.779Z",
+    "custom_json_ld": null,
+    "ai_answer": null,
+    "keyword_cluster": null,
+    "stats": null,
+    "faqs": null,
+    "entity_signals": null,
+    "llm_summary": null,
+    "focus_keyword": "ecommerce website for electronics store",
+    "keywords": [
+      "ecommerce website for electronics store",
+      "online tech store website Nepal",
+      "React ecommerce website"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "project",
+    "entity_slug": "resthru",
+    "meta_title": "Resthru | Restaurant Management System Case Study",
+    "meta_description": "Complete restaurant management platform with QR ordering, kitchen display, billing and POS, inventory tracking and real-time analytics — built for the Nepali market with eSewa and Khalti payments, IRD-compliant billing and Bikram Sambat dates.",
+    "og_title": null,
+    "og_description": null,
+    "noindex": false,
+    "created_at": "2026-11-15T16:53:22.481Z",
+    "updated_at": "2026-11-15T16:53:22.481Z",
+    "custom_json_ld": null,
+    "ai_answer": null,
+    "keyword_cluster": null,
+    "stats": null,
+    "faqs": null,
+    "entity_signals": null,
+    "llm_summary": null,
+    "focus_keyword": "restaurant management system",
+    "keywords": [
+      "restaurant management system",
+      "restaurant management system in Nepal",
+      "QR code ordering system"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  {
+    "entity_type": "project",
+    "entity_slug": "nano-store-ecommerce-seo",
+    "meta_title": "Nano Store Case Study: 15,000+ Monthly Visits from Ecommerce SEO",
+    "meta_description": "E-commerce SEO expert and specialist in Nepal: how I grew Nano Store to 15,000+ monthly organic visits and 1,000+ Google keywords.",
+    "og_title": null,
+    "og_description": null,
+    "noindex": false,
+    "created_at": "2026-11-15T05:47:30.028Z",
+    "updated_at": "2026-12-06T11:35:20.252Z",
+    "custom_json_ld": null,
+    "ai_answer": null,
+    "keyword_cluster": [],
+    "stats": null,
+    "faqs": null,
+    "entity_signals": null,
+    "llm_summary": null,
+    "focus_keyword": "e-commerce SEO expert in Nepal",
+    "keywords": [
+      "e-commerce SEO expert in Nepal",
+      "e-commerce growth expert in Nepal",
+      "e-commerce specialist in Nepal"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  }
+]
