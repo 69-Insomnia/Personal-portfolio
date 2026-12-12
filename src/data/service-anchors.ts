@@ -65,6 +65,24 @@ export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
 };
 
 /**
+ * The name an AI tool should know a service by, used as the service heading
+ * in `/llms.txt` and `/llms-full.txt`. The card titles ("Web Development
+ * Services", "SEO Services") do not name the searches the pages target.
+ * seo-services and ecommerce-growth added 2026-12-12.
+ */
+const SERVICE_LABELS: Record<string, string> = {
+  'web-development': 'Ecommerce Website Developer in Nepal',
+  'ecommerce-marketing': 'Ecommerce Marketing Expert in Nepal',
+  'seo-services': 'Ecommerce SEO Expert in Nepal',
+  'ecommerce-growth': 'Ecommerce Growth Expert in Nepal',
+  'website-developer-nepal': 'Website Developer in Nepal',
+};
+
+export function serviceLabel(s: { slug: string; title: string }): string {
+  return SERVICE_LABELS[s.slug] ?? s.title;
+}
+
+/**
  * Which service pages each service page links to, strongest need first.
  * Pages close to Google's first page (hub, ecommerce-marketing, CRO,
  * Google Ads) get links from the site's best-ranking page, ecommerce-growth.
@@ -121,6 +139,31 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'google-ads-vs-meta-ads-nepal': 'google-ads',
   'geo-vs-seo-how-to-get-your-website-cited-by-ai-search': 'ai-search',
   'best-ecommerce-marketing-for-small-businesses-2026': 'ecommerce-marketing',
+  // 2026-12-12: the remaining ecommerce and SEO posts, so every post on these
+  // topics links to the service page that owns its search.
+  'ecommerce-website-developer-vs-agency-vs-freelancer-nepal': 'web-development',
+  'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal': 'web-development',
+  'how-to-start-online-store-nepal': 'web-development',
+  'daraz-vs-own-ecommerce-website-nepal': 'web-development',
+  'esewa-khalti-payment-integration-guide': 'web-development',
+  'what-does-an-ecommerce-growth-expert-do-nepal': 'ecommerce-growth',
+  'how-to-grow-ecommerce-business': 'ecommerce-growth',
+  'ecommerce-one-system': 'ecommerce-growth',
+  'how-long-does-seo-take': 'seo-services',
+  'technical-seo-foundations': 'seo-services',
+};
+
+/**
+ * Posts whose service link uses a different phrase from the page's main
+ * anchor, so the links into /services/web-development carry both
+ * "developer" and "development" searches (2026-12-12). The callout adds
+ * ", based in Kathmandu", so these stay "in Nepal".
+ */
+export const POST_ANCHOR_OVERRIDE: Record<string, string> = {
+  'ecommerce-website-development-nepal': 'Ecommerce website development in Nepal',
+  'how-to-start-online-store-nepal': 'Ecommerce website development in Nepal',
+  'daraz-vs-own-ecommerce-website-nepal': 'Ecommerce website development in Nepal',
+  'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal': 'E-commerce website development in Nepal',
 };
 
 /**

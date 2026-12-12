@@ -1,6 +1,7 @@
 import { profile } from '@/data/profile';
 import { site } from '@/data/seo';
 import { getServices } from '@/lib/content';
+import { serviceLabel } from '@/data/service-anchors';
 
 /**
  * `/llms-full.txt` — the long companion to `/llms.txt`.
@@ -22,7 +23,7 @@ export async function GET() {
       .join('\n\n');
 
     return [
-      `## ${s.title}`,
+      `## ${serviceLabel(s)}`,
       `URL: ${site.url}/services/${s.slug}`,
       s.description,
       s.capabilities.length

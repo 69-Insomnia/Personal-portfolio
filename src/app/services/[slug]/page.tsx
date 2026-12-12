@@ -425,7 +425,12 @@ const PINNED_DESCRIPTIONS: Record<string, string> = {
 const PINNED_TITLES: Record<string, string> = {
   // Pinned so the social title matches; the database og:title still ended
   // "| Web Development Services".
-  'web-development': 'Ecommerce Website Developer in Nepal | Kathmandu Web Developer',
+  // 2026-12-12: the second half was "Kathmandu Web Developer", which repeated
+  // /services/website-developer-nepal's "Web Developer in Kathmandu" and left
+  // out "development". This page ranked 6.0 for "ecommerce website developer"
+  // but 73–81 for "ecommerce website development in nepal", whose results are
+  // all service pages with "development" in the title.
+  'web-development': 'Ecommerce Website Developer in Nepal | Development in Kathmandu',
   'ai-search': 'AI SEO Expert in Nepal | AI Search Optimization Kathmandu',
   'cro-website-optimisation': 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
   'local-seo': 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
@@ -508,7 +513,9 @@ export default async function ServicePage({ params }: PageProps) {
    */
   const isEcommerceGrowth = service.slug === 'ecommerce-growth';
   const isPlatformPage = service.slug === PLATFORM_SLUG;
-  const ECOMMERCE_GROWTH_H1 = 'Ecommerce Growth Expert in Nepal';
+  // "(Kathmandu)" added 2026-12-12, the same pattern as the other service H1s,
+  // for "ecommerce growth expert in Kathmandu".
+  const ECOMMERCE_GROWTH_H1 = 'Ecommerce Growth Expert in Nepal (Kathmandu)';
 
   const linkedSlugs = SERVICE_LINKS[service.slug] ?? [];
   const curated = linkedSlugs.flatMap((slug) => allServices.filter((item) => item.slug === slug));
@@ -557,7 +564,9 @@ export default async function ServicePage({ params }: PageProps) {
   const pageDescription = isDigitalMarketing
     ? DM_SIDE_NOTE
     : service.slug === 'web-development'
-      ? 'Ecommerce website developer and designer in Nepal, based in Kathmandu. I build online stores, business websites and custom web apps with Shopify, WooCommerce, WordPress, React and Next.js: fast, SEO-ready and set up for eSewa, Khalti and cash on delivery.'
+      ? // 2026-12-12: ecommerce only. Business websites and web apps belong to
+        // /services/website-developer-nepal.
+        'Ecommerce website developer and designer in Nepal, based in Kathmandu. My ecommerce website development covers online stores on Shopify, WooCommerce or a custom React and Next.js build: fast, SEO-ready and set up for eSewa, Khalti and cash on delivery.'
       : service.slug === 'ai-search'
         ? 'AI SEO expert in Nepal, based in Kathmandu. I help businesses get cited in Google AI Overviews, ChatGPT, Perplexity and Copilot, starting with the Google rankings those answers draw on.'
         : service.shortDescription;
@@ -653,7 +662,7 @@ export default async function ServicePage({ params }: PageProps) {
     : isEcomMarketing
       ? 'I am an ecommerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, social media and WhatsApp campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
     : service.slug === 'web-development'
-      ? 'I help businesses in Kathmandu and across Nepal build modern, high-performing websites that combine clean design, seamless functionality, and SEO-friendly development to turn visitors into customers.'
+      ? 'I am an ecommerce website developer in Kathmandu. I build online stores for businesses across Nepal, with local payments, fast mobile pages and SEO built in, so the store is ready to sell from the day it launches.'
       : `I work with businesses in Kathmandu and across Nepal, and every project is planned around the goals of the business rather than a generic template, with one person accountable from the first call to the monthly report.`;
 
   /**
@@ -753,7 +762,10 @@ export default async function ServicePage({ params }: PageProps) {
                   // The names people search for this service by.
                   alternateName: [
                     'Ecommerce Website Developer in Nepal',
+                    'E-commerce Website Developer in Nepal',
                     'Ecommerce Website Developer in Kathmandu',
+                    'E-commerce Website Development in Nepal',
+                    'Ecommerce Website Development in Kathmandu',
                     'Online Store Development in Nepal',
                   ],
                   // 2026-12-09: the four published store packages, each a
@@ -807,6 +819,7 @@ export default async function ServicePage({ params }: PageProps) {
                   serviceType: 'Ecommerce Marketing',
                   alternateName: [
                     'Ecommerce Marketing Expert in Nepal',
+                    'E-commerce Marketing Expert in Nepal',
                     'Ecommerce Marketing Expert in Kathmandu',
                     'Ecommerce Marketing Services in Nepal',
                   ],
@@ -824,6 +837,34 @@ export default async function ServicePage({ params }: PageProps) {
                       unitText: 'MONTH',
                     },
                   },
+                }
+              : {}),
+            // 2026-12-12: these two still published their card titles ("SEO
+            // Services", "Ecommerce Growth Services") as the Service name.
+            // Named for the searches the pages target, like the three above;
+            // the starting price still comes from `serviceNode`.
+            ...(service.slug === 'seo-services'
+              ? {
+                  name: 'Ecommerce SEO Services in Nepal',
+                  serviceType: 'Ecommerce SEO',
+                  alternateName: [
+                    'Ecommerce SEO Expert in Nepal',
+                    'E-commerce SEO Expert in Nepal',
+                    'Ecommerce SEO Expert in Kathmandu',
+                    'E-commerce SEO Services in Kathmandu',
+                  ],
+                }
+              : {}),
+            ...(isEcommerceGrowth
+              ? {
+                  name: 'Ecommerce Growth Services in Nepal',
+                  serviceType: 'Ecommerce Growth Consulting',
+                  alternateName: [
+                    'Ecommerce Growth Expert in Nepal',
+                    'E-commerce Growth Expert in Nepal',
+                    'Ecommerce Growth Expert in Kathmandu',
+                    'Ecommerce Growth Specialist in Kathmandu',
+                  ],
                 }
               : {}),
           },

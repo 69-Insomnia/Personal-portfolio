@@ -20,7 +20,7 @@ import { blogPosts, getPostBySlug } from '@/data/blog';
 import { getImageAlt, getPost, getPosts, getProjects, getRedirect, getSeo, getServices, getSiteSettings } from '@/lib/content';
 import { relatedToPost } from '@/lib/related';
 import Link from 'next/link';
-import { POST_PRIMARY_SERVICE, SERVICE_ANCHORS } from '@/data/service-anchors';
+import { POST_ANCHOR_OVERRIDE, POST_PRIMARY_SERVICE, SERVICE_ANCHORS } from '@/data/service-anchors';
 import { AnswerBlock, FaqBlock, StatBlock } from '@/components/common/GeoBlocks';
 import { articleNode, customJsonLdNodes, definedTermNodes, definedTermSetNode, faqPageNode, webPageNode } from '@/lib/structured-data';
 import { postSEO, site } from '@/data/seo';
@@ -95,7 +95,11 @@ export default async function BlogPostPage({ params }: PageProps) {
 
   const primarySlug = POST_PRIMARY_SERVICE[post.slug];
   const primaryService = primarySlug && SERVICE_ANCHORS[primarySlug]
-    ? { slug: primarySlug, ...SERVICE_ANCHORS[primarySlug] }
+    ? {
+        slug: primarySlug,
+        ...SERVICE_ANCHORS[primarySlug],
+        anchor: POST_ANCHOR_OVERRIDE[post.slug] ?? SERVICE_ANCHORS[primarySlug].anchor,
+      }
     : null;
   const { services: relatedServices, projects: relatedProjects } = relatedToPost(post.slug, {
     services: allServices,
