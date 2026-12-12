@@ -1,0 +1,107 @@
+{
+  "url": "https://dipendraguragain.tech/work/drillthru",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "DrillThru Case Study | Web Development Kathmandu, Nepal",
+    "title_length": 55,
+    "title_count": 1,
+    "meta_description": "Agency website for DrillThru: web design, development, SEO and ads services presented with proof stats, a proven-framework process, a work showcase and",
+    "meta_description_length": 151,
+    "h1": [
+      "DrillThru"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://dipendraguragain.tech/work/drillthru",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow; googlebot: index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 6,
+      "missing_alt": 0,
+      "empty_alt": 2,
+      "missing_dimensions": 4,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 43,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 44,
+      "query_params": []
+    },
+    "html_bytes": 107905,
+    "dom": {
+      "nodes": 425,
+      "max_depth": 14,
+      "max_children": 49,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "DrillThru Case Study | Web Development Kathmandu, Nepal",
+      "og:description": "Agency website for DrillThru: web design, development, SEO and ads services presented with proof stats, a proven-framework process, a work showcase and",
+      "og:url": "https://dipendraguragain.tech/work/drillthru",
+      "og:site_name": "Dipendra Guragain",
+      "og:locale": "en_US",
+      "og:image": "https://dipendraguragain.tech/og-image.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "DrillThru Case Study | Web Development Kathmandu, Nepal",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 3,
+    "jsonld_invalid": 0,
+    "word_count": 717,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 1.0
+  },
+  "findings": [
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "4 of 6 images: /_next/image?url=%2Fimages%2Fproject-drillthru.png&w=3840..., /_next/image?url=%2Fimages%2Fblog-technical-seo-foundatio..., /_next/image?url=%2Fimages%2Fproject-resthru.png&w=3840&q=...",
+      "count": 4
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 0,
+    "total": 1,
+    "checks_run": 47
+  }
+}

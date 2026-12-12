@@ -39,11 +39,14 @@ import { getExperience, getSeo, getSiteSettings } from '@/lib/content';
  */
 
 /** Target queries for this route. Ignored by Google; see `buildMetadata`. */
+// 2026-12-12: the first four used to be the homepage's and the growth page's
+// target phrases; this page is about the person, so it now names him instead.
+// Mirrors the page/about seo_meta row.
 const KEYWORDS = [
-  'ecommerce expert in Nepal',
-  'ecommerce expert in Kathmandu',
-  'ecommerce growth specialist in Nepal',
-  'ecommerce SEO Nepal',
+  'about Dipendra Guragain',
+  'Dipendra Guragain Kathmandu',
+  'Dipendra Guragain ecommerce specialist',
+  'Dipendra Guragain SEO',
   'Shopify expert Nepal',
   'Google Ads and Meta Ads for ecommerce Nepal',
 ];

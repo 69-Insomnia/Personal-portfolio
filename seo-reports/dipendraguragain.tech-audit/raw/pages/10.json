@@ -1,0 +1,113 @@
+{
+  "url": "https://dipendraguragain.tech/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Ecommerce Website Developer vs Agency in Nepal: Who to Hire",
+    "title_length": 59,
+    "title_count": 1,
+    "meta_description": "Freelancer, agency or in-house developer for your online store in Nepal? An honest comparison of cost, risk and speed, plus 7 questions to ask before you hire.",
+    "meta_description_length": 159,
+    "h1": [
+      "Ecommerce Website Developer vs Agency vs Freelancer in Nepal: Which Should You Hire?"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://dipendraguragain.tech/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow; googlebot: index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 7,
+      "missing_alt": 0,
+      "empty_alt": 3,
+      "missing_dimensions": 3,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 46,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 92,
+      "query_params": []
+    },
+    "html_bytes": 144697,
+    "dom": {
+      "nodes": 587,
+      "max_depth": 15,
+      "max_children": 57,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Ecommerce Website Developer vs Agency in Nepal: Who to Hire",
+      "og:description": "Freelancer, agency or in-house developer for your online store in Nepal? An honest comparison of cost, risk and speed, plus 7 questions to ask before you hire.",
+      "og:url": "https://dipendraguragain.tech/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal",
+      "og:site_name": "Dipendra Guragain",
+      "og:locale": "en_US",
+      "og:image": "https://dipendraguragain.tech/og-image.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Ecommerce Website Developer vs Agency in Nepal: Who to Hire",
+      "og:type": "article"
+    },
+    "jsonld_blocks": 3,
+    "jsonld_invalid": 0,
+    "word_count": 1678,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 1.0
+  },
+  "findings": [
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "3 of 7 images: /_next/image?url=%2Fimages%2Fblog-ecommerce-developer-vs-..., /_next/image?url=%2Fimages%2Fblog-ecommerce-developer-vs-..., /_next/image?url=%2Fimages%2Fblog-shopify-woocommerce-cus...",
+      "count": 3
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on /_next/image?url=%2Fimages%2Fdipendra-avatar.jpg&w=64&q=75"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 0,
+    "total": 2,
+    "checks_run": 47
+  }
+}

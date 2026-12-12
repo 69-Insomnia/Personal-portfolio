@@ -1,0 +1,99 @@
+{
+  "url": "https://dipendraguragain.tech/services",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Ecommerce SEO, Web Dev & Ads Services in Kathmandu, Nepal",
+    "title_length": 57,
+    "title_count": 1,
+    "meta_description": "Ecommerce growth services in Kathmandu, Nepal: SEO, web development, Google Ads, Meta Ads and AI search optimization to grow your online store.",
+    "meta_description_length": 143,
+    "h1": [
+      "How I Can Help"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://dipendraguragain.tech/services",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow; googlebot: index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 2,
+      "missing_alt": 0,
+      "empty_alt": 2,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 55,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 38,
+      "query_params": []
+    },
+    "html_bytes": 155738,
+    "dom": {
+      "nodes": 727,
+      "max_depth": 14,
+      "max_children": 48,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Ecommerce SEO, Web Dev & Ads Services in Kathmandu, Nepal",
+      "og:description": "Ecommerce growth services in Kathmandu, Nepal: SEO, web development, Google Ads, Meta Ads and AI search optimization to grow your online store.",
+      "og:url": "https://dipendraguragain.tech/services",
+      "og:site_name": "Dipendra Guragain",
+      "og:locale": "en_US",
+      "og:image": "https://dipendraguragain.tech/og-image.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Ecommerce SEO, Web Dev & Ads Services in Kathmandu, Nepal",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 3,
+    "jsonld_invalid": 0,
+    "word_count": 1494,
+    "words_measured": true,
+    "title_relevance": 0.88,
+    "description_relevance": 1.0
+  },
+  "findings": [],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0,
+    "total": 0,
+    "checks_run": 47
+  }
+}

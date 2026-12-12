@@ -1,0 +1,1943 @@
+{
+  "meta": {
+    "start_url": "https://dipendraguragain.tech/",
+    "canonical_host": "dipendraguragain.tech",
+    "pages_crawled": 59,
+    "max_pages": 200,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 59,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 59
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://dipendraguragain.tech/contact"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://dipendraguragain.tech/",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/about",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/contact",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/pricing",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/services",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/services/ai-search",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/services/ecommerce-growth",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/services/google-ads",
+        "inlinks": 58
+      },
+      {
+        "url": "https://dipendraguragain.tech/services/meta-ads",
+        "inlinks": 58
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://dipendraguragain.tech/blog/restaurant-qr-ordering-system-nepal",
+        "inlinks": 2
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/what-does-an-ecommerce-growth-expert-do-nepal",
+        "inlinks": 2
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/best-ecommerce-marketing-for-small-businesses-2026",
+        "inlinks": 3
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/daraz-vs-own-ecommerce-website-nepal",
+        "inlinks": 3
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-business",
+        "inlinks": 3
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/how-to-start-online-store-nepal",
+        "inlinks": 3
+      },
+      {
+        "url": "https://dipendraguragain.tech/technologies/laravel",
+        "inlinks": 4
+      },
+      {
+        "url": "https://dipendraguragain.tech/technologies/nodejs",
+        "inlinks": 4
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/digital-marketing-expert-nepal",
+        "inlinks": 5
+      },
+      {
+        "url": "https://dipendraguragain.tech/blog/geo-vs-seo-how-to-get-your-website-cited-by-ai-search",
+        "inlinks": 5
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://dipendraguragain.tech/",
+      "final_url": "https://dipendraguragain.tech/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "Ecommerce Expert in Nepal | Ecommerce Specialist in Kathmandu",
+      "title_len": 61,
+      "meta_description": "Dipendra Guragain is an ecommerce specialist in Nepal and an ecommerce expert in Kathmandu helping online stores grow with SEO, Google Ads, Meta Ads and CRO.",
+      "desc_len": 157,
+      "h1": [
+        "Ecommerce expert in Nepal & KathmanduStores that rank,convert, and grow."
+      ],
+      "h1_count": 1,
+      "word_count": 3377,
+      "canonical": "https://dipendraguragain.tech",
+      "inlinks": 58,
+      "outlinks": 48,
+      "images_total": 61,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "ProfilePage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/about",
+      "final_url": "https://dipendraguragain.tech/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About Dipendra Guragain | Ecommerce & SEO Specialist",
+      "title_len": 52,
+      "meta_description": "Dipendra Guragain is an ecommerce and SEO specialist based in Kathmandu: his background, the stores he has grown, how he works, and what he is like to work with.",
+      "desc_len": 161,
+      "h1": [
+        "Web Development, SEO,Marketing & Ecommerce Growth,All in One."
+      ],
+      "h1_count": 1,
+      "word_count": 976,
+      "canonical": "https://dipendraguragain.tech/about",
+      "inlinks": 58,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "AboutPage",
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog",
+      "final_url": "https://dipendraguragain.tech/blog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "SEO & Ecommerce Insights in Nepal | Dipendra Guragain",
+      "title_len": 53,
+      "meta_description": "Practical SEO, GEO and ecommerce guides from Kathmandu for Nepal businesses, covering technical SEO, AI search, online-store strategy and paid campaigns.",
+      "desc_len": 153,
+      "h1": [
+        "Things I'm Learning, Building & Sharing"
+      ],
+      "h1_count": 1,
+      "word_count": 1450,
+      "canonical": "https://dipendraguragain.tech/blog",
+      "inlinks": 58,
+      "outlinks": 40,
+      "images_total": 28,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/best-ecommerce-marketing-for-small-businesses-2026",
+      "final_url": "https://dipendraguragain.tech/blog/best-ecommerce-marketing-for-small-businesses-2026",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Marketing in Nepal: 10 Small Business Strategies",
+      "title_len": 58,
+      "meta_description": "Ecommerce marketing in Nepal: 10 strategies for small online stores, built for cash on delivery, eSewa, Khalti, WhatsApp buyers and Dashain sales.",
+      "desc_len": 146,
+      "h1": [
+        "Ecommerce Marketing in Nepal: 10 Strategies for Small Businesses"
+      ],
+      "h1_count": 1,
+      "word_count": 2958,
+      "canonical": "https://dipendraguragain.tech/blog/best-ecommerce-marketing-for-small-businesses-2026",
+      "inlinks": 3,
+      "outlinks": 18,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/daraz-vs-own-ecommerce-website-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/daraz-vs-own-ecommerce-website-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Daraz vs Your Own Ecommerce Website in Nepal: Where to Sell",
+      "title_len": 59,
+      "meta_description": "Sell on Daraz, build your own online store, or both? A fair comparison of cost, control, customers and risk for Nepali sellers, with a plan for each stage.",
+      "desc_len": 155,
+      "h1": [
+        "Daraz vs Your Own Ecommerce Website in Nepal: Where Should You Sell?"
+      ],
+      "h1_count": 1,
+      "word_count": 1233,
+      "canonical": "https://dipendraguragain.tech/blog/daraz-vs-own-ecommerce-website-nepal",
+      "inlinks": 3,
+      "outlinks": 19,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/digital-marketing-expert-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/digital-marketing-expert-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Digital Marketing Expert in Nepal | Kathmandu Guide 2026",
+      "title_len": 56,
+      "meta_description": "How to find and hire a digital marketing expert in Nepal: what they do, what it costs in Kathmandu, 8 questions to ask and red flags to avoid.",
+      "desc_len": 142,
+      "h1": [
+        "Digital Marketing Expert in Nepal: How to Find and Hire the Right Digital Marketing Specialist in Kathmandu (2026 Guide)"
+      ],
+      "h1_count": 1,
+      "word_count": 2209,
+      "canonical": "https://dipendraguragain.tech/blog/digital-marketing-expert-nepal",
+      "inlinks": 5,
+      "outlinks": 18,
+      "images_total": 8,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/ecommerce-one-system",
+      "final_url": "https://dipendraguragain.tech/blog/ecommerce-one-system",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Is One System, Not Four Channels in Kathmandu",
+      "title_len": 55,
+      "meta_description": "The storefront, the search result, the ad and the report get optimised in separate rooms by separate people. The customer only ever experiences them together.",
+      "desc_len": 158,
+      "h1": [
+        "Ecommerce Is One System, Not Four Channels"
+      ],
+      "h1_count": 1,
+      "word_count": 650,
+      "canonical": "https://dipendraguragain.tech/blog/ecommerce-one-system",
+      "inlinks": 6,
+      "outlinks": 17,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/ecommerce-seo-checklist-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/ecommerce-seo-checklist-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce SEO Checklist for Nepal: Pages, Keywords, Local",
+      "title_len": 57,
+      "meta_description": "An ecommerce SEO checklist for Nepali online stores: keyword research in English and Nepali, category and product pages, technical SEO, local search and tracking.",
+      "desc_len": 162,
+      "h1": [
+        "Ecommerce SEO Checklist for Nepali Online Stores: Product Pages, Categories and Local Search"
+      ],
+      "h1_count": 1,
+      "word_count": 1523,
+      "canonical": "https://dipendraguragain.tech/blog/ecommerce-seo-checklist-nepal",
+      "inlinks": 10,
+      "outlinks": 18,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/ecommerce-website-cost-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/ecommerce-website-cost-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Website Cost in Nepal | Ecommerce Website Developer",
+      "title_len": 61,
+      "meta_description": "Ecommerce website cost in Nepal for 2026, from an ecommerce website developer in Nepal: Shopify, WooCommerce and custom store prices from NPR 60,000.",
+      "desc_len": 149,
+      "h1": [
+        "How Much Does an Ecommerce Website Cost in Nepal? (2026 Price Guide)"
+      ],
+      "h1_count": 1,
+      "word_count": 1656,
+      "canonical": "https://dipendraguragain.tech/blog/ecommerce-website-cost-nepal",
+      "inlinks": 15,
+      "outlinks": 21,
+      "images_total": 9,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Website Developer vs Agency in Nepal: Who to Hire",
+      "title_len": 59,
+      "meta_description": "Freelancer, agency or in-house developer for your online store in Nepal? An honest comparison of cost, risk and speed, plus 7 questions to ask before you hire.",
+      "desc_len": 159,
+      "h1": [
+        "Ecommerce Website Developer vs Agency vs Freelancer in Nepal: Which Should You Hire?"
+      ],
+      "h1_count": 1,
+      "word_count": 1700,
+      "canonical": "https://dipendraguragain.tech/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal",
+      "inlinks": 8,
+      "outlinks": 17,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/ecommerce-website-development-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/ecommerce-website-development-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Website Development in Nepal: Step-by-Step (2026)",
+      "title_len": 59,
+      "meta_description": "How ecommerce website development works in Nepal: planning, platform, design, eSewa, Khalti and COD checkout, SEO, testing and launch, with a real store build.",
+      "desc_len": 159,
+      "h1": [
+        "Ecommerce Website Development in Nepal: The Step-by-Step Process (2026)"
+      ],
+      "h1_count": 1,
+      "word_count": 2439,
+      "canonical": "https://dipendraguragain.tech/blog/ecommerce-website-development-nepal",
+      "inlinks": 17,
+      "outlinks": 22,
+      "images_total": 9,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/ecommerce-website-features-checklist-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/ecommerce-website-features-checklist-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Website Checklist for Nepal: 20 Must-Have Features",
+      "title_len": 60,
+      "meta_description": "The 20 features an ecommerce website in Nepal needs before launch: COD and eSewa or Khalti, delivery rates, fast mobile pages, trust, SEO and tracking.",
+      "desc_len": 151,
+      "h1": [
+        "Ecommerce Website Checklist for Nepal: 20 Features Your Online Store Needs"
+      ],
+      "h1_count": 1,
+      "word_count": 1187,
+      "canonical": "https://dipendraguragain.tech/blog/ecommerce-website-features-checklist-nepal",
+      "inlinks": 6,
+      "outlinks": 20,
+      "images_total": 8,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/esewa-khalti-payment-integration-guide",
+      "final_url": "https://dipendraguragain.tech/blog/esewa-khalti-payment-integration-guide",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "eSewa & Khalti Payment Integration for Websites in Nepal",
+      "title_len": 56,
+      "meta_description": "How to add eSewa, Khalti and Fonepay to your website in Nepal: what each provider needs, how the payment flow works, the mistakes that lose orders, and what it costs.",
+      "desc_len": 166,
+      "h1": [
+        "eSewa and Khalti Payment Integration for Your Website: A Practical Guide for Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1536,
+      "canonical": "https://dipendraguragain.tech/blog/esewa-khalti-payment-integration-guide",
+      "inlinks": 13,
+      "outlinks": 19,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/geo-vs-seo-how-to-get-your-website-cited-by-ai-search",
+      "final_url": "https://dipendraguragain.tech/blog/geo-vs-seo-how-to-get-your-website-cited-by-ai-search",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "GEO vs SEO: How to Get Your Website Cited by AI Search",
+      "title_len": 54,
+      "meta_description": "AI search tools answer questions directly instead of listing links. Here is how GEO differs from SEO, and what to change so your pages get cited.",
+      "desc_len": 145,
+      "h1": [
+        "GEO vs SEO: How to Get Your Website Cited by AI Search"
+      ],
+      "h1_count": 1,
+      "word_count": 751,
+      "canonical": "https://dipendraguragain.tech/blog/geo-vs-seo-how-to-get-your-website-cited-by-ai-search",
+      "inlinks": 5,
+      "outlinks": 16,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "HowTo",
+        "Person",
+        "ProfessionalService",
+        "TechArticle",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/google-ads-vs-meta-ads-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/google-ads-vs-meta-ads-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Ads vs Meta Ads in Kathmandu, Nepal: Which to Start",
+      "title_len": 58,
+      "meta_description": "Google Ads or Meta Ads first? A plain-English comparison for small businesses in Nepal: how each works, when to use which, and how to test on a small budget.",
+      "desc_len": 157,
+      "h1": [
+        "Google Ads vs Meta Ads for Small Businesses in Nepal: Which Should You Start With?"
+      ],
+      "h1_count": 1,
+      "word_count": 1431,
+      "canonical": "https://dipendraguragain.tech/blog/google-ads-vs-meta-ads-nepal",
+      "inlinks": 7,
+      "outlinks": 19,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/hire-ecommerce-website-developer-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/hire-ecommerce-website-developer-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Hire an Ecommerce Website Developer in Nepal: 10 Questions",
+      "title_len": 58,
+      "meta_description": "Ten questions to ask before hiring an ecommerce website developer in Nepal, the red flags to avoid, and what a fair written quote for an online store includes.",
+      "desc_len": 159,
+      "h1": [
+        "How to Hire an Ecommerce Website Developer in Nepal: 10 Questions to Ask"
+      ],
+      "h1_count": 1,
+      "word_count": 1333,
+      "canonical": "https://dipendraguragain.tech/blog/hire-ecommerce-website-developer-nepal",
+      "inlinks": 6,
+      "outlinks": 20,
+      "images_total": 9,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/hotel-website-direct-bookings-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/hotel-website-direct-bookings-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Hotel Website & SEO in Nepal: Get More Direct Bookings",
+      "title_len": 54,
+      "meta_description": "How hotels, homestays and serviced apartments in Nepal can win more direct bookings and pay less OTA commission: website, Google Business Profile and offers.",
+      "desc_len": 157,
+      "h1": [
+        "Hotel Website and SEO in Nepal: How to Get More Direct Bookings"
+      ],
+      "h1_count": 1,
+      "word_count": 1135,
+      "canonical": "https://dipendraguragain.tech/blog/hotel-website-direct-bookings-nepal",
+      "inlinks": 7,
+      "outlinks": 20,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/how-long-does-seo-take",
+      "final_url": "https://dipendraguragain.tech/blog/how-long-does-seo-take",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "How Long Does SEO Take? An Honest Timeline for 2026",
+      "title_len": 51,
+      "meta_description": "How long SEO takes to show results, what to expect month by month, why new sites take longer, and how to tell if SEO is working before traffic arrives.",
+      "desc_len": 151,
+      "h1": [
+        "How Long Does SEO Take? An Honest Timeline for New and Existing Websites"
+      ],
+      "h1_count": 1,
+      "word_count": 1050,
+      "canonical": "https://dipendraguragain.tech/blog/how-long-does-seo-take",
+      "inlinks": 6,
+      "outlinks": 17,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/how-meta-ads-work-2026",
+      "final_url": "https://dipendraguragain.tech/blog/how-meta-ads-work-2026",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "How Meta Ads Work in 2026: Complete Beginner Guide",
+      "title_len": 50,
+      "meta_description": "Learn how Meta ads work in 2026: the auction, Andromeda, Advantage+, targeting, creative, tracking and costs, plus a step-by-step launch guide.",
+      "desc_len": 143,
+      "h1": [
+        "How Meta Ads Work in 2026: A Complete Beginner Guide"
+      ],
+      "h1_count": 1,
+      "word_count": 1882,
+      "canonical": "https://dipendraguragain.tech/blog/how-meta-ads-work-2026",
+      "inlinks": 5,
+      "outlinks": 16,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-business",
+      "final_url": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-business",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "How to Grow an E-commerce Business in 2026: A Complete Guide",
+      "title_len": 60,
+      "meta_description": "Learn how to grow an e-commerce business in 2026 with a 6-step plan covering profit, traffic, AI search visibility, conversion, order value, and retention.",
+      "desc_len": 155,
+      "h1": [
+        "How to Grow an E-commerce Business in 2026: A Complete Guide"
+      ],
+      "h1_count": 1,
+      "word_count": 2761,
+      "canonical": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-business",
+      "inlinks": 3,
+      "outlinks": 16,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-in-nepal-2026",
+      "final_url": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-in-nepal-2026",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "How to Grow Ecommerce in Nepal in 2026 | Ecommerce Expert",
+      "title_len": 57,
+      "meta_description": "How to grow ecommerce in Nepal in 2026: legal setup, eSewa and Khalti, delivery, SEO, AI search and ads, from an ecommerce expert in Nepal Based in Kathmandu.",
+      "desc_len": 158,
+      "h1": [
+        "How to Grow Ecommerce in Nepal in 2026: The Complete Step-by-Step Guide from an Ecommerce Expert in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 4198,
+      "canonical": "https://dipendraguragain.tech/blog/how-to-grow-ecommerce-in-nepal-2026",
+      "inlinks": 8,
+      "outlinks": 17,
+      "images_total": 8,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/how-to-start-online-store-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/how-to-start-online-store-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "How to Start an Online Store in Nepal: 2026 Step-by-Step",
+      "title_len": 56,
+      "meta_description": "Start selling online in Nepal: registration, choosing products, building the store, eSewa and Khalti payments, delivery and getting your first customers.",
+      "desc_len": 153,
+      "h1": [
+        "How to Start an Online Store in Nepal: A Step-by-Step Guide for 2026"
+      ],
+      "h1_count": 1,
+      "word_count": 1399,
+      "canonical": "https://dipendraguragain.tech/blog/how-to-start-online-store-nepal",
+      "inlinks": 3,
+      "outlinks": 22,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/meta-ads-whatsapp-chats-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/meta-ads-whatsapp-chats-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Meta Ads That Start WhatsApp Chats for $0.09 in Nepal",
+      "title_len": 53,
+      "meta_description": "How three boosted reels started 306 WhatsApp chats for $0.09 each for a Kathmandu camera store \u2014 a real Meta Ads messaging case study from Nepal.",
+      "desc_len": 145,
+      "h1": [
+        "Meta Ads That Start WhatsApp Chats for $0.09 in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1973,
+      "canonical": "https://dipendraguragain.tech/blog/meta-ads-whatsapp-chats-nepal",
+      "inlinks": 8,
+      "outlinks": 16,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/restaurant-qr-ordering-system-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/restaurant-qr-ordering-system-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Restaurant QR Ordering & Management System in Nepal",
+      "title_len": 51,
+      "meta_description": "What a restaurant QR ordering and management system in Nepal should do: table ordering, kitchen tickets, IRD billing, eSewa and Khalti, inventory and reports.",
+      "desc_len": 158,
+      "h1": [
+        "Restaurant QR Ordering and Management Systems in Nepal: What to Look For"
+      ],
+      "h1_count": 1,
+      "word_count": 1013,
+      "canonical": "https://dipendraguragain.tech/blog/restaurant-qr-ordering-system-nepal",
+      "inlinks": 2,
+      "outlinks": 19,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify vs WooCommerce vs Custom Store in Kathmandu, Nepal",
+      "title_len": 58,
+      "meta_description": "Shopify, WooCommerce or a custom-built store for Nepal? Compare local payments, running costs, control and SEO, and find out which one fits your business.",
+      "desc_len": 154,
+      "h1": [
+        "Shopify vs WooCommerce vs a Custom Store: Which Is Best for an Online Store in Nepal?"
+      ],
+      "h1_count": 1,
+      "word_count": 1434,
+      "canonical": "https://dipendraguragain.tech/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal",
+      "inlinks": 12,
+      "outlinks": 18,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/technical-seo-foundations",
+      "final_url": "https://dipendraguragain.tech/blog/technical-seo-foundations",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Before You Write Another Blog Post, Fix These Technical",
+      "title_len": 55,
+      "meta_description": "Sites that \"need more content\" usually need their existing pages to be crawlable, fast and unambiguous first. Here is the order I check things in, and why",
+      "desc_len": 154,
+      "h1": [
+        "Before You Write Another Blog Post, Fix These Technical Basics"
+      ],
+      "h1_count": 1,
+      "word_count": 1021,
+      "canonical": "https://dipendraguragain.tech/blog/technical-seo-foundations",
+      "inlinks": 10,
+      "outlinks": 17,
+      "images_total": 8,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/what-does-an-ecommerce-growth-expert-do-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/what-does-an-ecommerce-growth-expert-do-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "What Does an Ecommerce Growth Expert Do? (Nepal Guide)",
+      "title_len": 54,
+      "meta_description": "What an ecommerce growth expert actually does for an online store in Nepal, how it differs from a marketer or developer, and the signs your store needs one.",
+      "desc_len": 156,
+      "h1": [
+        "What Does an Ecommerce Growth Expert Do? A Plain-English Guide for Nepali Store Owners"
+      ],
+      "h1_count": 1,
+      "word_count": 1389,
+      "canonical": "https://dipendraguragain.tech/blog/what-does-an-ecommerce-growth-expert-do-nepal",
+      "inlinks": 2,
+      "outlinks": 18,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/whatsapp-booking-site",
+      "final_url": "https://dipendraguragain.tech/blog/whatsapp-booking-site",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Why I Put WhatsApp at the Centre of a Booking Site",
+      "title_len": 50,
+      "meta_description": "A booking form asks a guest to trust a strange site with their dates. WhatsApp asks them to do what they already do all day. On a recent hospitality build the second\u2026",
+      "desc_len": 166,
+      "h1": [
+        "Why I Put WhatsApp at the Centre of a Booking Site"
+      ],
+      "h1_count": 1,
+      "word_count": 767,
+      "canonical": "https://dipendraguragain.tech/blog/whatsapp-booking-site",
+      "inlinks": 5,
+      "outlinks": 17,
+      "images_total": 8,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/blog/whatsapp-marketing-automation-nepal",
+      "final_url": "https://dipendraguragain.tech/blog/whatsapp-marketing-automation-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Marketing in Nepal | Expert in Kathmandu",
+      "title_len": 49,
+      "meta_description": "WhatsApp marketing in Nepal and Kathmandu: Business API automation for enquiries, orders, eSewa and Khalti payments, COD and delivery updates. Full guide.",
+      "desc_len": 154,
+      "h1": [
+        "WhatsApp Marketing in Nepal: Automation & Business API Guide from a WhatsApp Marketing Expert in Kathmandu"
+      ],
+      "h1_count": 1,
+      "word_count": 3085,
+      "canonical": "https://dipendraguragain.tech/blog/whatsapp-marketing-automation-nepal",
+      "inlinks": 5,
+      "outlinks": 18,
+      "images_total": 7,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/contact",
+      "final_url": "https://dipendraguragain.tech/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact Dipendra | Ecommerce SEO in Kathmandu, Nepal",
+      "title_len": 52,
+      "meta_description": "Contact Dipendra Guragain in Kathmandu about ecommerce SEO, website development or paid ads. Share your project goals and get a practical next step.",
+      "desc_len": 148,
+      "h1": [
+        "Tell me what you're trying to build."
+      ],
+      "h1_count": 1,
+      "word_count": 162,
+      "canonical": "https://dipendraguragain.tech/contact",
+      "inlinks": 58,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/pricing",
+      "final_url": "https://dipendraguragain.tech/pricing",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "SEO, Web Dev & Ads Pricing in Nepal | Dipendra Guragain",
+      "title_len": 55,
+      "meta_description": "SEO, website and ecommerce costs in Nepal depend on project scope. See what each service includes, typical timelines and how to request a tailored quote.",
+      "desc_len": 153,
+      "h1": [
+        "What SEO, Web Development and Ads Cost in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1109,
+      "canonical": "https://dipendraguragain.tech/pricing",
+      "inlinks": 58,
+      "outlinks": 14,
+      "images_total": 2,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "OfferCatalog",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services",
+      "final_url": "https://dipendraguragain.tech/services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce SEO, Web Dev & Ads Services in Kathmandu, Nepal",
+      "title_len": 57,
+      "meta_description": "Ecommerce growth services in Kathmandu, Nepal: SEO, web development, Google Ads, Meta Ads and AI search optimization to grow your online store.",
+      "desc_len": 143,
+      "h1": [
+        "How I Can Help"
+      ],
+      "h1_count": 1,
+      "word_count": 1551,
+      "canonical": "https://dipendraguragain.tech/services",
+      "inlinks": 58,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/ai-search",
+      "final_url": "https://dipendraguragain.tech/services/ai-search",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "AI SEO Expert in Nepal | AI Search Optimization Kathmandu",
+      "title_len": 57,
+      "meta_description": "AI SEO expert in Nepal: get your business cited in Google AI Overviews, ChatGPT and Perplexity with rankings, clear answers and schema. From NPR 10,000.",
+      "desc_len": 152,
+      "h1": [
+        "AI SEO Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 1839,
+      "canonical": "https://dipendraguragain.tech/services/ai-search",
+      "inlinks": 58,
+      "outlinks": 16,
+      "images_total": 5,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/cro-website-optimisation",
+      "final_url": "https://dipendraguragain.tech/services/cro-website-optimisation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "CRO Expert in Nepal | Conversion Optimization Kathmandu",
+      "title_len": 55,
+      "meta_description": "Conversion rate optimization and website optimisation in Nepal: audits, speed fixes and tested changes that turn more visitors into customers.",
+      "desc_len": 142,
+      "h1": [
+        "CRO Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 1195,
+      "canonical": "https://dipendraguragain.tech/services/cro-website-optimisation",
+      "inlinks": 8,
+      "outlinks": 16,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/digital-marketing",
+      "final_url": "https://dipendraguragain.tech/services/digital-marketing",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Digital Marketing Expert in Nepal | Kathmandu Specialist",
+      "title_len": 56,
+      "meta_description": "Hire a digital marketing expert in Nepal and Kathmandu for SEO, Google & Meta Ads, content and CRO, run as one strategy. Free first review. WhatsApp 9840814142.",
+      "desc_len": 160,
+      "h1": [
+        "Digital Marketing Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 2191,
+      "canonical": "https://dipendraguragain.tech/services/digital-marketing",
+      "inlinks": 10,
+      "outlinks": 20,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/ecommerce-growth",
+      "final_url": "https://dipendraguragain.tech/services/ecommerce-growth",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Growth Expert in Nepal | Specialist in Kathmandu",
+      "title_len": 58,
+      "meta_description": "Ecommerce expert in Nepal and ecommerce specialist in Nepal, Kathmandu: storefront, SEO, ads and analytics run as one growth system, not four separate projects.",
+      "desc_len": 160,
+      "h1": [
+        "Ecommerce Growth Expert in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1577,
+      "canonical": "https://dipendraguragain.tech/services/ecommerce-growth",
+      "inlinks": 58,
+      "outlinks": 21,
+      "images_total": 7,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/ecommerce-marketing",
+      "final_url": "https://dipendraguragain.tech/services/ecommerce-marketing",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Marketing Expert in Nepal | Kathmandu",
+      "title_len": 47,
+      "meta_description": "Hire an ecommerce marketing expert in Nepal and Kathmandu: Meta and Google Ads, social and WhatsApp campaigns for online stores. From NPR 15,000 a month.",
+      "desc_len": 153,
+      "h1": [
+        "Ecommerce Marketing Expert in Nepal, Kathmandu"
+      ],
+      "h1_count": 1,
+      "word_count": 2241,
+      "canonical": "https://dipendraguragain.tech/services/ecommerce-marketing",
+      "inlinks": 9,
+      "outlinks": 21,
+      "images_total": 8,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/google-ads",
+      "final_url": "https://dipendraguragain.tech/services/google-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Ads Expert in Nepal | Ads Management Kathmandu",
+      "title_len": 53,
+      "meta_description": "Google Ads expert in Nepal and Kathmandu: Search, Shopping, Performance Max and remarketing campaigns with verified conversion tracking and monthly reports.",
+      "desc_len": 156,
+      "h1": [
+        "Google Ads Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 1589,
+      "canonical": "https://dipendraguragain.tech/services/google-ads",
+      "inlinks": 58,
+      "outlinks": 19,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/local-seo",
+      "final_url": "https://dipendraguragain.tech/services/local-seo",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Local SEO Expert in Nepal | Google Maps SEO Kathmandu",
+      "title_len": 53,
+      "meta_description": "Local SEO in Nepal and Kathmandu: Google Business Profile, Google Maps visibility, local pages and reviews for businesses that serve a place.",
+      "desc_len": 141,
+      "h1": [
+        "Local SEO Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 1114,
+      "canonical": "https://dipendraguragain.tech/services/local-seo",
+      "inlinks": 8,
+      "outlinks": 15,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/meta-ads",
+      "final_url": "https://dipendraguragain.tech/services/meta-ads",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Meta Ads Expert in Nepal | Facebook Ads Expert Kathmandu",
+      "title_len": 56,
+      "meta_description": "Meta Ads expert in Nepal and Kathmandu: Facebook and Instagram ads for leads, WhatsApp chats and sales, with tracking set up first and a monthly report.",
+      "desc_len": 152,
+      "h1": [
+        "Meta Ads Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 1605,
+      "canonical": "https://dipendraguragain.tech/services/meta-ads",
+      "inlinks": 58,
+      "outlinks": 18,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/seo-services",
+      "final_url": "https://dipendraguragain.tech/services/seo-services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce SEO Expert in Nepal | SEO Services Kathmandu",
+      "title_len": 54,
+      "meta_description": "Hire an ecommerce SEO expert in Kathmandu: technical SEO, product pages and content that grew Nano Store to 15,000+ monthly visits. From NPR 15,000.",
+      "desc_len": 148,
+      "h1": [
+        "Ecommerce SEO Expert in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 2054,
+      "canonical": "https://dipendraguragain.tech/services/seo-services",
+      "inlinks": 58,
+      "outlinks": 20,
+      "images_total": 9,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/shopify-woocommerce-wordpress",
+      "final_url": "https://dipendraguragain.tech/services/shopify-woocommerce-wordpress",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Shopify, WooCommerce & WordPress Development in Nepal: Prices",
+      "title_len": 61,
+      "meta_description": "Shopify and WooCommerce stores from NPR 60,000, WordPress sites from NPR 40,000, with eSewa, Khalti and COD set up. See what each package includes.",
+      "desc_len": 147,
+      "h1": [
+        "Shopify, WooCommerce & WordPress Developer in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 3247,
+      "canonical": "https://dipendraguragain.tech/services/shopify-woocommerce-wordpress",
+      "inlinks": 11,
+      "outlinks": 18,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/web-development",
+      "final_url": "https://dipendraguragain.tech/services/web-development",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Ecommerce Website Developer in Nepal | Kathmandu Web Developer",
+      "title_len": 62,
+      "meta_description": "Ecommerce website developer in Nepal and Kathmandu building online stores on Shopify and WooCommerce with eSewa, Khalti and COD. Stores from NPR 60,000.",
+      "desc_len": 152,
+      "h1": [
+        "Ecommerce Website Developer in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 4128,
+      "canonical": "https://dipendraguragain.tech/services/web-development",
+      "inlinks": 58,
+      "outlinks": 36,
+      "images_total": 17,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "DefinedTerm",
+        "DefinedTermSet",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/services/website-developer-nepal",
+      "final_url": "https://dipendraguragain.tech/services/website-developer-nepal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Website Developer in Nepal | Web Developer in Kathmandu",
+      "title_len": 55,
+      "meta_description": "Website developer in Nepal and Kathmandu building fast business websites on WordPress, React and Next.js, with SEO, WhatsApp and tracking. From NPR 40,000.",
+      "desc_len": 155,
+      "h1": [
+        "Website Developer in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 2268,
+      "canonical": "https://dipendraguragain.tech/services/website-developer-nepal",
+      "inlinks": 58,
+      "outlinks": 26,
+      "images_total": 11,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/laravel",
+      "final_url": "https://dipendraguragain.tech/technologies/laravel",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Laravel Developer in Nepal | PHP Web App Development",
+      "title_len": 52,
+      "meta_description": "Laravel and PHP developer in Nepal and Kathmandu. Admin panels, CRMs and business systems with user roles and reports. Packages from NPR 40,000.",
+      "desc_len": 144,
+      "h1": [
+        "Laravel Developer in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1094,
+      "canonical": "https://dipendraguragain.tech/technologies/laravel",
+      "inlinks": 4,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/nextjs",
+      "final_url": "https://dipendraguragain.tech/technologies/nextjs",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Next.js Developer in Nepal | Next.js Development Kathmandu",
+      "title_len": 58,
+      "meta_description": "Next.js developer in Nepal and Kathmandu. Fast, SEO-ready websites, blogs and online stores with server-rendered pages. Packages from NPR 40,000.",
+      "desc_len": 145,
+      "h1": [
+        "Next.js Developer in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1097,
+      "canonical": "https://dipendraguragain.tech/technologies/nextjs",
+      "inlinks": 5,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/nodejs",
+      "final_url": "https://dipendraguragain.tech/technologies/nodejs",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Node.js Developer in Nepal | Backend & API Development",
+      "title_len": 54,
+      "meta_description": "Node.js developer in Nepal and Kathmandu. Backends, APIs, eSewa and Khalti payment integration, SMS and automation. Packages from NPR 40,000.",
+      "desc_len": 141,
+      "h1": [
+        "Node.js Developer in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1061,
+      "canonical": "https://dipendraguragain.tech/technologies/nodejs",
+      "inlinks": 4,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/react",
+      "final_url": "https://dipendraguragain.tech/technologies/react",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "React Developer in Nepal | React Web Apps Kathmandu",
+      "title_len": 51,
+      "meta_description": "React developer in Nepal and Kathmandu. Fast web apps, dashboards and interactive tools with clean API integration. Packages from NPR 40,000.",
+      "desc_len": 141,
+      "h1": [
+        "React Developer in Nepal"
+      ],
+      "h1_count": 1,
+      "word_count": 1061,
+      "canonical": "https://dipendraguragain.tech/technologies/react",
+      "inlinks": 5,
+      "outlinks": 17,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/shopify",
+      "final_url": "https://dipendraguragain.tech/technologies/shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Shopify Developer in Nepal | Shopify Expert in Kathmandu",
+      "title_len": 56,
+      "meta_description": "Shopify developer in Nepal and Shopify website developer in Kathmandu. Stores with eSewa, Khalti, COD, SEO and fast pages, from NPR 60,000 Based in Kathmandu, Nepal.",
+      "desc_len": 165,
+      "h1": [
+        "Shopify Developer in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 2757,
+      "canonical": "https://dipendraguragain.tech/technologies/shopify",
+      "inlinks": 6,
+      "outlinks": 21,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/woocommerce",
+      "final_url": "https://dipendraguragain.tech/technologies/woocommerce",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WooCommerce Developer in Nepal | WooCommerce Expert Kathmandu",
+      "title_len": 61,
+      "meta_description": "WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. Hire a freelance WooCommerce developer for stores with eSewa, Khalti, Fonepay and SEO.",
+      "desc_len": 165,
+      "h1": [
+        "WooCommerce Developer in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 2517,
+      "canonical": "https://dipendraguragain.tech/technologies/woocommerce",
+      "inlinks": 7,
+      "outlinks": 21,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/technologies/wordpress",
+      "final_url": "https://dipendraguragain.tech/technologies/wordpress",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WordPress Developer in Nepal | WordPress Expert Kathmandu",
+      "title_len": 57,
+      "meta_description": "WordPress developer in Nepal and WordPress website developer in Kathmandu. Hire a freelance WordPress developer for fast, SEO-ready websites your team can edit.",
+      "desc_len": 160,
+      "h1": [
+        "WordPress Developer in Nepal (Kathmandu)"
+      ],
+      "h1_count": 1,
+      "word_count": 2128,
+      "canonical": "https://dipendraguragain.tech/technologies/wordpress",
+      "inlinks": 5,
+      "outlinks": 20,
+      "images_total": 3,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Person",
+        "ProfessionalService",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work",
+      "final_url": "https://dipendraguragain.tech/work",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Web & Ecommerce Projects in Nepal | Dipendra Guragain",
+      "title_len": 53,
+      "meta_description": "Selected web and ecommerce client projects for Nepal businesses, with project scope, build approach, SEO work, technologies and live site links.",
+      "desc_len": 144,
+      "h1": [
+        "Selected Projects"
+      ],
+      "h1_count": 1,
+      "word_count": 436,
+      "canonical": "https://dipendraguragain.tech/work",
+      "inlinks": 58,
+      "outlinks": 20,
+      "images_total": 9,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/digital-store",
+      "final_url": "https://dipendraguragain.tech/work/digital-store",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Digital Store | Ecommerce Website for a Nepal Tech Store",
+      "title_len": 56,
+      "meta_description": "Ecommerce website for a Nepali tech retailer: 168 products across DJI, Insta360, Samsung, Apple and K&F Concept, with variants, deals, EMI pricing, wishlist, cart and\u2026",
+      "desc_len": 167,
+      "h1": [
+        "Digital Store"
+      ],
+      "h1_count": 1,
+      "word_count": 873,
+      "canonical": "https://dipendraguragain.tech/work/digital-store",
+      "inlinks": 5,
+      "outlinks": 20,
+      "images_total": 8,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/drillthru",
+      "final_url": "https://dipendraguragain.tech/work/drillthru",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "DrillThru Case Study | Web Development Kathmandu, Nepal",
+      "title_len": 55,
+      "meta_description": "Agency website for DrillThru: web design, development, SEO and ads services presented with proof stats, a proven-framework process, a work showcase and",
+      "desc_len": 151,
+      "h1": [
+        "DrillThru"
+      ],
+      "h1_count": 1,
+      "word_count": 739,
+      "canonical": "https://dipendraguragain.tech/work/drillthru",
+      "inlinks": 9,
+      "outlinks": 18,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/nano-store-ecommerce-seo",
+      "final_url": "https://dipendraguragain.tech/work/nano-store-ecommerce-seo",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Nano Store Case Study: 15,000+ Monthly Visits from Ecommerce SEO",
+      "title_len": 64,
+      "meta_description": "E-commerce SEO expert and specialist in Nepal: how I grew Nano Store to 15,000+ monthly organic visits and 1,000+ Google keywords Based in Kathmandu.",
+      "desc_len": 149,
+      "h1": [
+        "Nano Store Case Study: 15,000+ Monthly Visits from Ecommerce SEO"
+      ],
+      "h1_count": 1,
+      "word_count": 863,
+      "canonical": "https://dipendraguragain.tech/work/nano-store-ecommerce-seo",
+      "inlinks": 15,
+      "outlinks": 18,
+      "images_total": 7,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/poms-penthouse",
+      "final_url": "https://dipendraguragain.tech/work/poms-penthouse",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "POM's Penthouse Case Study | Web Development Nepal",
+      "title_len": 50,
+      "meta_description": "A mobile-first booking site for POM's Penthouse in Pokhara, with apartment comparisons, nightly rates, amenities and direct WhatsApp reservations.",
+      "desc_len": 146,
+      "h1": [
+        "POM's Penthouse"
+      ],
+      "h1_count": 1,
+      "word_count": 627,
+      "canonical": "https://dipendraguragain.tech/work/poms-penthouse",
+      "inlinks": 11,
+      "outlinks": 18,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/resthru",
+      "final_url": "https://dipendraguragain.tech/work/resthru",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Resthru | Restaurant Management System Case Study in Kathmandu",
+      "title_len": 62,
+      "meta_description": "Complete restaurant management platform with QR ordering, kitchen display, billing and POS, inventory tracking and real-time analytics \u2014 built for the Nepali market\u2026",
+      "desc_len": 165,
+      "h1": [
+        "Resthru"
+      ],
+      "h1_count": 1,
+      "word_count": 676,
+      "canonical": "https://dipendraguragain.tech/work/resthru",
+      "inlinks": 13,
+      "outlinks": 16,
+      "images_total": 5,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/starglobalvision",
+      "final_url": "https://dipendraguragain.tech/work/starglobalvision",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Star Global Vision Case Study | Web Development Nepal",
+      "title_len": 53,
+      "meta_description": "Website for a study-abroad consultancy in Kathmandu, with fourteen destination guides, test-prep courses, success stories and a free-counselling booking",
+      "desc_len": 152,
+      "h1": [
+        "Star Global Vision"
+      ],
+      "h1_count": 1,
+      "word_count": 655,
+      "canonical": "https://dipendraguragain.tech/work/starglobalvision",
+      "inlinks": 5,
+      "outlinks": 17,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://dipendraguragain.tech/work/trip-zone",
+      "final_url": "https://dipendraguragain.tech/work/trip-zone",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Trip Zone Travel & Tours Case Study | Web Development",
+      "title_len": 53,
+      "meta_description": "Nepal tour-package website covering nine handpicked journeys from Kathmandu, with clear pricing, transport options, destination filters and trip planning",
+      "desc_len": 153,
+      "h1": [
+        "Trip Zone Travel & Tours"
+      ],
+      "h1_count": 1,
+      "word_count": 696,
+      "canonical": "https://dipendraguragain.tech/work/trip-zone",
+      "inlinks": 9,
+      "outlinks": 17,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "CreativeWork",
+        "Person",
+        "ProfessionalService",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

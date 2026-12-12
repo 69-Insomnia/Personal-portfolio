@@ -1,0 +1,112 @@
+{
+  "url": "https://dipendraguragain.tech/services/shopify-woocommerce-wordpress",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Shopify, WooCommerce & WordPress Development in Nepal: Prices",
+    "title_length": 61,
+    "title_count": 1,
+    "meta_description": "Shopify and WooCommerce stores from NPR 60,000, WordPress sites from NPR 40,000, with eSewa, Khalti and COD set up. See what each package includes.",
+    "meta_description_length": 147,
+    "h1": [
+      "Shopify, WooCommerce & WordPress Developer in Nepal"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://dipendraguragain.tech/services/shopify-woocommerce-wordpress",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow; googlebot: index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 3,
+      "missing_alt": 0,
+      "empty_alt": 2,
+      "missing_dimensions": 0,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 60,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 68,
+      "query_params": []
+    },
+    "html_bytes": 265555,
+    "dom": {
+      "nodes": 997,
+      "max_depth": 15,
+      "max_children": 48,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Shopify, WooCommerce & WordPress Development in Nepal: Prices",
+      "og:description": "Shopify and WooCommerce stores from NPR 60,000, WordPress sites from NPR 40,000, with eSewa, Khalti and COD set up. See what each package includes.",
+      "og:url": "https://dipendraguragain.tech/services/shopify-woocommerce-wordpress",
+      "og:site_name": "Dipendra Guragain",
+      "og:locale": "en_US",
+      "og:image": "https://dipendraguragain.tech/og-image.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Shopify, WooCommerce & WordPress Development in Nepal: Prices",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 3,
+    "jsonld_invalid": 0,
+    "word_count": 3211,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 1.0
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "61 characters: Shopify, WooCommerce & WordPress Development in Nepal: Prices"
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on /_next/image?url=%2Fimages%2Fdipendra-avatar.jpg&w=256&q=75"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 2,
+    "Low": 0,
+    "total": 2,
+    "checks_run": 47
+  }
+}
