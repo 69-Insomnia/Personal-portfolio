@@ -71,11 +71,15 @@ export function Hero() {
               Available for projects
             </motion.p>
 
+            {/* The `{' '}` text nodes are invisible (whitespace at a line edge
+                collapses) but keep the raw HTML's H1 readable as separate
+                words — without them, crawlers that read text without CSS (GPTBot,
+                PerplexityBot) got "…Nepal & KathmanduStores that rank,convert…". */}
             <h1 className="mt-7">
               <span className="eyebrow">
                 <span aria-hidden className="eyebrow-tick" />
                 <span>{H1_KEYWORD}</span>
-              </span>
+              </span>{' '}
               <span className="mt-5 block font-display text-[clamp(2.75rem,5.6vw,4.75rem)] font-semibold leading-[0.98] tracking-[-0.045em] text-ink">
                 {DISPLAY_LINES.map((line, index) => (
                   <span key={line} className="-mb-[0.08em] block overflow-hidden pb-[0.08em]">
@@ -89,7 +93,7 @@ export function Hero() {
                         </>
                       ) : (
                         line
-                      )}
+                      )}{' '}
                     </span>
                   </span>
                 ))}
@@ -97,8 +101,8 @@ export function Hero() {
             </h1>
 
             <p className="measure mt-7 text-lead text-muted">
-              I&apos;m Dipendra Guragain, an ecommerce expert and e-commerce specialist
-              in Nepal, based in Kathmandu. I help online stores get found on Google, convert more visitors,
+              I&apos;m Dipendra Guragain, an e-commerce expert in Nepal, based in
+              Kathmandu. I help online stores get found on Google, convert more visitors,
               and grow revenue through SEO, Shopify and WooCommerce optimisation,
               conversion rate optimisation, and Google and Meta Ads managed as one
               funnel with one accountable partner.

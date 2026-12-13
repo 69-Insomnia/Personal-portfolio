@@ -1,0 +1,393 @@
+{
+  "services": [
+    {
+      "slug": "web-development",
+      "service_index": "01",
+      "title": "Web Development Services",
+      "short_description": "Ecommerce website developer in Kathmandu, Nepal building online stores, business websites and custom web apps with Shopify, WooCommerce, React and Next.js. Stores from NPR 60,000.",
+      "description": "I'm Dipendra Guragain, an ecommerce website developer in Nepal, based in Kathmandu. I build online stores, business websites and custom web apps that load fast, rank on Google and turn visitors into enquiries and sales. Every project covers planning, design, development, local payments, SEO, tracking and launch support, built on the platform that fits your business: Shopify, WooCommerce, WordPress, React or Next.js.",
+      "capabilities": [
+        "Custom Websites",
+        "Business Website Development",
+        "Ecommerce Stores",
+        "Responsive Design",
+        "SEO-Friendly Websites",
+        "React & Next.js",
+        "WordPress",
+        "Shopify",
+        "API Integration",
+        "Performance Optimization",
+        "Secure & Scalable Builds",
+        "Website Maintenance"
+      ],
+      "icon": "code",
+      "published": true,
+      "sort_order": 0,
+      "created_at": "2026-09-28T12:33:58.563Z",
+      "updated_at": "2026-12-12T13:41:51.506Z",
+      "body": [
+        {
+          "heading": "What does an ecommerce website developer in Nepal do?",
+          "paragraphs": [
+            "An ecommerce website developer plans, designs and builds an online store so that visitors can find products, trust the shop and complete a purchase. The work covers the store platform, product and category structure, checkout and payments, delivery rules, speed on mobile, SEO foundations and the tracking that shows which pages sell.",
+            "In Nepal the details decide the result: eSewa, Khalti, Fonepay and cash on delivery have to work at checkout, product pages have to load on a mobile connection, and buyers want visible delivery, returns and contact information before they order. I build the store around those realities from the first wireframe."
+          ]
+        },
+        {
+          "heading": "Are you an ecommerce website developer in Kathmandu?",
+          "paragraphs": [
+            "Yes. I am based in Kathmandu and build ecommerce websites for brands in the valley and across Nepal, from fashion, beauty and electronics stores to home goods and food brands. You work directly with the person building the store, in person in Kathmandu or over WhatsApp, email and calls, with no account manager in between."
+          ]
+        },
+        {
+          "heading": "How much does an ecommerce website cost in Nepal?",
+          "paragraphs": [
+            "Ecommerce website packages start at NPR 60,000 for a Basic store (theme setup, five pages, about 20 products, mobile responsive, basic SEO), then NPR 75,000 for Professional, NPR 150,000 for Custom and NPR 250,000+ for Advanced builds with custom development, migration and integrations. A fixed price is agreed in writing before the work starts.",
+            "Platform detail and package contents are on the Shopify and WooCommerce pages, so you can compare what each store type includes before you contact me."
+          ]
+        },
+        {
+          "heading": "What should you look for when hiring an ecommerce website developer?",
+          "paragraphs": [
+            "Ask to see live stores they built, how they handle eSewa, Khalti and cash on delivery, who owns the store and hosting account, what the price includes, and who fixes problems after launch. A written scope with a fixed price and a support window matters more than a long feature list.",
+            "Ask also whether the store is built to be found: clean category and product URLs, product schema, fast pages and a structure Google and AI assistants can read. A store that cannot be crawled and understood will struggle to get orders from search however good it looks."
+          ]
+        },
+        {
+          "heading": "What do ecommerce website development services in Nepal include?",
+          "paragraphs": [
+            "Ecommerce website development covers the store itself, the business pages around it, and the maintenance that keeps a launched store healthy. A typical project includes information architecture, product and category structure, page design, frontend and backend development, store setup, payment and API integration, analytics tracking and launch support.",
+            "Most stores run on Shopify or WooCommerce, where the product catalogue is the centre of the business; React and Next.js suit stores that need a fully custom build, and WordPress suits a team that mainly publishes content. Speed work, SEO-friendly structure and post-launch fixes sit inside the same engagement rather than being a separate service ordered later."
+          ]
+        },
+        {
+          "heading": "Do you build ecommerce websites with Shopify, WooCommerce and local payments?",
+          "paragraphs": [
+            "Yes. I build ecommerce websites for brands that need product pages, clean product information, trust signals and a checkout that works on a phone. Shopify is the fastest route to a store a non-technical team can run; WooCommerce fits a business that already works in WordPress and wants the catalogue inside the same dashboard. Either way the store is judged on product discovery, speed, and how many visitors actually complete a purchase. I also build custom web applications when a business needs more than a static site, such as booking tools, enquiry systems, dashboards or internal workflows.",
+            "Checkout is where a store in Nepal loses the most sales, so the payment options are planned early: eSewa and Khalti wallets, Fonepay, cards and bank transfer, and cash on delivery where the business needs it. WooCommerce and custom builds integrate the gateways directly, while a Shopify store uses the payment apps available to it. The setup is part of the build rather than an afterthought.",
+            "The store is also given an SEO-friendly structure from the start: clean category and product URLs, product and review schema, internal links between categories, and images and pages that load quickly on a mobile connection. That structure, not the theme, is what lets a new store get found on Google and in AI search results."
+          ]
+        },
+        {
+          "heading": "Why do speed and SEO matter for a new online store?",
+          "paragraphs": [
+            "A website that loads slowly or has weak technical structure will lose visitors before it ever has a chance to convert them. That is why I build with responsive layouts, clean information architecture, semantic HTML, fast performance and SEO-friendly foundations from the start instead of treating these as a final checklist.",
+            "This matters even more for online stores in Kathmandu and across Nepal, where most buyers shop on a phone and compare several shops before ordering. A store built for both speed and search crawlers gets found, trusted and used from day one."
+          ]
+        },
+        {
+          "heading": "Why work with an independent ecommerce website developer in Kathmandu?",
+          "paragraphs": [
+            "One person owns the project from the first conversation to the launch checklist. The same person who scopes the work writes the code and answers the messages, so nothing is lost in a handoff between a designer, a developer and an account manager. I work from Kathmandu with clients across Nepal, in person when it helps and over WhatsApp, email and calls when it does not.",
+            "The build is measured against what the business needs rather than what looks impressive in a portfolio: pages that load quickly on a mobile connection, structure that search engines can read, forms that reach the right inbox, and a layout a visitor can act on. The case studies in Related Work below are real projects, and the scope, timeline and starting price for this service are stated at the top of the page."
+          ]
+        },
+        {
+          "heading": "How does e-commerce website development work, from brief to launch?",
+          "paragraphs": [
+            "It starts with a short conversation about what the store has to sell and who it is for, followed by a written scope, a timeline and a fixed quote. Then comes structure and layout, the build, content and product data, and a round of testing on real devices before the site goes live.",
+            "You get something to react to at each stage instead of one reveal at the end. After launch the site is handed over with the access it needs, analytics already recording, and a window for the fixes and adjustments that only appear once real visitors arrive."
+          ]
+        },
+        {
+          "heading": "How is an ecommerce website project priced?",
+          "paragraphs": [
+            "Online stores on Shopify or WooCommerce start from NPR 60,000, and focused business websites from NPR 40,000. The final figure follows the number of pages, how custom the design and features are, and whether the project includes an online store or a custom application. Ecommerce and web application work is quoted per project once the catalogue size and any data migration are known.",
+            "Every quote states what is included, how payment is scheduled and what support follows launch, so the number agreed is the number to plan around. The pricing page sets out the starting figure for each service."
+          ]
+        }
+      ],
+      "deliverables": [
+        "Custom-designed, mobile-friendly website",
+        "Speed-tested build on your chosen platform",
+        "Analytics and conversion tracking setup",
+        "On-page SEO foundations (titles, headings, schema)",
+        "Content editing handover",
+        "Post-launch support and review"
+      ],
+      "timeline": "3–8 weeks",
+      "best_for": "A business that needs the site built properly the first time",
+      "from_npr": 40000,
+      "price_from": null,
+      "price_currency": "NPR",
+      "short_name": null,
+      "price_basis": "one-off"
+    },
+    {
+      "slug": "ecommerce-growth",
+      "service_index": "08",
+      "title": "Ecommerce Growth Services",
+      "short_description": "Storefront, e-commerce SEO, product pages, ads and analytics for online stores in Nepal, run as one funnel instead of four separate projects.",
+      "description": "I'm Dipendra Guragain, an ecommerce growth expert in Nepal, based in Kathmandu. I help online stores get more traffic, sales and revenue by treating the store, SEO, ads and tracking as one system. Most store problems, like falling traffic, rising ad costs or a weak checkout, share one cause. I find where customers drop off, fix that first, and then grow the channels that work.",
+      "capabilities": [
+        "Shopify",
+        "WooCommerce",
+        "Product SEO",
+        "Conversion Optimization",
+        "Meta Ads",
+        "Google Ads",
+        "Analytics",
+        "Retargeting"
+      ],
+      "icon": "shopping-bag",
+      "published": true,
+      "sort_order": 8,
+      "created_at": "2026-09-28T12:33:58.563Z",
+      "updated_at": "2026-12-12T16:42:50.710Z",
+      "body": [
+        {
+          "heading": "Ecommerce expert, ecommerce specialist, or ecommerce growth expert — what's the difference?",
+          "paragraphs": [
+            "In practice, not much — they describe the same work from different angles, and people search for all of them (plus \"e-commerce\" and \"e commerce\" spelled as two words) when they mean the same thing: someone who connects an online store's SEO, product pages, ads and analytics into one system instead of leaving a business to coordinate four suppliers.",
+            "I use \"ecommerce growth expert\" to describe the full-funnel version of the job, and \"ecommerce specialist in Nepal, Kathmandu\" for the same work with the location made explicit. Whichever term you search, you land on this one page rather than three thin variations of it."
+          ]
+        },
+        {
+          "heading": "Why do ecommerce growth problems look like several different issues?",
+          "paragraphs": [
+            "Because each team sees a different symptom. SEO notices a slow product page that cannot rank well. Ads sees a high cost per purchase. The store owner sees fewer completed sales. They are all describing the same leak, but from different parts of the funnel.",
+            "That is exactly why growth stalls. The problem is not a single channel failure; it is the missing connection between traffic, page experience, product intent and conversion tracking. I diagnose that entire path before recommending a paid campaign or new content."
+          ]
+        },
+        {
+          "heading": "How does e-commerce SEO differ from a normal website?",
+          "paragraphs": [
+            "A normal website may have a handful of important pages. An ecommerce store has category pages, product pages, collection filters, tags, variants and transactional landing pages, all of which compete for the same search intent. If those pages do not match user search intent, the store cannot scale sustainably.",
+            "The biggest issues are usually repetitive product descriptions, thin category pages, poor internal linking, weak mobile performance, inconsistent product page metadata and conversion paths that fail on mobile. In Nepal, one extra challenge is that buyers often search using both English and Romanized Nepali terms, so the page has to serve both search styles naturally without keyword stuffing."
+          ]
+        },
+        {
+          "heading": "What does an ecommerce growth specialist actually work on?",
+          "paragraphs": [
+            "I look at the full funnel: store speed, product page structure, category intent, search visibility, landing-page messaging, and analytics quality. If conversion tracking is wrong, the business is making decisions from poor data and spending money in the wrong place.",
+            "I fix the weak points that actually block growth first, then align SEO, paid media, CRO and merchandising so they reinforce each other instead of working against each other. That is how ecommerce growth becomes repeatable rather than dependent on guesswork."
+          ]
+        },
+        {
+          "heading": "Do you work on Shopify, WooCommerce and custom stores?",
+          "paragraphs": [
+            "Yes. The platform influences the implementation, but not the strategy. The core growth problems are similar across Shopify, WooCommerce and custom storefronts: product intent, load speed, mobile checkout friction, page structure and trust signals.",
+            "I work on the areas that matter most for revenue, whether that means storefront changes, category architecture, product copy, tracking setup, or paid campaign alignment. I will explain what can be fixed quickly and what needs a deeper build before we commit."
+          ]
+        }
+      ],
+      "deliverables": [
+        "Funnel and analytics audit",
+        "Product and category page optimization",
+        "Ecommerce SEO plan and implementation",
+        "Google and Meta ad campaign setup",
+        "Conversion tracking and reporting",
+        "Monthly review and optimization"
+      ],
+      "timeline": "2–3 week audit, then ongoing monthly work",
+      "best_for": "An online store with visitors that are not turning into sales",
+      "from_npr": null,
+      "price_from": null,
+      "price_currency": "NPR",
+      "short_name": null,
+      "price_basis": null
+    },
+    {
+      "slug": "ecommerce-marketing",
+      "service_index": "09",
+      "title": "Ecommerce Marketing Services",
+      "short_description": "Ecommerce marketing expert in Nepal: Meta and Google Ads, social media and WhatsApp campaigns that bring online stores in Kathmandu profitable orders.",
+      "description": "I'm Dipendra Guragain, an ecommerce marketing expert in Nepal, based in Kathmandu. I help online stores get more profitable orders with Meta and Instagram ads, Google Shopping and Search ads, TikTok, WhatsApp marketing, influencer campaigns and festive sales like Dashain and Tihar. Every campaign is tracked, so results are measured in orders and return on ad spend, not likes, and built for how Nepal buys: cash on delivery, eSewa, Khalti and WhatsApp.",
+      "capabilities": [
+        "Meta & Instagram Ads",
+        "Google Shopping Ads",
+        "WhatsApp Marketing",
+        "TikTok Ads",
+        "Influencer Campaigns",
+        "Festive Sale Campaigns",
+        "Retargeting",
+        "Conversion Tracking"
+      ],
+      "icon": "chart",
+      "published": true,
+      "sort_order": 9,
+      "created_at": "2026-11-29T16:00:22.620Z",
+      "updated_at": "2026-12-12T13:41:51.506Z",
+      "body": [
+        {
+          "heading": "What does an ecommerce marketing expert in Nepal do?",
+          "paragraphs": [
+            "An ecommerce marketing expert plans and runs the channels that bring buyers to an online store and turn first orders into repeat customers. In practice that means choosing which channels deserve the budget, building the ads and offers, setting up the tracking that proves which ones sell, and improving the numbers month after month.",
+            "For stores in Kathmandu and across Nepal, the work usually combines Meta and Instagram ads for discovery, Google Search and Shopping ads for buyers who already know what they want, WhatsApp for the conversation that closes the sale, and retargeting ads and WhatsApp follow-ups to bring customers back for a second purchase."
+          ]
+        },
+        {
+          "heading": "Are you an ecommerce marketing expert in Kathmandu?",
+          "paragraphs": [
+            "Yes. I am based in Kathmandu and work with online stores in the valley and across Nepal, from fashion, electronics and beauty to home and grocery brands. You deal directly with the person planning the campaigns, not an account manager, and can meet in Kathmandu or work remotely over WhatsApp and video calls."
+          ]
+        },
+        {
+          "heading": "Which ecommerce marketing services do you offer?",
+          "paragraphs": [
+            "Paid social on Facebook, Instagram and TikTok; Google Search, Shopping and Performance Max campaigns; WhatsApp Business marketing and automation, including abandoned cart and repeat-order follow-ups; influencer and creator campaigns; product launch and festive sale campaigns; and the analytics, pixel and Conversions API setup that makes all of it measurable.",
+            "Search visibility for product and category pages is handled through my SEO services, and storefront fixes through ecommerce growth work, so a campaign is never sending paid traffic to a page that cannot convert it."
+          ]
+        },
+        {
+          "heading": "How is e-commerce marketing different from general digital marketing?",
+          "paragraphs": [
+            "General digital marketing is usually judged on leads, reach or brand awareness. Ecommerce marketing is judged on orders, average order value, cost per purchase, return on ad spend and repeat purchase rate. That changes what gets built: product catalogues connected to ads, dynamic retargeting, offer testing, and tracking that follows a buyer all the way to a confirmed, delivered order.",
+            "In Nepal, a confirmed order is not always a paid one. Cash on delivery returns and unreachable customers are real costs, so I report on delivered revenue wherever the store data allows it, not just checkout clicks."
+          ]
+        },
+        {
+          "heading": "How quickly can ecommerce marketing show results?",
+          "paragraphs": [
+            "Paid campaigns can start producing orders within the first one to two weeks once tracking and creatives are live, but the first month is mostly learning which products, audiences and offers are profitable. Retargeting and WhatsApp follow-ups to past visitors and buyers usually pay back within the first month because they work on customers you already have.",
+            "Organic results from SEO and content take longer, typically three to six months. Anyone promising guaranteed first-page Google rankings or a fixed ROAS before seeing your store is guessing."
+          ]
+        },
+        {
+          "heading": "Do you work with Shopify, WooCommerce and Daraz sellers?",
+          "paragraphs": [
+            "Yes. I connect Shopify and WooCommerce catalogues to Meta and Google, set up the pixel and server-side events, and build campaigns around the products with the best margins. Brands that also sell on Daraz or through social pages can use the same campaigns to grow their own store, so they depend less on marketplace fees and algorithm changes."
+          ]
+        },
+        {
+          "heading": "How do you choose the best ecommerce marketing expert in Nepal?",
+          "paragraphs": [
+            "The best ecommerce marketing expert in Nepal for your store is the one who can show results on stores like yours and explain how they were measured. Ask for real campaigns with numbers you can check, not screenshots of reach or likes.",
+            "Then check four things: whether tracking (Meta Pixel, Conversions API and GA4) is set up before any money is spent; whether results are reported in orders, cost per purchase and return on ad spend, including cash on delivery returns; whether they understand eSewa, Khalti and WhatsApp-first buyers; and whether they refuse to guarantee a fixed return on ad spend.",
+            "If you are looking for the best ecommerce marketing expert in Kathmandu specifically, ask to meet in person and to see the reports for a store they work on now. The same checks apply anywhere in Nepal."
+          ]
+        },
+        {
+          "heading": "How do you hire an ecommerce marketing expert in Nepal or Kathmandu?",
+          "paragraphs": [
+            "To hire an ecommerce marketing expert in Nepal, start with a short call about your store, products, margins and current ads. I then audit your tracking and past campaigns and send a written scope with the channels, the monthly fee and what the monthly report will show.",
+            "Setup takes one to two weeks for tracking, catalogue feeds and the first campaigns, then the work runs monthly with no long lock-in. If you want to hire an ecommerce marketing expert in Kathmandu, we can meet in person; stores elsewhere in Nepal work with me over WhatsApp and video calls."
+          ]
+        },
+        {
+          "heading": "How do you plan Dashain, Tihar and New Year campaigns for an online store?",
+          "paragraphs": [
+            "Festive season is the busiest time of year for many online stores in Nepal, and also when Facebook and Instagram ad costs rise because more brands compete for the same buyers. Stores that start planning in the final week pay the highest prices for the least-prepared campaigns.",
+            "The plan starts several weeks before the festival: confirm the offers and the stock behind them, build audiences from past buyers and site visitors, prepare the ad creatives and product feeds, and set up WhatsApp broadcast lists for customers who have ordered before. Delivery cut-off dates go on the ads and product pages so buyers know what will arrive in time.",
+            "During the festival, budget moves daily toward the products and audiences that are producing delivered orders, not just clicks. Afterwards, past buyers get a follow-up offer by WhatsApp and retargeting ads, because the second order is where festive customers become regular ones."
+          ]
+        },
+        {
+          "heading": "How much does an ecommerce marketing expert in Nepal charge?",
+          "paragraphs": [
+            "Ecommerce marketing starts from NPR 15,000 per month for management of one to two channels, plus the ad budget, which is paid directly to Meta or Google. Setup work such as tracking and catalogue feeds is quoted once at the start. Every engagement has a written scope, a monthly report and no long lock-in."
+          ]
+        }
+      ],
+      "deliverables": [
+        "Ecommerce marketing audit and channel plan",
+        "Meta, Instagram and Google Shopping campaigns",
+        "WhatsApp marketing and retargeting for repeat orders",
+        "Pixel, Conversions API and GA4 purchase tracking",
+        "Monthly report on orders, ROAS and cost per purchase"
+      ],
+      "timeline": "Setup in 1–2 weeks, then monthly",
+      "best_for": "An online store in Nepal that needs more profitable orders",
+      "from_npr": 15000,
+      "price_from": null,
+      "price_currency": "NPR",
+      "short_name": null,
+      "price_basis": null
+    },
+    {
+      "slug": "seo-services",
+      "service_index": "02",
+      "title": "SEO Services",
+      "short_description": "Ecommerce SEO expert in Kathmandu, Nepal: product and category page SEO, technical SEO and search content that bring online stores organic sales.",
+      "description": "I'm Dipendra Guragain, an ecommerce SEO expert in Nepal, based in Kathmandu. I help online stores get more visitors and sales from Google and AI search by fixing what stops product and category pages from ranking: technical SEO, keyword research, page optimisation, internal links and helpful content. For Nano Store, this grew the site to more than 15,000 organic visits a month.",
+      "capabilities": [
+        "Technical SEO",
+        "Keyword Research",
+        "On-Page SEO",
+        "Content SEO",
+        "Ecommerce SEO",
+        "Local SEO",
+        "Schema",
+        "Internal Linking",
+        "Core Web Vitals"
+      ],
+      "icon": "search",
+      "published": true,
+      "sort_order": 2,
+      "created_at": "2026-09-28T12:33:58.563Z",
+      "updated_at": "2026-12-12T13:44:42.517Z",
+      "body": [
+        {
+          "heading": "What does an ecommerce SEO expert in Kathmandu do?",
+          "paragraphs": [
+            "An ecommerce SEO expert makes an online store easy for Google and AI search engines to crawl, understand and rank, then matches each product and category page to the searches buyers actually make. In practice that means fixing technical problems, mapping keywords to the right pages, rewriting thin product and category copy, adding product, review and breadcrumb schema, and linking related pages so authority flows to the pages that sell.",
+            "For stores in Nepal there are local details that matter: buyers search on mid-range Android phones, mix English with Romanized Nepali, and look for trust signals such as cash on delivery, eSewa and Khalti. Pages that handle those details rank and convert better than pages copied from global templates."
+          ]
+        },
+        {
+          "heading": "How do you optimise product and category pages?",
+          "paragraphs": [
+            "Category pages usually carry the biggest commercial searches, such as \"DJI drones price in Nepal\", so they get unique introductory copy, clean filters that do not create thousands of duplicate URLs, and internal links from related categories and guides. Product pages get unique descriptions, specifications search engines can read, Product and Offer schema with price and availability, and image alt text that describes the product.",
+            "Duplicate manufacturer descriptions, out-of-stock pages that return errors, and variant URLs competing with each other are the most common problems I fix first, because they waste crawl budget and split ranking signals."
+          ]
+        },
+        {
+          "heading": "What results has ecommerce SEO produced?",
+          "paragraphs": [
+            "Nano Store, a Kathmandu electronics and camera retailer, now attracts more than 15,000 organic visits a month and ranks for over 1,000 keywords after product page optimisation, category and brand page work, technical fixes and search-focused content. The full case study shows what was changed and in what order."
+          ]
+        },
+        {
+          "heading": "How do you choose the best ecommerce SEO expert in Nepal?",
+          "paragraphs": [
+            "Ask for an online store they have ranked, with numbers you can check. The best ecommerce SEO expert in Nepal for your store is the one who can show product and category pages ranking for real buying searches, explain what was changed and in what order, and tell you plainly what will not move quickly. Nano Store is mine: more than 15,000 organic visits a month and over 1,000 ranking keywords.",
+            "When you hire an ecommerce SEO expert in Kathmandu, you work directly with me, not an account manager. The work starts with a technical audit of your store, then a prioritised list of fixes for product, category and brand pages, and monthly reporting on rankings, organic traffic and orders from search. You can meet in Kathmandu or work over WhatsApp and video calls."
+          ]
+        },
+        {
+          "heading": "What does SEO actually involve?",
+          "paragraphs": [
+            "Four things, in this order: make the site crawlable, make it fast, make each page about one thing, then build content around what people search for. The order matters because each step depends on the one before it.",
+            "It is not a channel you bolt on at the end. When SEO is treated as something that happens to a finished website, most of the leverage is already gone, because the decisions that matter most (URL structure, page focus, how content is organised) were made during the build."
+          ]
+        },
+        {
+          "heading": "Why does the technical work come first?",
+          "paragraphs": [
+            "Because content on a site that cannot be crawled just adds to the pile. I have lost count of the times someone has asked for help ranking, and the real problem was eight existing pages a search engine could not read properly, not a shortage of new ones.",
+            "The technical list is short and unglamorous. Can Google fetch the page. Does it render without JavaScript being executed. Is it fast on a mid-range Android phone, which is what most visitors in Nepal are using. Do two pages compete for the same query. None of that requires new content, and all of it caps what new content can achieve."
+          ]
+        },
+        {
+          "heading": "How long before rankings move?",
+          "paragraphs": [
+            "Technical fixes can show up within days if the page was previously blocked or broken. Content and authority work is measured in months, not weeks, and anyone promising otherwise is guessing.",
+            "What I will commit to is a shorter list of things worth doing, ordered by impact, and a clear indication of whether each one worked. If a fix does not move anything within a reasonable window, that is information too, and it is better to know it early."
+          ]
+        },
+        {
+          "heading": "Do you work with businesses outside Nepal?",
+          "paragraphs": [
+            "Yes. I am based in Kathmandu and most of my client work has been for businesses in Nepal, but I work remotely and I am used to running projects over written updates rather than meetings."
+          ]
+        }
+      ],
+      "deliverables": [
+        "Technical SEO audit and prioritised fix list",
+        "Keyword research mapped to pages",
+        "On-page optimization of titles, headings and content",
+        "Schema and internal linking setup",
+        "Core Web Vitals and speed improvements",
+        "Conversion tracking check",
+        "Monthly ranking and traffic report"
+      ],
+      "timeline": "2–4 week audit and fixes, then ongoing monthly work",
+      "best_for": "A business that wants to be found for the searches that bring customers",
+      "from_npr": 15000,
+      "price_from": null,
+      "price_currency": "NPR",
+      "short_name": null,
+      "price_basis": null
+    }
+  ]
+}

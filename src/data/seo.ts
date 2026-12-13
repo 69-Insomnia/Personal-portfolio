@@ -213,6 +213,19 @@ export const site = {
 };
 
 /**
+ * The one-line summary under the name in `/llms.txt` and `/llms-full.txt` —
+ * the first thing a language model reads about the entity.
+ *
+ * It used to be `profile.title` ("Ecommerce Growth Expert"), which named one
+ * service and not the homepage's own search. This names every role the site
+ * has a page for, in the words people search, with both spellings of
+ * "ecommerce" once. `profile.title` stays as it is: it is the navbar's
+ * micro-type and has to stay short.
+ */
+export const LLMS_TAGLINE =
+  'Ecommerce (e-commerce) expert in Nepal, based in Kathmandu: ecommerce website developer, ecommerce growth expert, ecommerce marketing expert and ecommerce SEO expert for online stores.';
+
+/**
  * The social profiles that identify this person elsewhere.
  *
  * Exported so `sameAs`, the contact page and the footer resolve to one list

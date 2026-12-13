@@ -1,5 +1,5 @@
 import { profile } from '@/data/profile';
-import { site } from '@/data/seo';
+import { LLMS_TAGLINE, site } from '@/data/seo';
 import { getServices } from '@/lib/content';
 import { serviceLabel } from '@/data/service-anchors';
 
@@ -37,7 +37,7 @@ export async function GET() {
 
   const text = `# ${profile.name}
 
-> ${profile.title}. Based in ${profile.location}.
+> ${LLMS_TAGLINE}
 
 ${profile.description}
 

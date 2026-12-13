@@ -1,7 +1,7 @@
 import { PLATFORM_ANSWER, PLATFORM_SLUG } from '@/data/platform-services';
 import { formatNpr, serviceStartingPrice } from '@/data/pricing';
 import { profile } from '@/data/profile';
-import { site } from '@/data/seo';
+import { LLMS_TAGLINE, site } from '@/data/seo';
 import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/content';
 import { techBlocks } from '@/data/platform-services';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
@@ -110,7 +110,7 @@ export async function GET() {
 
   const body = `# ${profile.name}
 
-> ${profile.title}. Based in ${profile.location}.
+> ${LLMS_TAGLINE}
 
 ${profile.description}
 
