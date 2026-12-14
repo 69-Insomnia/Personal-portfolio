@@ -78,22 +78,29 @@ function CostCard({ item }: { item: CostItem }) {
   );
 }
 
-export function AfterLaunchCosts({ variant = 'web' }: { variant?: 'web' | 'platform' }) {
-  const isPlatform = variant === 'platform';
+export function AfterLaunchCosts({ variant = 'web' }: { variant?: 'web' | 'platform' | 'store' }) {
+  const isStore = variant === 'store';
+  // Both the hub and the store page include Shopify stores, so both list the
+  // Shopify plan and paid apps.
+  const isPlatform = variant === 'platform' || isStore;
+  const hostingTitle = isStore ? 'Hosting (WooCommerce and custom stores)' : 'Hosting (WordPress and WooCommerce)';
   const required = isPlatform
     ? REQUIRED.map((item) =>
-        item.title === 'Hosting' ? { ...item, title: 'Hosting (WordPress and WooCommerce)' } : item,
+        item.title === 'Hosting' ? { ...item, title: hostingTitle } : item,
       ).toSpliced(2, 0, SHOPIFY_PLAN)
     : REQUIRED;
   const optional = isPlatform ? [...OPTIONAL, PAID_EXTRAS] : OPTIONAL;
 
   return (
     <div className="mt-10">
-      <h3 className="font-display text-h3 text-ink">What does a website need after launch?</h3>
+      <h3 className="font-display text-h3 text-ink">
+        {isStore ? 'What does an online store need after launch?' : 'What does a website need after launch?'}
+      </h3>
       <p className="mt-4 max-w-2xl leading-relaxed text-muted">
-        After launch, every website needs a domain name, hosting and an SSL certificate to stay
-        online. In Nepal that costs about NPR 4,000–10,500 a year for a typical business website,
-        paid to the provider on your own account.
+        After launch, every {isStore ? 'online store' : 'website'} needs a domain name, hosting and an
+        SSL certificate to stay online. In Nepal that costs about NPR 4,000–10,500 a year for a{' '}
+        {isStore ? 'small WooCommerce store on shared hosting' : 'typical business website'}, paid to
+        the provider on your own account.
         {isPlatform
           ? ' A Shopify store pays a monthly Shopify plan instead of hosting.'
           : ''}{' '}

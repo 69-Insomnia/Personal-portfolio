@@ -62,7 +62,9 @@ export const oneOffTiers: PricingTier[] = [
   {
     id: 'web-development',
     name: 'Website or web application',
-    serviceSlug: 'web-development',
+    // Business websites live on /services/website-developer-nepal since
+    // /services/web-development became the online store page.
+    serviceSlug: 'website-developer-nepal',
     fromNpr: 40000,
     unit: 'one-off',
     summary:
@@ -80,7 +82,10 @@ export const oneOffTiers: PricingTier[] = [
   {
     id: 'ecommerce-build',
     name: 'Ecommerce store',
-    serviceSlug: 'ecommerce-growth',
+    // The store build page. This used to point at ecommerce-growth, which
+    // made the growth page inherit NPR 60,000 as its price, and Google's AI
+    // answers then quoted growth retainers "from around NPR 60,000".
+    serviceSlug: 'web-development',
     fromNpr: 60000,
     unit: 'one-off',
     summary:
@@ -114,6 +119,25 @@ export const oneOffTiers: PricingTier[] = [
 ];
 
 export const monthlyTiers: PricingTier[] = [
+  {
+    id: 'ecommerce-growth',
+    name: 'Ecommerce growth retainer',
+    serviceSlug: 'ecommerce-growth',
+    // Owner's published figure, 2026-12-14.
+    fromNpr: 12000,
+    unit: 'per month',
+    summary:
+      'Product pages, ecommerce SEO, Google and Meta ads and tracking run as one plan for an online store, after a 2–3 week audit of where visitors drop off.',
+    includes: [
+      'Funnel and analytics audit first',
+      'Product and category page optimisation',
+      'Ecommerce SEO plan and implementation',
+      'Google and Meta ad campaigns',
+      'Conversion tracking and reporting',
+      'A monthly review of what to keep and what to cut',
+    ],
+    excludesSpend: true,
+  },
   {
     id: 'seo',
     name: 'SEO retainer',
@@ -246,6 +270,32 @@ export const pricingFactors: { question: string; answer: string }[] = [
 export function formatNpr(amount: number | null): string | null {
   if (amount === null) return null;
   return `NPR ${new Intl.NumberFormat('en-IN').format(amount)}`;
+}
+
+/**
+ * " per month" after a monthly starting price, nothing after a one-off one.
+ * Without it, "Starting from NPR 12,000" next to "then ongoing monthly work"
+ * leaves the reader (and an AI answer) to guess what the figure covers.
+ */
+export function priceUnitSuffix(basis?: 'one-off' | 'monthly'): string {
+  return basis === 'monthly' ? ' per month' : '';
+}
+
+/**
+ * The schema.org price for a starting figure. A monthly price is a
+ * `UnitPriceSpecification` with the UN/CEFACT month code, so the markup says
+ * "from NPR 12,000 a month" rather than "from NPR 12,000".
+ */
+export function priceSpecification(minPrice: number, monthly: boolean) {
+  return monthly
+    ? {
+        '@type': 'UnitPriceSpecification',
+        priceCurrency: 'NPR',
+        minPrice,
+        unitCode: 'MON',
+        unitText: 'per month',
+      }
+    : { '@type': 'PriceSpecification', priceCurrency: 'NPR', minPrice };
 }
 
 /** True when at least one real price exists, so the page can drop its caveat. */

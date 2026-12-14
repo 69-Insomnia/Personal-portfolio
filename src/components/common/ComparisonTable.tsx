@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { formatNpr, serviceStartingPrice } from '@/data/pricing';
+import { formatNpr, priceUnitSuffix, serviceStartingPrice } from '@/data/pricing';
 import type { Service } from '@/types';
 
 /**
@@ -103,7 +103,8 @@ export function ServiceComparisonTable({
           <tbody>
             {rows.map((service) => {
               const price = serviceStartingPrice(service.slug, service.fromNpr);
-              const formatted = formatNpr(price);
+              const figure = formatNpr(price);
+              const formatted = figure ? `${figure}${priceUnitSuffix(service.priceBasis)}` : null;
 
               return (
                 <tr

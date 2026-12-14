@@ -20,7 +20,7 @@ import { Container } from '@/components/ui/Container';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SectionLabel } from '@/components/ui/SectionLabel';
-import { formatNpr, serviceStartingPrice } from '@/data/pricing';
+import { formatNpr, priceUnitSuffix, serviceStartingPrice } from '@/data/pricing';
 import {
   PLATFORM_ANSWER,
   PLATFORM_DESCRIPTION,
@@ -250,7 +250,11 @@ function QuickFacts({ service }: { service: Service }) {
       // Still the same `serviceStartingPrice` resolution as everywhere else —
       // emphasis changes how it reads, never what it says.
       strong: true,
-      value: price ?? <span className="text-faint">Contact for a quote</span>,
+      value: price ? (
+        `${price}${priceUnitSuffix(service.priceBasis)}`
+      ) : (
+        <span className="text-faint">Contact for a quote</span>
+      ),
     },
   ];
 
@@ -901,10 +905,14 @@ export default async function ServicePage({ params }: PageProps) {
                     <strong className="font-semibold text-ink">
                       {formatPrice(PACKAGES_BY_PLATFORM.shopify[0].npr)}
                     </strong>{' '}
-                    · Websites from{' '}
-                    <strong className="font-semibold text-ink">
+                    ·{' '}
+                    <Link
+                      href="/services/website-developer-nepal"
+                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+                    >
+                      Business websites from{' '}
                       {formatPrice(PACKAGES_BY_PLATFORM.nextjs[0].npr)}
-                    </strong>
+                    </Link>
                   </p>
                 ),
               }
@@ -1020,7 +1028,10 @@ export default async function ServicePage({ params }: PageProps) {
                 <SectionLabel label="Cost Breakdown" />
               </div>
               <div className="min-w-0 lg:col-span-8 lg:col-start-5">
-                <WebsiteCostBreakdown variant={isPlatformPage ? 'platform' : 'web'} />
+                {/* web-development targets "ecommerce website developer in
+                    Nepal", so it lists the store packages; business websites
+                    are priced on /services/website-developer-nepal. */}
+                <WebsiteCostBreakdown variant={isPlatformPage ? 'platform' : 'store'} />
               </div>
             </div>
           ) : null}

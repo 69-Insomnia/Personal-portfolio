@@ -349,6 +349,7 @@ interface ServiceRow {
   timeline: string | null;
   best_for: string | null;
   from_npr: number | null;
+  price_basis: string | null;
   icon: string;
   updated_at: string | null;
 }
@@ -402,6 +403,10 @@ function mapService(row: ServiceRow): UnnumberedService {
      * the two would stop the pricing fallback ever running.
      */
     fromNpr: typeof row.from_npr === 'number' ? row.from_npr : undefined,
+    priceBasis:
+      row.price_basis === 'monthly' || row.price_basis === 'one-off'
+        ? row.price_basis
+        : undefined,
     icon: row.icon as Service['icon'],
     updatedAt: strOr(row.updated_at),
   };

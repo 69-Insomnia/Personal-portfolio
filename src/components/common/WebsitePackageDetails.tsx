@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
+import { PACKAGES_BY_PLATFORM, STORE_TYPES, formatPrice } from '@/data/platform-pricing';
 import { oneOffTiers } from '@/data/pricing';
 
 /**
@@ -39,9 +39,10 @@ const split = (included: string, dropStoreItems = false) =>
 
 /**
  * `platform`: WordPress, Shopify and WooCommerce packages (the hub page).
- * `web`: React and Next.js packages (/services/web-development).
+ * `store`: the four online store packages (/services/web-development).
+ * `web`: React and Next.js packages (not rendered at the moment).
  */
-export function WebsitePackageDetails({ variant }: { variant: 'platform' | 'web' }) {
+export function WebsitePackageDetails({ variant }: { variant: 'platform' | 'web' | 'store' }) {
   const [basic, professional, customPack, advanced] = PACKAGES_BY_PLATFORM.wordpress;
   const stores = PACKAGES_BY_PLATFORM.shopify;
   const custom = oneOffTiers.find((tier) => tier.id === 'web-development');
@@ -183,15 +184,96 @@ export function WebsitePackageDetails({ variant }: { variant: 'platform' | 'web'
       note: 'The price depends on what has to be built and connected, so it is quoted after a short call and fixed before work starts.',
     },
   ];
-  const shown = variant === 'web' ? webBoxes : boxes;
+  // Shopify and WooCommerce share prices; the WooCommerce wording is the
+  // platform-neutral one.
+  const [storeBasic, storePro, storeCustom, storeAdvanced] = PACKAGES_BY_PLATFORM.woocommerce;
+  const storeLabel = (name: string) => `${name} · Shopify or WooCommerce`;
+  const storePayments = 'Cash on delivery, bank transfer, and eSewa or Khalti';
+  const storeBoxes: PackageBox[] = [
+    {
+      title: STORE_TYPES[0],
+      label: storeLabel(storeBasic.name),
+      price: formatPrice(storeBasic.npr),
+      bestFor:
+        'A brand starting to sell online, or moving from Instagram and Facebook orders to its own store, with a small range of products.',
+      includes: [
+        ...split(storeBasic.included),
+        storePayments,
+        'Delivery zones and shipping rates',
+        'GA4 and Meta Pixel tracking tested with a real order',
+      ],
+      examplesHeading: 'Kinds of stores that need this',
+      examples: [
+        'Instagram and Facebook sellers moving to their own store',
+        'New fashion and beauty brands',
+        'Handicrafts, gifts and home goods',
+        'Single-product brands',
+      ],
+      note: 'A typical starter store has Home, Shop, About, Contact and the policy pages. More than 20 products or several collections? Choose Growing.',
+    },
+    {
+      title: STORE_TYPES[1],
+      label: storeLabel(storePro.name),
+      price: formatPrice(storePro.npr),
+      bestFor:
+        'A store with a wider range that needs collections, so shoppers can browse by category, and the analytics to see which products sell.',
+      includes: [...split(storePro.included), storePayments, 'Delivery zones and shipping rates'],
+      examplesHeading: 'Kinds of stores that need this',
+      examples: ['Fashion, clothing and shoes', 'Beauty and cosmetics', 'Electronics and accessories', 'Stores with several categories'],
+      note: 'Collections are planned around what people search for, so each category page can rank on Google on its own.',
+    },
+    {
+      title: STORE_TYPES[2],
+      label: storeLabel(storeCustom.name),
+      price: formatPrice(storeCustom.npr),
+      bestFor:
+        'An established brand that wants a store designed around its products rather than an adjusted theme, with richer product pages.',
+      includes: [...split(storeCustom.included), storePayments],
+      examplesHeading: 'Kinds of stores that need this',
+      examples: ['Established retail brands', 'Stores redesigning an old site', 'Brands with strict design guidelines', 'Large catalogues with many variants'],
+      note: 'Redesigns keep your existing product and category URLs, with redirects where they change, so the Google rankings your old store has are not lost.',
+    },
+    {
+      title: STORE_TYPES[3],
+      label: `${storeAdvanced.name} · Shopify, WooCommerce or custom build`,
+      price: formatPrice(storeAdvanced.npr, storeAdvanced.open),
+      bestFor:
+        'A store that has to connect to other systems, automate work, or move a large catalogue over from another platform.',
+      includes: [...split(storeAdvanced.included), storePayments],
+      examplesHeading: 'Kinds of stores that need this',
+      examples: ['Multi-branch retailers', 'Stores linked to stock or accounting software', 'Large stores moving platforms', 'Wholesale and B2B ordering'],
+      note: (
+        <>
+          The price depends on what has to be connected or built, so it is quoted after a short call
+          and fixed before work starts.{store?.timeline ? ` ${store.timeline}.` : ''}
+        </>
+      ),
+    },
+  ];
+
+  const shown = variant === 'store' ? storeBoxes : variant === 'web' ? webBoxes : boxes;
+  const isStore = variant === 'store';
+  const sellsProducts = variant !== 'web';
 
   return (
     <div className="mt-10">
-      <h3 className="font-display text-base font-semibold text-ink">What each website package includes</h3>
+      <h3 className="font-display text-base font-semibold text-ink">
+        {isStore ? 'What each online store package includes' : 'What each website package includes'}
+      </h3>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
-        {variant === 'web'
-          ? 'Each box shows what you get, who it is for, and the kinds of businesses that usually choose it.'
-          : 'Each box shows what you get, who it is for, and the kinds of businesses and stores that usually choose it.'}
+        {isStore ? (
+          <>
+            Each box shows what you get, who it is for, and the kinds of stores that usually choose
+            it. Shopify suits low-maintenance stores; WooCommerce suits stores that need eSewa, Khalti
+            and Fonepay connected directly. Compare{' '}
+            <Link href="/technologies/shopify" className={linkClass}>Shopify</Link> and{' '}
+            <Link href="/technologies/woocommerce" className={linkClass}>WooCommerce</Link>.
+          </>
+        ) : variant === 'web' ? (
+          'Each box shows what you get, who it is for, and the kinds of businesses that usually choose it.'
+        ) : (
+          'Each box shows what you get, who it is for, and the kinds of businesses and stores that usually choose it.'
+        )}
       </p>
       <div className="mt-5 grid gap-4 md:grid-cols-2">
         {shown.map((box) => (
@@ -264,11 +346,13 @@ export function WebsitePackageDetails({ variant }: { variant: 'platform' | 'web'
             {[
               'Logo, brand colours and any design preferences',
               'Page text and photos for each page',
-              ...(variant === 'platform'
-                ? ['For stores: a product list with names, prices, photos and descriptions (a spreadsheet is fine)']
+              ...(sellsProducts
+                ? [
+                    `${isStore ? 'A' : 'For stores: a'} product list with names, prices, photos and descriptions (a spreadsheet is fine)`,
+                  ]
                 : []),
               'Business details for policies: delivery areas, returns and contact information',
-              variant === 'platform'
+              sellsProducts
                 ? 'Domain, hosting or a Shopify plan on your own account, so you own the site'
                 : 'Domain and hosting on your own account, so you own the site',
               'One person who can approve designs and answer questions quickly',

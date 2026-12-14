@@ -1,5 +1,5 @@
 import { PLATFORM_ANSWER, PLATFORM_SLUG } from '@/data/platform-services';
-import { formatNpr, serviceStartingPrice } from '@/data/pricing';
+import { formatNpr, priceUnitSuffix, serviceStartingPrice } from '@/data/pricing';
 import { profile } from '@/data/profile';
 import { LLMS_TAGLINE, site } from '@/data/seo';
 import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/content';
@@ -85,9 +85,10 @@ export async function GET() {
         s.fromNpr !== undefined,
     )
     .map((s) => {
-      const price =
-        formatNpr(serviceStartingPrice(s.slug, s.fromNpr)) ??
-        'Contact for a quote';
+      const figure = formatNpr(serviceStartingPrice(s.slug, s.fromNpr));
+      const price = figure
+        ? `${figure}${priceUnitSuffix(s.priceBasis)}`
+        : 'Contact for a quote';
       const deliverables = (s.deliverables ?? []).join('; ') || '—';
 
       return [

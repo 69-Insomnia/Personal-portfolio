@@ -360,6 +360,12 @@ export interface Service {
    * pricing tiers in `src/data/pricing.ts`". Nothing here invents a figure.
    */
   fromNpr?: number | null;
+  /**
+   * The row's `price_basis`: whether `fromNpr` is a one-off fee or a monthly
+   * price. `undefined` when the column is blank; only `monthly` changes what
+   * is rendered (" per month" after the figure).
+   */
+  priceBasis?: 'one-off' | 'monthly';
   /** ISO-8601 last-edit timestamp from Supabase; absent on static fallback data. */
   updatedAt?: string;
 }

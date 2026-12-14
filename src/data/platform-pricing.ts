@@ -58,6 +58,18 @@ export const PACKAGES_BY_PLATFORM: Record<string, PricePackage[]> = {
   ),
 };
 
+/**
+ * What each store package is called on /services/web-development, in package
+ * order (Basic, Professional, Custom, Advanced). The price table and the
+ * package boxes both use these names.
+ */
+export const STORE_TYPES = [
+  'Starter online store',
+  'Growing online store',
+  'Custom-designed store',
+  'Advanced store or custom build',
+];
+
 export const MONTHLY_SERVICES: MonthlyService[] = [
   { name: 'Basic SEO', npr: 20000 },
   { name: 'Advanced SEO', npr: 35000 },

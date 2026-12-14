@@ -186,8 +186,13 @@ export const identity = {
    * It is deliberately different from `profile.title` (the navbar's tracked
    * micro-type, which has to stay short enough to sit under a name). This is
    * the version that goes into a heading, a `jobTitle` and a meta description.
+   *
+   * 2026-12-14: "Ecommerce Specialists in Kathmandu, Nepal" → the homepage's
+   * target phrase, as the H1 words it. The navbar byline sits inside the
+   * site-wide link to "/", so this line is the anchor text every page gives
+   * the homepage; it was plural ("Specialists") and never said "expert".
    */
- role: 'Ecommerce Specialists in Kathmandu, Nepal',
+  role: 'Ecommerce Expert in Nepal & Kathmandu',
   /**
    * The second line under the name, in the navbar and the footer only.
    *

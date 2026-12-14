@@ -1,0 +1,321 @@
+{
+  "service": {
+    "slug": "ecommerce-growth",
+    "service_index": "08",
+    "title": "Ecommerce Growth Services",
+    "short_description": "Storefront, e-commerce SEO, product pages, ads and analytics for online stores in Nepal, run as one funnel instead of four separate projects.",
+    "description": "I'm Dipendra Guragain, an ecommerce growth expert in Nepal, based in Kathmandu. I help online stores get more traffic, sales and revenue by treating the store, SEO, ads and tracking as one system. Most store problems, like falling traffic, rising ad costs or a weak checkout, share one cause. I find where customers drop off, fix that first, and then grow the channels that work.",
+    "capabilities": [
+      "Shopify",
+      "WooCommerce",
+      "Product SEO",
+      "Conversion Optimization",
+      "Meta Ads",
+      "Google Ads",
+      "Analytics",
+      "Retargeting"
+    ],
+    "icon": "shopping-bag",
+    "published": true,
+    "sort_order": 8,
+    "created_at": "2026-09-28T12:33:58.563Z",
+    "updated_at": "2026-12-13T06:44:30.473Z",
+    "body": [
+      {
+        "heading": "Ecommerce expert, ecommerce specialist, or ecommerce growth expert — what's the difference?",
+        "paragraphs": [
+          "In practice, not much — they describe the same work from different angles, and people search for all of them (plus \"e-commerce\" and \"e commerce\" spelled as two words) when they mean the same thing: someone who connects an online store's SEO, product pages, ads and analytics into one system instead of leaving a business to coordinate four suppliers.",
+          "I use \"ecommerce growth expert\" to describe the full-funnel version of the job, and \"ecommerce specialist in Nepal, Kathmandu\" for the same work with the location made explicit. Whichever term you search, you land on this one page rather than three thin variations of it."
+        ]
+      },
+      {
+        "heading": "Why do ecommerce growth problems look like several different issues?",
+        "paragraphs": [
+          "Because each team sees a different symptom. SEO notices a slow product page that cannot rank well. Ads sees a high cost per purchase. The store owner sees fewer completed sales. They are all describing the same leak, but from different parts of the funnel.",
+          "That is exactly why growth stalls. The problem is not a single channel failure; it is the missing connection between traffic, page experience, product intent and conversion tracking. I diagnose that entire path before recommending a paid campaign or new content."
+        ]
+      },
+      {
+        "heading": "How does e-commerce SEO differ from a normal website?",
+        "paragraphs": [
+          "A normal website may have a handful of important pages. An ecommerce store has category pages, product pages, collection filters, tags, variants and transactional landing pages, all of which compete for the same search intent. If those pages do not match user search intent, the store cannot scale sustainably.",
+          "The biggest issues are usually repetitive product descriptions, thin category pages, poor internal linking, weak mobile performance, inconsistent product page metadata and conversion paths that fail on mobile. In Nepal, one extra challenge is that buyers often search using both English and Romanized Nepali terms, so the page has to serve both search styles naturally without keyword stuffing."
+        ]
+      },
+      {
+        "heading": "What does an e-commerce growth expert in Nepal actually work on?",
+        "paragraphs": [
+          "I look at the full funnel: store speed, product page structure, category intent, search visibility, landing-page messaging, and analytics quality. If conversion tracking is wrong, the business is making decisions from poor data and spending money in the wrong place.",
+          "I fix the weak points that actually block growth first, then align SEO, paid media, CRO and merchandising so they reinforce each other instead of working against each other. That is how ecommerce growth becomes repeatable rather than dependent on guesswork."
+        ]
+      },
+      {
+        "heading": "Do you work on Shopify, WooCommerce and custom stores?",
+        "paragraphs": [
+          "Yes. The platform influences the implementation, but not the strategy. The core growth problems are similar across Shopify, WooCommerce and custom storefronts: product intent, load speed, mobile checkout friction, page structure and trust signals.",
+          "I work on the areas that matter most for revenue, whether that means storefront changes, category architecture, product copy, tracking setup, or paid campaign alignment. I will explain what can be fixed quickly and what needs a deeper build before we commit."
+        ]
+      }
+    ],
+    "deliverables": [
+      "Funnel and analytics audit",
+      "Product and category page optimization",
+      "Ecommerce SEO plan and implementation",
+      "Google and Meta ad campaign setup",
+      "Conversion tracking and reporting",
+      "Monthly review and optimization"
+    ],
+    "timeline": "2–3 week audit, then ongoing monthly work",
+    "best_for": "An online store with visitors that are not turning into sales",
+    "from_npr": null,
+    "price_from": null,
+    "price_currency": "NPR",
+    "short_name": null,
+    "price_basis": null
+  },
+  "growthMeta": {
+    "entity_type": "service",
+    "entity_slug": "ecommerce-growth",
+    "meta_title": "Ecommerce Growth Expert in Nepal | Specialist in Kathmandu",
+    "meta_description": "Ecommerce growth expert in Nepal and Kathmandu: an e-commerce expert who runs your store, SEO, ads and analytics as one system for more profitable orders.",
+    "og_title": "Ecommerce Growth Expert in Nepal | Specialist in Kathmandu",
+    "og_description": "Ecommerce growth expert in Nepal and Kathmandu: your storefront, SEO, ads and analytics run as one growth system, not four separate projects.",
+    "noindex": false,
+    "created_at": "2026-10-10T17:11:04.566Z",
+    "updated_at": "2026-12-12T17:58:14.427Z",
+    "custom_json_ld": {
+      "name": "Ecommerce Growth Services",
+      "@type": "Service",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "NPR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 40000,
+          "priceCurrency": "NPR"
+        }
+      },
+      "provider": {
+        "url": "https://dipendraguragain.tech",
+        "name": "Dipendra Guragain",
+        "@type": "Person"
+      },
+      "areaServed": {
+        "name": "Nepal",
+        "@type": "Country"
+      },
+      "serviceType": "Ecommerce Growth"
+    },
+    "ai_answer": "Dipendra Guragain is an ecommerce growth expert and ecommerce specialist in Nepal, based in Kathmandu. He treats an online store's product pages, ecommerce SEO, ads and analytics as one system instead of four separate projects. Falling traffic, weak conversion and rising ad costs often share one cause, such as a product page that loads slowly on mobile. The work starts by finding where visitors drop off and fixing that before sending more traffic, then improves SEO, Google and Meta ads, retargeting and tracking. It covers Shopify and WooCommerce stores, as a one-off audit or a monthly engagement.",
+    "keyword_cluster": [
+      "ecommerce growth specialist nepal",
+      "ecommerce conversion rate optimization nepal",
+      "shopify seo nepal",
+      "woocommerce seo nepal",
+      "ecommerce marketing nepal",
+      "ecommerce ads management nepal",
+      "increase online store sales nepal",
+      "E-commerce growth specialist Kathmandu",
+      "E-commerce growth specialists Kathmandu",
+      "E-commerce growth experts Nepal"
+    ],
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "Yes. I am based in Kathmandu and work as an ecommerce growth specialist for Shopify and WooCommerce stores across Nepal, covering storefront performance, e-commerce SEO, paid acquisition, conversion optimisation and analytics.",
+        "question": "Do you work as an ecommerce specialist in Nepal, Kathmandu?"
+      },
+      {
+        "answer": "Yes — ecommerce, e-commerce and e commerce are the same word spelled three ways, and this page covers all of them: the same storefront, SEO, ads and analytics work, whichever spelling you search.",
+        "question": "Is this the same service as \"e-commerce\" or \"e commerce\" growth in Nepal?"
+      },
+      {
+        "answer": "Ask what they would fix first on your store and why, how they measure the result, and whether they treat SEO, conversion and paid media as one system or three separate projects. A real ecommerce growth expert in Nepal ties the work to orders and revenue, not isolated channel metrics.",
+        "question": "How do I choose an ecommerce growth specialist in Kathmandu?"
+      },
+      {
+        "answer": "Usually the leak that is losing the most revenue right now — a slow product page, a conversion-killing checkout step, or broken tracking that is hiding the real problem. I diagnose the whole funnel before recommending a new campaign or more ad spend.",
+        "question": "What does an ecommerce growth expert in Nepal actually improve first?"
+      },
+      {
+        "answer": "Yes. I am an ecommerce growth expert in Kathmandu and ecommerce growth specialist in Nepal, running the store, search, ads and analytics as one system so traffic, conversion rate and revenue improve together.",
+        "question": "Are you an ecommerce growth expert in Kathmandu?"
+      }
+    ],
+    "entity_signals": {
+      "knowsAbout": [
+        "Ecommerce SEO",
+        "Technical SEO",
+        "Conversion Rate Optimization",
+        "Shopify",
+        "WooCommerce",
+        "Meta Ads",
+        "Google Ads",
+        "Retargeting",
+        "Ecommerce Analytics"
+      ],
+      "definedTerms": [
+        {
+          "name": "Ecommerce funnel:",
+          "description": "the path a shopper takes from first visit to product page, cart, checkout and purchase, used to find where an online store loses buyers."
+        },
+        {
+          "name": "Conversion rate optimization (CRO):",
+          "description": "improving a website so a larger share of its visitors complete a desired action, such as buying a product."
+        },
+        {
+          "name": "Retargeting:",
+          "description": "showing ads to people who have already visited your store, to bring them back and complete a purchase."
+        }
+      ]
+    },
+    "llm_summary": "Ecommerce growth specialist in Kathmandu Dipendra Guragain: Shopify and WooCommerce stores, product SEO, Google and Meta ads and analytics run as one funnel — one of the e-commerce growth experts in Nepal for online store growth.",
+    "focus_keyword": "ecommerce growth expert in nepal",
+    "keywords": [
+      "Ecommerce Growth Expert in Nepal",
+      "E-commerce Growth Expert in Nepal",
+      "Ecommerce Growth Expert in Kathmandu",
+      "E-commerce Growth Expert in Kathmandu",
+      "Ecommerce Growth Specialist in Nepal",
+      "Ecommerce Growth Specialist in Kathmandu"
+    ],
+    "og_image": null,
+    "twitter_title": "Ecommerce Growth Expert in Nepal | Specialist in Kathmandu",
+    "twitter_description": "Ecommerce growth expert in Nepal and Kathmandu: your storefront, SEO, ads and analytics run as one growth system, not four separate projects.",
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  },
+  "homeMeta": {
+    "entity_type": "page",
+    "entity_slug": "home",
+    "meta_title": "Ecommerce Specialist in Nepal | Ecommerce Expert in Nepal",
+    "meta_description": "Dipendra Guragain is an ecommerce specialist in Nepal and an e-commerce expert in Kathmandu helping online stores grow with SEO, Google Ads, Meta Ads and CRO.",
+    "og_title": "Ecommerce Specialist in Nepal | Ecommerce Expert in Nepal",
+    "og_description": "Dipendra Guragain is an ecommerce specialist in Nepal and an e-commerce expert in Kathmandu helping online stores grow with SEO, Google Ads, Meta Ads and CRO.",
+    "noindex": false,
+    "created_at": "2026-10-10T17:11:04.566Z",
+    "updated_at": "2026-12-12T17:58:14.427Z",
+    "custom_json_ld": {
+      "@id": "https://dipendraguragain.tech/#service",
+      "@type": "ProfessionalService",
+      "serviceType": [
+        "Ecommerce Growth",
+        "Ecommerce SEO",
+        "Website Development",
+        "Paid Advertising"
+      ]
+    },
+    "ai_answer": "Dipendra Guragain is an ecommerce expert and e-commerce specialist in Nepal, based in Kathmandu. He helps online stores get found on Google, convert more visitors, and grow revenue through SEO, Shopify and WooCommerce optimisation, conversion rate optimisation, and Google and Meta Ads, managed as one funnel with one accountable partner. His work for Nano Store reached 15,000+ monthly organic visits and 1,000+ ranking keywords.",
+    "keyword_cluster": [
+      "Ecommerce specialist Nepal",
+      "Ecommerce expert Nepal",
+      "Ecommerce specialist Kathmandu",
+      "Ecommerce expert Kathmandu",
+      "Ecommerce growth specialist Nepal",
+      "Ecommerce growth expert Nepal",
+      "E-commerce specialist Nepal",
+      "E-commerce expert Nepal",
+      "Ecommerce SEO specialist Nepal",
+      "Ecommerce Website Developer Nepal",
+      "Ecommerce Marketing Expert Nepal",
+      "Ecommerce SEO Expert Nepal"
+    ],
+    "stats": null,
+    "faqs": [
+      {
+        "answer": "An ecommerce growth expert improves how an online store is found, how visitors convert, and how much each order is worth. Work spans technical SEO, product and category pages, Shopify or WooCommerce improvements, conversion rate optimisation and paid ads, prioritised around the store's goals and current data.",
+        "question": "What does an ecommerce growth expert in Nepal do?"
+      },
+      {
+        "answer": "The cost of an ecommerce growth consultant in Nepal depends on the number of products, how competitive the category is, how much technical work the store needs, and whether you want a one-off audit or a monthly retainer. Work starts with an audit so the scope is based on your actual store, and pricing is quoted after reviewing it.",
+        "question": "How much does an ecommerce growth consultant in Nepal cost?"
+      },
+      {
+        "answer": "Technical fixes such as site speed, indexing and broken pages can show an effect within weeks. Ranking gains for product and category pages usually build over several months, depending on competition and how much content the store needs. Paid campaigns can send traffic sooner while the SEO work compounds.",
+        "question": "How long does ecommerce growth take to show results?"
+      },
+      {
+        "answer": "Dipendra Guragain, an ecommerce growth expert based in Kathmandu, Nepal. He works with online stores across Nepal and remotely — ecommerce SEO, Shopify and WooCommerce improvements, conversion rate optimisation, and Google and Meta Ads — treating the storefront, search and paid media as one system.",
+        "question": "Who is the ecommerce growth expert in Kathmandu?"
+      },
+      {
+        "answer": "Yes. Based in Kathmandu, I work as an ecommerce growth specialist with stores across the valley and remotely — storefront, product pages, ecommerce SEO, paid campaigns and analytics handled as one system rather than four separate projects.",
+        "question": "Are you an ecommerce growth specialist in Kathmandu?"
+      },
+      {
+        "answer": "An ecommerce marketing expert in Nepal connects search, content and paid campaigns to revenue: SEO and product pages that earn traffic, Google and Meta Ads that capture demand, and conversion fixes that turn visits into orders. That is the scope I work in for stores in Nepal and abroad.",
+        "question": "What does an ecommerce marketing expert in Nepal do?"
+      },
+      {
+        "answer": "An ecommerce specialist in Kathmandu runs the day-to-day growth of an online store — platform and speed fixes, product page SEO, tracking, and campaign setup across Google and Meta. I do this for stores in Kathmandu Valley and remotely across Nepal.",
+        "question": "What does an ecommerce specialist in Kathmandu do?"
+      },
+      {
+        "answer": "Yes. I work as an ecommerce consultant in Nepal and an ecommerce consultant in Kathmandu, and as an ecommerce business consultant when a store needs a plan before it needs more work: what to fix, in what order, and what it should cost.",
+        "question": "Are you an ecommerce consultant in Nepal?"
+      },
+      {
+        "answer": "An ecommerce strategist in Kathmandu decides where a store should spend its time and money: which products and pages to push, which channels to use, and how to measure the result. I do that as part of the work, then carry it out.",
+        "question": "What does an ecommerce strategist in Kathmandu do?"
+      },
+      {
+        "answer": "Yes. As an ecommerce marketing expert in Nepal and ecommerce marketing specialist in Kathmandu, I run SEO, Google Ads and Meta Ads for online stores, measured by orders and revenue rather than clicks.",
+        "question": "Do you work as an ecommerce marketing expert in Nepal?"
+      },
+      {
+        "answer": "I can run the growth side of an online store: the website, search, ads, tracking and reporting. As an ecommerce expert in Kathmandu I do not handle stock or delivery, but I make sure the store, the traffic and the numbers work together.",
+        "question": "Can you manage my online store as an ecommerce management expert in Nepal?"
+      }
+    ],
+    "entity_signals": {
+      "knowsAbout": [
+        "Ecommerce Growth",
+        "Ecommerce SEO",
+        "Technical SEO",
+        "Shopify SEO",
+        "WooCommerce SEO",
+        "Web Development",
+        "Google Ads",
+        "Meta Ads",
+        "Conversion Rate Optimization",
+        "Generative Engine Optimization"
+      ],
+      "definedTerms": [
+        {
+          "name": "Ecommerce growth expert:",
+          "description": "A specialist who improves an online store across search visibility, conversion rate and order value so revenue grows profitably."
+        },
+        {
+          "name": "GEO (Generative Engine Optimization):",
+          "description": "optimising content so generative AI answer engines can find, quote and cite it"
+        },
+        {
+          "name": "AEO (Answer Engine Optimization):",
+          "description": "structuring content so search and AI tools can extract a direct answer to a question."
+        }
+      ]
+    },
+    "llm_summary": "Dipendra Guragain is an e-commerce specialist in Nepal and an ecommerce growth expert in Kathmandu, helping online stores grow through ecommerce SEO, Google Ads, Meta Ads and conversion rate optimisation.",
+    "focus_keyword": "ecommerce expert in nepal",
+    "keywords": [
+      "ecommerce expert in nepal",
+      "e-commerce expert in nepal",
+      "ecommerce specialist in kathmandu",
+      "e-commerce specialist in kathmandu",
+      "ecommerce expert in kathmandu",
+      "ecommerce specialist in nepal",
+      "e-commerce specialist in nepal",
+      "ecommerce growth expert in nepal",
+      "ecommerce website developer in nepal",
+      "ecommerce marketing expert in nepal",
+      "ecommerce seo expert in nepal"
+    ],
+    "og_image": null,
+    "twitter_title": null,
+    "twitter_description": null,
+    "twitter_image": null,
+    "canonical_override": null,
+    "nofollow": false
+  }
+}

@@ -1,5 +1,5 @@
 import { profile } from '@/data/profile';
-import { monthlyTiers, oneOffTiers, serviceStartingPrice } from '@/data/pricing';
+import { monthlyTiers, oneOffTiers, priceSpecification, serviceStartingPrice } from '@/data/pricing';
 import { identity, site, socialProfiles } from '@/data/seo';
 import { slugify } from '@/utils/slug';
 import { isoDate } from '@/utils/dates';
@@ -317,11 +317,7 @@ export function serviceNode(service: Service): Node {
             '@type': 'Offer',
             url,
             availability: 'https://schema.org/InStock',
-            priceSpecification: {
-              '@type': 'PriceSpecification',
-              priceCurrency: 'NPR',
-              minPrice: price,
-            },
+            priceSpecification: priceSpecification(price, service.priceBasis === 'monthly'),
           },
         }
       : {}),
@@ -627,11 +623,7 @@ export function pricingOffersNode(): Node | undefined {
       '@type': 'Offer',
       name: tier.name,
       url: tier.serviceSlug ? `${site.url}/services/${tier.serviceSlug}` : `${site.url}/pricing`,
-      priceSpecification: {
-        '@type': 'PriceSpecification',
-        priceCurrency: 'NPR',
-        minPrice: tier.fromNpr,
-      },
+      priceSpecification: priceSpecification(tier.fromNpr, tier.unit === 'per month'),
     })),
   };
 }

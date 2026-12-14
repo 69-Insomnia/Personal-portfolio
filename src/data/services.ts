@@ -662,7 +662,9 @@ const serviceOrder: UnnumberedService[] = [
     ],
     timeline: '4–10 weeks for a build, ongoing after',
     bestFor: 'An online store losing people before checkout',
-    fromNpr: 60000,
+    // Monthly, after the audit (2026-12-14). The NPR 60,000 here was the
+    // one-off store build price, which belongs to web-development.
+    fromNpr: 12000,
     icon: 'shopping-bag',
   },
   {
