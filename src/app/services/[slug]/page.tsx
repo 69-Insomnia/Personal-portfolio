@@ -13,6 +13,7 @@ import { ServiceProof } from '@/components/common/ServiceProof';
 import { SERVICE_PROOF } from '@/data/service-proof';
 import { SERVICE_LINKS, SERVICE_TECH_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
+import { WebsiteDeveloperProcess, WebsiteDeveloperServices } from '@/components/common/WebsiteDeveloperSections';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
@@ -422,8 +423,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 const PINNED_DESCRIPTIONS: Record<string, string> = {
   'ai-search':
     'AI SEO expert in Nepal: get your business cited in Google AI Overviews, ChatGPT and Perplexity with rankings, clear answers and schema. From NPR 10,000.',
+  // 2026-12-15: names both "website developer" and "web developer in Nepal".
   'website-developer-nepal':
-    'Website developer in Nepal and Kathmandu building fast business websites on WordPress, React and Next.js, with SEO, WhatsApp and tracking. From NPR 40,000.',
+    'Website developer and web developer in Nepal, based in Kathmandu: fast business websites and web apps on WordPress, React and Next.js. From NPR 40,000.',
 };
 
 const PINNED_TITLES: Record<string, string> = {
@@ -438,7 +440,9 @@ const PINNED_TITLES: Record<string, string> = {
   'ai-search': 'AI SEO Expert in Nepal | AI Search Optimization Kathmandu',
   'cro-website-optimisation': 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
   'local-seo': 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
-  'website-developer-nepal': 'Website Developer in Nepal | Web Developer in Kathmandu',
+  // 2026-12-15: was "Website Developer in Nepal | Web Developer in Kathmandu",
+  // which never said "web developer in Nepal", the page's second target.
+  'website-developer-nepal': 'Website Developer & Web Developer in Nepal | Kathmandu',
 };
 
 /** Visible H1 for the same three pages, matching the pinned titles. */
@@ -446,7 +450,7 @@ const PINNED_H1: Record<string, string> = {
   'ai-search': 'AI SEO Expert in Nepal (Kathmandu)',
   'cro-website-optimisation': 'CRO Expert in Nepal (Kathmandu)',
   'local-seo': 'Local SEO Expert in Nepal (Kathmandu)',
-  'website-developer-nepal': 'Website Developer in Nepal (Kathmandu)',
+  'website-developer-nepal': 'Website & Web Developer in Nepal (Kathmandu)',
 };
 
 export default async function ServicePage({ params }: PageProps) {
@@ -798,8 +802,9 @@ export default async function ServicePage({ params }: PageProps) {
                   serviceType: 'Website Development',
                   alternateName: [
                     'Website Developer in Nepal',
-                    'Website Developer in Kathmandu',
                     'Web Developer in Nepal',
+                    'Website Developer in Kathmandu',
+                    'Web Developer in Kathmandu',
                   ],
                   offers: PACKAGES_BY_PLATFORM.nextjs.map((pack) => ({
                     '@type': 'Offer',
@@ -1021,6 +1026,9 @@ export default async function ServicePage({ params }: PageProps) {
             </div>
           ) : null}
 
+          {/* Service types and technology, business-website page only. */}
+          {service.slug === 'website-developer-nepal' ? <WebsiteDeveloperServices /> : null}
+
           {/* Website cost breakdown, from the prices the site already publishes. */}
           {service.slug === 'web-development' || isPlatformPage ? (
             <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
@@ -1132,6 +1140,11 @@ export default async function ServicePage({ params }: PageProps) {
                 </Reveal>
               </div>
             </div>
+          ) : null}
+
+          {/* Process and reasons to hire, business-website page only. */}
+          {service.slug === 'website-developer-nepal' ? (
+            <WebsiteDeveloperProcess timeline={service.timeline} />
           ) : null}
 
           {/* Sourced statistics, when the admin has entered any. The audit's
@@ -1354,7 +1367,7 @@ export default async function ServicePage({ params }: PageProps) {
                       {profile.name}
                     </Link>
                     <p className="mt-1 text-sm font-medium text-accent">
-                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : service.slug === 'website-developer-nepal' ? 'Website Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
+                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : service.slug === 'website-developer-nepal' ? 'Website & Web Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
                     {isEcomMarketing ? (

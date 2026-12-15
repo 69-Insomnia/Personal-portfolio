@@ -537,16 +537,17 @@ export const serviceKeywords: Record<string, string[]> = {
   // Kathmandu). "Website Developer in Kathmandu" moved here from
   // web-development, which now targets ecommerce only.
   'website-developer-nepal': [
+    // 2026-12-15: "Web Developer in Nepal" moved up as the second target.
     'Website Developer in Nepal',
+    'Web Developer in Nepal',
     'Best Website Developer in Nepal',
     'Hire Website Developer in Nepal',
     'Website Developer in Kathmandu',
+    'Web Developer in Kathmandu',
     'Best Website Developer in Kathmandu',
     'Hire Website Developer in Kathmandu',
     'Freelance Website Developer in Nepal',
     'Top Website Developer in Nepal',
-    'Web Developer in Nepal',
-    'Web Developer in Kathmandu',
     'Website Design in Kathmandu',
     'Business Website Development in Nepal',
   ],

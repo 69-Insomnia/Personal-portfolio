@@ -168,11 +168,15 @@ const serviceOrder: UnnumberedService[] = [
      */
     title: 'Business Website Development',
     shortName: 'Business Websites',
-    seoTitle: 'Website Developer in Nepal | Web Developer in Kathmandu',
+    // 2026-12-15: title, description and the "website or web developer"
+    // section now target "web developer in Nepal" as well. The "What kind of
+    // websites do you build?" section became the service cards in
+    // src/components/common/WebsiteDeveloperSections.tsx.
+    seoTitle: 'Website Developer & Web Developer in Nepal | Kathmandu',
     shortDescription:
-      'Website developer in Nepal and Kathmandu building fast business websites on WordPress, React and Next.js, with SEO, WhatsApp and tracking. From NPR 40,000.',
+      'Website developer and web developer in Nepal, based in Kathmandu: fast business websites and web apps on WordPress, React and Next.js. From NPR 40,000.',
     description:
-      "I'm Dipendra Guragain, a website developer in Nepal based in Kathmandu. I design and build business websites for service companies, consultancies, travel and hospitality brands and other businesses that need enquiries rather than an online store. Each site is built on the platform that fits how you will run it: WordPress when your team needs to edit pages and publish posts, or React and Next.js when the site has to be fast, custom or connected to other systems. Every build includes a mobile-first design, page speed work, an SEO-ready structure with schema, a WhatsApp button and enquiry forms that reach the right inbox, and GA4 tracking that shows which pages bring enquiries. Business websites start from NPR 40,000 for up to five pages, with the price fixed in writing before work starts. You work directly with the developer, in Kathmandu or remotely anywhere in Nepal.",
+      "I'm Dipendra Guragain, a website developer and web developer in Nepal, based in Kathmandu. I design and build business websites for service companies, consultancies, travel and hospitality brands and other businesses that need enquiries rather than an online store. Each site is built on the platform that fits how you will run it: WordPress when your team needs to edit pages and publish posts, or React and Next.js when the site has to be fast, custom or connected to other systems. Every build includes a mobile-first design, page speed work, an SEO-ready structure with schema, a WhatsApp button and enquiry forms that reach the right inbox, and GA4 tracking that shows which pages bring enquiries. Business websites start from NPR 40,000 for up to five pages, with the price fixed in writing before work starts. You work directly with the developer, in Kathmandu or remotely anywhere in Nepal.",
     body: [
       {
         heading: 'What does a website developer in Nepal do?',
@@ -182,17 +186,17 @@ const serviceOrder: UnnumberedService[] = [
         ],
       },
       {
+        heading: 'Website developer or web developer in Nepal: is there a difference?',
+        paragraphs: [
+          'In Nepal the two titles are used for the same job, and most businesses searching for either want the same thing: someone who can plan, design and build a website that brings in customers. "Website developer" usually means building the sites businesses use to win enquiries; "web developer" is the wider term and also covers web applications such as booking systems, dashboards and portals.',
+          'I work as both. Most projects are business websites on WordPress, React and Next.js, and some are web applications, such as the Resthru restaurant system with QR ordering, a kitchen display and billing. Whichever title you search for, ask to see live work of the kind you need.',
+        ],
+      },
+      {
         heading: 'Are you a website developer in Kathmandu?',
         paragraphs: [
           'Yes. I am based in Kathmandu and build websites for businesses in the valley and across Nepal. Star Global Vision is a Kathmandu consultancy, Trip Zone is a travel company and POM\'s Penthouse is a serviced-apartment residence in Lakeside, Pokhara; each case study shows what was built and why.',
           'You work directly with the person designing and building your site, in person in Kathmandu or over WhatsApp, email and calls, with no account manager in between.',
-        ],
-      },
-      {
-        heading: 'What kind of websites do you build?',
-        paragraphs: [
-          'Business and service websites, consultancy and education sites, travel and tour sites with package pages, hotel and apartment sites with WhatsApp booking, landing pages for campaigns, and custom web applications such as the Resthru restaurant system, with QR ordering, a kitchen display and billing.',
-          'Online stores are a separate service: see ecommerce website development for Shopify, WooCommerce and custom stores with eSewa, Khalti and cash on delivery.',
         ],
       },
       {

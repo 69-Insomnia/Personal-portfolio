@@ -199,7 +199,7 @@ export function WebsiteCostBreakdown({ variant }: { variant: Variant }) {
           Need a business website without a shop? Those start from{" "}
           {formatPrice(PACKAGES_BY_PLATFORM.nextjs[0].npr)}: see{" "}
           <Link href="/services/website-developer-nepal" className={linkClass}>
-            business website prices from a website developer in Nepal
+            business website prices from a web developer in Nepal
           </Link>
           .
         </p>

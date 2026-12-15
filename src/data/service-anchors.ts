@@ -75,7 +75,8 @@ const SERVICE_LABELS: Record<string, string> = {
   'ecommerce-marketing': 'Ecommerce Marketing Expert in Nepal',
   'seo-services': 'Ecommerce SEO Expert in Nepal',
   'ecommerce-growth': 'Ecommerce Growth Expert in Nepal',
-  'website-developer-nepal': 'Website Developer in Nepal',
+  // 2026-12-15: names the page's second target too.
+  'website-developer-nepal': 'Website Developer & Web Developer in Nepal',
 };
 
 export function serviceLabel(s: { slug: string; title: string }): string {
