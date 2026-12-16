@@ -11,7 +11,7 @@ import { RelatedBlock } from '@/components/common/RelatedBlock';
 import { KeywordLinks } from '@/components/common/KeywordLinks';
 import { ServiceProof } from '@/components/common/ServiceProof';
 import { SERVICE_PROOF } from '@/data/service-proof';
-import { SERVICE_LINKS, SERVICE_TECH_LINKS } from '@/data/service-anchors';
+import { SERVICE_ANCHOR_OVERRIDES, SERVICE_LINKS, SERVICE_TECH_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
 import { WebsiteDeveloperProcess, WebsiteDeveloperServices } from '@/components/common/WebsiteDeveloperSections';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
@@ -499,7 +499,7 @@ export default async function ServicePage({ params }: PageProps) {
    * only from the published `experience` rows and the live project count, so
    * the line can never claim more than the site can show.
    */
-  const roles = experience.filter((item) => !item.isPlaceholder && item.role && item.company);
+  const allRoles = experience.filter((item) => !item.isPlaceholder && item.role && item.company);
   const liveProjects = allProjects.filter((project) => !project.isPlaceholder).length;
   const lastUpdated = formatUpdated(service.updatedAt);
 
@@ -510,6 +510,15 @@ export default async function ServicePage({ params }: PageProps) {
    * the database exactly as they did before the retarget.
    */
   const isDigitalMarketing = service.slug === DM_SLUG;
+
+  /**
+   * The visible "Experience" line. On the digital marketing page, "Web
+   * Developer" roles read as off-topic next to a marketing H1, so only the
+   * marketing roles are listed there (falling back to all of them if none
+   * remain). The Person schema's `alumniOf` still uses every role.
+   */
+  const marketingRoles = allRoles.filter((item) => !/developer/i.test(item.role ?? ''));
+  const roles = isDigitalMarketing && marketingRoles.length ? marketingRoles : allRoles;
   /**
    * The consolidated ecommerce-growth-cluster page (see the long comment on
    * this slug's entry in `src/data/services.ts`). Its card/listing `title`
@@ -611,11 +620,11 @@ export default async function ServicePage({ params }: PageProps) {
    * `OrganizationRole` wrapping the organisation). Same `@id`, so consumers
    * merge it into the one Person rather than seeing a second one.
    */
-  const personRolesNode = roles.length
+  const personRolesNode = allRoles.length
     ? {
         '@type': 'Person',
         '@id': personId,
-        alumniOf: roles.map((item) => ({
+        alumniOf: allRoles.map((item) => ({
           '@type': 'OrganizationRole',
           roleName: item.role,
           description: `${item.role} at ${item.company} for ${item.period.toLowerCase()}`,
@@ -1004,7 +1013,7 @@ export default async function ServicePage({ params }: PageProps) {
           {/* Keyword-anchored links to the closest related services. */}
           {linkedSlugs.length ? (
             <div className="mt-6 lg:grid lg:grid-cols-12">
-              <KeywordLinks slugs={linkedSlugs} techIds={SERVICE_TECH_LINKS[service.slug]} className="lg:col-span-8 lg:col-start-5" />
+              <KeywordLinks slugs={linkedSlugs} techIds={SERVICE_TECH_LINKS[service.slug]} overrides={SERVICE_ANCHOR_OVERRIDES[service.slug]} className="lg:col-span-8 lg:col-start-5" />
             </div>
           ) : null}
 
@@ -1370,7 +1379,16 @@ export default async function ServicePage({ params }: PageProps) {
                       {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : service.slug === 'website-developer-nepal' ? 'Website & Web Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
-                    {isEcomMarketing ? (
+                    {isDigitalMarketing ? (
+                      <>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          I plan and run SEO, Google Ads, Meta Ads, content and landing-page work for service businesses and brands in Kathmandu and across Nepal, with tracking set up first so every channel is judged on enquiries and sales.
+                        </p>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          You deal with me directly from the audit to the monthly report: no account manager in between, and one set of numbers you can check against your own records.
+                        </p>
+                      </>
+                    ) : isEcomMarketing ? (
                       <>
                         <p className="mt-3 leading-relaxed text-muted">
                           From Facebook and Instagram ads to Google Shopping and WhatsApp, I plan and run the marketing that brings buyers to your store and brings them back for a second order.

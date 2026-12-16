@@ -107,10 +107,10 @@ export function Footer({ services }: FooterProps) {
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
               <h2 className="max-w-2xl text-h2">
-                Let&apos;s find out what&apos;s holding your store back.
+                Let&apos;s find out what&apos;s holding your business back.
               </h2>
               <p className="measure mt-5 text-lead text-muted">
-                Send over the store and the problem, and you&apos;ll get an honest read on
+                Send over your website or store and the problem, and you&apos;ll get an honest read on
                 which fix is worth making first — usually before anything is paid for.
               </p>
             </div>

@@ -106,7 +106,7 @@ export const DM_SERVICE_TYPE = 'Digital marketing';
  * citations are pulled from the first third of a page.
  */
 export const DM_AI_ANSWER =
-  'Dipendra Guragain is a digital marketing expert based in Kathmandu who helps businesses in Nepal get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. One strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2-3 week audit, then runs at NPR 15,000 per month, with ad budget paid directly to Google and Meta. The Nano Store and DrillThru case studies show what was changed and what happened next.';
+  'Dipendra Guragain is a digital marketing expert in Nepal, based in Kathmandu. He helps businesses get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. Clients get one strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2–3 week audit, and the whole engagement is a flat NPR 15,000 per month, with ad budget paid directly to Google and Meta. The Nano Store and DrillThru case studies show what was changed and what happened next.';
 
 /**
  * The visible FAQs. Each question is genuinely distinct: earlier versions
@@ -123,7 +123,7 @@ export const DM_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'What does a digital marketing expert actually do?',
     answer:
-      'They plan and run the channels that bring customers to a business online — SEO, content, Google and Meta Ads, and conversion work on the pages people land on — as one strategy judged on sales and enquiries rather than clicks. For an online store that means product and category page SEO, shopping ads and checkout conversion; for a service business, the same channels aimed at enquiries.',
+      'They plan and run the channels that bring customers to a business online — SEO, content, Google and Meta Ads, and conversion work on the pages people land on — as one strategy judged on enquiries and sales rather than clicks. For a service business that means search and ads aimed at calls, WhatsApp chats and form enquiries, and landing pages built to turn that traffic into leads. Online stores need the same channels aimed at orders, which my ecommerce marketing service covers.',
   },
   {
     question: 'Do you work as a digital marketing expert in Kathmandu?',
@@ -173,7 +173,7 @@ export const DM_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'Do you work with businesses outside Kathmandu?',
     answer:
-      'Yes. I work remotely across Nepal with ecommerce stores and other businesses in Lalitpur, Bhaktapur, Pokhara, Biratnagar, Chitwan and elsewhere. Everything runs over WhatsApp, email and scheduled calls, and the audit and monthly report work the same way they would if you were sitting across the table in Kathmandu.',
+      'Yes. I work remotely across Nepal with service businesses, brands and online stores in Lalitpur, Bhaktapur, Pokhara, Biratnagar, Chitwan and elsewhere. Everything runs over WhatsApp, email and scheduled calls, and the audit and monthly report work the same way they would if you were sitting across the table in Kathmandu.',
   },
 ];
 

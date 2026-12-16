@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
-import { SERVICE_ANCHORS } from '@/data/service-anchors';
+import { SERVICE_ANCHORS, type ServiceAnchor } from '@/data/service-anchors';
 import { techBlocks } from '@/data/platform-services';
 
 /**
@@ -13,15 +13,18 @@ export function KeywordLinks({
   techIds = [],
   title = 'Related services',
   className = '',
+  overrides = {},
 }: {
   slugs: string[];
   techIds?: string[];
+  /** Per-page anchor and note for a slug, where the default anchor fits the linked page but not this one. */
+  overrides?: Record<string, ServiceAnchor>;
   title?: string;
   className?: string;
 }) {
   const items = [
     ...slugs.flatMap((slug) => {
-      const anchor = SERVICE_ANCHORS[slug];
+      const anchor = overrides[slug] ?? SERVICE_ANCHORS[slug];
       return anchor ? [{ href: `/services/${slug}`, ...anchor }] : [];
     }),
     ...techIds.flatMap((id) => {

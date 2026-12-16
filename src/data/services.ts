@@ -808,14 +808,14 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'Why hire a digital marketing expert in Nepal?',
         paragraphs: [
-          'That is a different job from running four channels well in isolation. When search, ads and content are optimised separately by different people against different targets, the business can hit every one of those targets and still not grow, because none of them was measuring the thing that mattered.',
+          'You hire a digital marketing expert in Nepal to make SEO, Google Ads, Meta Ads, content and your website work as one plan aimed at enquiries and sales. That is a different job from running four channels well in isolation. When search, ads and content are optimised separately by different people against different targets, the business can hit every one of those targets and still not grow, because none of them was measuring the thing that mattered.',
           'What makes it work is agreeing in advance what each channel is supposed to return, and on what timeline. Without that, nothing ever gets cut, because every channel can produce an anecdote about the time it worked. A digital marketing expert in Nepal is hired to make that decision on the numbers rather than defend every channel forever.',
         ],
       },
       {
         heading: 'What a digital marketing expert in Kathmandu actually does',
         paragraphs: [
-          'The plan and the numbers behind it. Which channel gets the next rupee, what each one is expected to return, and what gets cut when it does not deliver.',
+          'A digital marketing expert in Kathmandu owns the plan and the numbers behind it: which channel gets the next rupee, what each one is expected to return, and what gets cut when it does not deliver.',
           'In practice that means SEO and content that earn search traffic, Google and Meta Ads watched against cost per enquiry, landing-page conversion work, and one tracking setup underneath all of it — so the monthly report describes the same numbers everyone is looking at.',
           'I would rather run three things properly than six badly. Most marketing budgets I see are spread thin enough that no single channel has enough data or enough spend to work at all.',
         ],
@@ -823,7 +823,7 @@ const serviceOrder: UnnumberedService[] = [
       {
         heading: 'Digital marketing services in Kathmandu and across Nepal',
         paragraphs: [
-          'For most small businesses in Nepal, search. The demand already exists and someone is already looking, which makes it far cheaper than creating demand from scratch with advertising.',
+          'My digital marketing services in Kathmandu start with search, because for most small businesses in Nepal that is where the cheapest customers are. The demand already exists and someone is already looking, which makes it far cheaper than creating demand from scratch with advertising.',
           'Paid social comes next, once there is something worth sending people to. Advertising a page that does not convert is the most reliable way to conclude, wrongly, that advertising does not work.',
           'So the service covers SEO and content, Google Ads, Meta Ads, conversion work on the pages campaigns land on, and the analytics that decide what happens next — planned for businesses in Kathmandu and delivered across Nepal.',
         ],

@@ -13,6 +13,21 @@ export interface ServiceAnchor {
   note: string;
 }
 
+/**
+ * Per-page overrides for `KeywordLinks`, keyed by the page's slug. The
+ * digital marketing page is aimed at service businesses, so "Ecommerce SEO
+ * expert in Nepal" reads wrong there; it links the SEO page with that page's
+ * other target phrase instead.
+ */
+export const SERVICE_ANCHOR_OVERRIDES: Record<string, Record<string, ServiceAnchor>> = {
+  'digital-marketing': {
+    'seo-services': {
+      anchor: 'SEO services in Kathmandu',
+      note: 'Technical SEO, on-page SEO and content that bring enquiries and sales from Google.',
+    },
+  },
+};
+
 export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
   'web-development': {
     anchor: 'Ecommerce website developer in Nepal',
