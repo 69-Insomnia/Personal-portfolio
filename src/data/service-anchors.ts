@@ -167,6 +167,12 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
   'ecommerce-one-system': 'ecommerce-growth',
   'how-long-does-seo-take': 'seo-services',
   'technical-seo-foundations': 'seo-services',
+  // 2026-12-18: the three posts about business websites and web apps (not
+  // stores) had no service page, so /services/website-developer-nepal had no
+  // in-article links at all. They now send their strength there.
+  'hotel-website-direct-bookings-nepal': 'website-developer-nepal',
+  'whatsapp-booking-site': 'website-developer-nepal',
+  'restaurant-qr-ordering-system-nepal': 'website-developer-nepal',
 };
 
 /**
@@ -176,6 +182,9 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
  * ", based in Kathmandu", so these stay "in Nepal".
  */
 export const POST_ANCHOR_OVERRIDE: Record<string, string> = {
+  // A restaurant ordering system is a web application, so this one carries
+  // the page's second target, "web developer in Nepal".
+  'restaurant-qr-ordering-system-nepal': 'Web developer in Nepal',
   'ecommerce-website-development-nepal': 'Ecommerce website development in Nepal',
   'how-to-start-online-store-nepal': 'Ecommerce website development in Nepal',
   'daraz-vs-own-ecommerce-website-nepal': 'Ecommerce website development in Nepal',
