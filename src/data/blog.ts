@@ -147,7 +147,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-start-online-store-nepal",
-    title: "How to Start an Online Store in Nepal: A Step-by-Step Guide for 2026",
+    title: "How to Start an Online Store in Nepal: A Step-by-Step Guide",
     excerpt: "Everything you need to start selling online in Nepal: registration, choosing what to sell, building the store, payments, delivery, and getting your first customers. Written for first-time sellers.",
     category: "Ecommerce",
     date: "29 November 2026",
@@ -1012,9 +1012,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'digital-marketing-expert-nepal',
     title:
-      'Digital Marketing Expert in Nepal: How to Find and Hire the Right Digital Marketing Specialist in Kathmandu (2026 Guide)',
+      'Digital Marketing Expert in Nepal: How to Find and Hire the Right Digital Marketing Specialist in Kathmandu',
     excerpt:
-      'How to find and hire a digital marketing expert in Nepal in 2026: what they do, what it costs (NPR 15,000/month), 8 questions to ask and red flags to avoid.',
+      'How to find and hire a digital marketing expert in Nepal: what they do, what it costs (NPR 15,000/month), 8 questions to ask and red flags to avoid.',
     category: 'Digital Marketing',
     date: '19 November 2026',
     readingTime: '6 min read',
@@ -1030,7 +1030,7 @@ export const blogPosts: BlogPost[] = [
     ],
     content: [
       'To hire the right digital marketing expert in Nepal, shortlist three specialists, ask each for a 2-3 week audit plan and a fixed monthly price, and check they can show real Nepali results before signing anything long. In Kathmandu I run this as one package at NPR 15,000 per month, with ad budget paid direct to Google and Meta.',
-      'I\'m Dipendra Guragain, a digital marketing expert in Kathmandu. This guide is the hiring checklist I wish clients came to me with: what the job actually involves, what the Nepali market looks like in 2026, what it should cost, and the eight questions that separate someone who runs ads from someone who can grow a business.',
+      'I\'m Dipendra Guragain, a digital marketing expert in Kathmandu. This guide is the hiring checklist I wish clients came to me with: what the job actually involves, what the Nepali market looks like now, what it should cost, and the eight questions that separate someone who runs ads from someone who can grow a business.',
       '## What a Digital Marketing Expert in Nepal Actually Does',
       'Too many Nepali businesses hire four suppliers — one for SEO, one for Google Ads, one for Meta Ads, one for content — and none of them owns the number that matters. An expert works differently: one strategy, one tracking setup, one monthly report, and one person accountable for enquiries and sales.',
       '• Strategy first — deciding which channels your business actually needs, instead of selling all of them to you.',
@@ -1038,7 +1038,7 @@ export const blogPosts: BlogPost[] = [
       '• Paid ads — [Google Ads](/services/google-ads) and [Meta Ads](/services/meta-ads) run against a target cost per enquiry rather than impressions.',
       '• Content and landing pages — what turns a click into a WhatsApp chat or a filled-in form.',
       '• Tracking and reporting — one dashboard, one monthly report, and numbers you can check yourself.',
-      '## Why Nepal\'s Digital Market Is Worth Attention in 2026',
+      '## Why Nepal\'s Digital Market Is Worth Attention',
       '### What the numbers say',
       'Nepal is a small market, but it is not an offline one. Four figures frame why hiring well matters here:',
       '• 16.6 million internet users — 56.0% of the population — and 14.8 million social media user identities as of October 2025 (DataReportal, Digital 2026: Nepal).',
@@ -1132,9 +1132,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'how-to-grow-ecommerce-in-nepal-2026',
     title:
-      'How to Grow Ecommerce in Nepal in 2026: The Complete Step-by-Step Guide from an Ecommerce Expert in Nepal',
+      'How to Grow Ecommerce in Nepal: The Complete Step-by-Step Guide from an Ecommerce Expert in Nepal',
     excerpt:
-      'How to grow ecommerce in Nepal in 2026: legal setup, eSewa and Khalti, delivery, SEO, AI search and ads, from an ecommerce expert in Nepal.',
+      'How to grow ecommerce in Nepal: legal setup, eSewa and Khalti, delivery, SEO, AI search and ads, from an ecommerce expert in Nepal.',
     category: 'Ecommerce',
     date: '2 November 2026',
     readingTime: '18 min read',
@@ -1149,7 +1149,7 @@ export const blogPosts: BlogPost[] = [
     ],
     content: [
       'Here is the short version: register your online business, build a fast mobile-first store, accept eSewa, Khalti, Fonepay and Cash on Delivery, and deliver reliably. Earn trust first. Then scale with social media, SEO, AI search and ads you actually measure.',
-      'I\'m Dipendra Guragain, an ecommerce expert in Nepal. I work on ecommerce growth, SEO, AI search, website development and digital marketing. This guide walks through how to grow ecommerce in Nepal in 2026, step by step — using how Nepalis actually pay, how delivery really works here, the newer registration rules, and the search tools shoppers use today.',
+      'I\'m Dipendra Guragain, an ecommerce expert in Nepal. I work on ecommerce growth, SEO, AI search, website development and digital marketing. This guide walks through how to grow ecommerce in Nepal, step by step — using how Nepalis actually pay, how delivery really works here, the newer registration rules, and the search tools shoppers use today.',
       '## How to Grow Ecommerce in Nepal: The Short Version',
       'If you only read one section, read this one.',
       '• **Register legally.** This applies even if you only sell on Facebook, Instagram, TikTok or WhatsApp — Nepal\'s e-commerce rules cover all of it.',

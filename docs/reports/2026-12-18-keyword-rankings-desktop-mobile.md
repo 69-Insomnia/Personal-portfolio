@@ -255,3 +255,64 @@ The page was retargeted at "web developer in Nepal" on **15 Dec** (commit 74eca7
 5. **Wait and measure.** New pages from a low-authority site usually take 4–12 weeks to settle. Recheck in Search Console around 5 Jan and again in early February.
 
 No page can be guaranteed position 1. The top 10 are agencies with years of links and directory listings, and the gap is off-site authority, not page content.
+
+## Live check, 19 Dec 2026: "ecommerce website developer in nepal" on Google, Bing and AI
+
+Signed-out checks from Nepal (`gl=np`, personalisation off), 19 Dec.
+
+| Where | Result |
+|---|---|
+| **Google, blue links** | **#17**: the *blog post* "Ecommerce Website Development in Nepal: Step-by-Step". The service page /services/web-development is **not in the top 30**. |
+| **Google AI Overview** | Not cited. Names Web Creation Nepal, Webtech Nepal, Xelwel, Delta Tech, eSignature and Clutch. |
+| **Google AI Mode** | Not cited. Names Webtech Nepal and quotes Kokil Thapa's 2026 cost guide. |
+| **Bing, blue links** | Not in the top 19. |
+| **Bing Copilot Search** | Not cited. The answer is built from **GoodFirms** and **Clutch** listings (Hyberlab, Genesis, Namche Web, Logica Beans, Web Creation Nepal) and kokil.com.np. |
+| Perplexity, ChatGPT | Not checked: both require an account to answer. |
+
+**Google top 10:** webcreationnepal.com, kokil.com.np, websitedevelopernepal.com, esignature.com.np, upwork.com, webtechnepal.com, deltatechnepal.com, nirvanstudio.com, clutch.co. Two of them (Kokil Thapa, Sujan at websitedevelopernepal.com) are individual freelancers, and jenishbhandari.com.np ranks #21 with a service page titled "Ecommerce website developer in Nepal".
+
+**What this says**
+1. Google prefers the blog post to the service page, the same pattern Search Console showed (blog 7.9 vs service 39.9 on mobile). Search Console's average makes it look better than the live #17 because of AI-answer impressions.
+2. Every AI answer leans on directory listings (GoodFirms, Clutch) and one freelancer's content (Kokil). You are on neither directory, so AI answers have no outside source that names you. **A GoodFirms and a Clutch profile is the single most direct route into these AI answers.**
+3. Freelancers do reach page 1 here, so this keyword is winnable for a one-person site. The gap is outside signals, not page content.
+
+## Live check, 19 Dec 2026: "ecommerce marketing expert in nepal"
+
+Signed-out checks from Nepal, 19 Dec.
+
+| Where | Result |
+|---|---|
+| **Google, blue links** | **#5**: the *homepage* ("Ecommerce Expert in Nepal \| Ecommerce Specialist in Kathmandu"). /services/ecommerce-marketing is not in the top 18. |
+| **Google AI Overview** | **Named**, second of five independent specialists: "funnel-style e-commerce growth covering SEO, Shopify/WooCommerce optimization, CRO, and Meta & Google Ads". |
+| **Google AI Mode** | Not named. Built from Google Maps business listings (Theme Nepal, Neto Digital, Yeti Studio, Digital Raghu), Sortlist and Upwork. |
+| **Bing, blue links** | **#2** homepage, **#5** /services/ecommerce-growth. #1 is jenishbhandari.com.np/services/ecommerce-marketing. |
+| **Bing Copilot** | **Named, #3 of 3** "top ecommerce marketing experts in Nepal", after Jenish Bhandari and Arjan KC. Labelled "Ecommerce SEO & Conversion Specialist", citing the homepage and the Nano Store SEO numbers. |
+
+**The ecommerce marketing page (/services/ecommerce-marketing):**
+- Title, H1 and description lead with "Ecommerce Marketing Expert in Nepal". It is indexable and has Service, WebPage and FAQPage schema.
+- About 2,300 words, half the ecommerce developer page. The exact phrase appears 13 times, and 6 headings repeat it.
+- One case study, Nano Store, which is SEO rather than marketing. The only marketing result is the camera retailer's 143 WhatsApp chats at NPR 5–7 each.
+- No tables, no description of what happens each month, and no email marketing.
+- About 16 internal links, all with keyword anchors; the footer does not link to it.
+
+**Why the homepage wins and the page does not:** the homepage has the site's authority and Google reads it as "ecommerce expert". The service page has the right words but little proof that it is about *marketing results*. Copilot ranks the competitors above you on concrete marketing evidence: Jenish's monthly system (campaign calendar, creators, email, festival sales, reporting on orders and cost per order) and Arjan's numbers (+487% organic sessions, −40% cost per lead).
+
+## Site-wide SEO and GEO pass, 21 Dec 2026
+
+**Audit of all 59 sitemap URLs (live):** every page returns 200 with a self-referencing canonical, one H1, `index, follow`, titles of 47–63 characters and descriptions of 139–166. Images with empty alt text are decorative (`aria-hidden`). No technical blockers. The gap was content shape: only 2 of 12 service pages had a table, none had a quotable key-facts list, and CRO and local SEO are thin (about 1,230–1,310 words) with no published price or timeline.
+
+**Changes (code, not yet deployed):**
+- Every service page except web-development (which has its own) now has a "[role] in Nepal: key facts" list built from the page's own scope, deliverables, timeline, starting price, best-for and proof (`ServiceKeyFacts`).
+- /services/ecommerce-marketing: a monthly-work list, a Meta vs Google Shopping vs WhatsApp table and a campaign results table (306 WhatsApp conversations for US$22.62 across three October campaigns, plus the 143-chat campaign); the results FAQ now gives those figures.
+- /services/meta-ads: proof block with the 306-conversation result.
+
+**Database (applied, live within 5 minutes):** `price_basis = 'monthly'` for meta-ads, google-ads, digital-marketing and ecommerce-marketing, so "Starting from NPR 15,000" now reads "per month" and the Service schema publishes a monthly price. Backup: docs/backups/2026-12-21-monthly-price-basis.json.
+
+**Open:** AI search is priced NPR 10,000 on its service page and meta description but NPR 20,000 per month on /pricing. CRO and local SEO publish no price or timeline.
+
+### Years, keywords and titles (21 Dec 2026, database, live)
+
+- **Evergreen titles.** Nine posts said "2026" in titles, descriptions, excerpts, answers or keywords where it only meant "now"; that is removed (scripts/seo-evergreen-and-keywords.ts, backup docs/backups/2026-12-21-seo-evergreen-and-keywords.json). Dated facts stay. The URLs /blog/how-meta-ads-work-2026, /blog/how-to-grow-ecommerce-in-nepal-2026 and /blog/best-ecommerce-marketing-for-small-businesses-2026 keep their slugs, because a new URL would reset their rankings.
+- **Titles rewritten to 50–61 characters** (scripts/set-evergreen-post-titles.ts) because `clampTitle` pads anything under 50 with a place name. That briefly produced "How Long Does SEO Take? An Honest Timeline in Kathmandu" live. It also fixed two titles that were wrong before today: "WhatsApp Marketing in Kathmandu, Nepal | Expert in Kathmandu" and "Ecommerce Is One System, Not Four Channels in Kathmandu" (scripts/add-one-system-post-title.ts).
+- **Focus keywords:** ai-search (was empty) → AI SEO Expert in Nepal; local-seo → Local SEO Expert in Nepal (title says Nepal); shopify-woocommerce-wordpress → "Shopify, WooCommerce and WordPress Development in Nepal" (was "Shopify Developer in Kathmandu", which /technologies/shopify targets); how-to-start-online-store-nepal → "how to start an online store in nepal".
+- **Post dates** in one format ("2 November 2026", "12 October 2026").

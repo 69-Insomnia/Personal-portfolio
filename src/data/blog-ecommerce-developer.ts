@@ -14,9 +14,9 @@ import type { BlogPost } from '@/types';
 export const ecommerceDeveloperPosts: BlogPost[] = [
   {
     slug: 'ecommerce-website-cost-nepal',
-    title: 'How Much Does an Ecommerce Website Cost in Nepal? (2026 Price Guide)',
+    title: 'How Much Does an Ecommerce Website Cost in Nepal? (Price Guide)',
     excerpt:
-      'What an ecommerce website costs in Nepal in 2026: build prices for Shopify, WooCommerce and custom stores, yearly running costs, what changes the price, and how to avoid paying twice.',
+      'What an ecommerce website costs in Nepal: build prices for Shopify, WooCommerce and custom stores, yearly running costs, what changes the price, and how to avoid paying twice.',
     category: 'Ecommerce',
     date: '5 December 2026',
     readingTime: '5 min read',

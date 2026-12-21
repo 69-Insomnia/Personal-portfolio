@@ -16,7 +16,7 @@ import type { BlogPost } from '@/types';
 export const ecommerceDevelopmentPosts: BlogPost[] = [
   {
     slug: 'ecommerce-website-development-nepal',
-    title: 'Ecommerce Website Development in Nepal: The Step-by-Step Process (2026)',
+    title: 'Ecommerce Website Development in Nepal: The Step-by-Step Process',
     excerpt:
       'How ecommerce website development works in Nepal, step by step: planning, platform, design, products, eSewa, Khalti and COD checkout, SEO, testing and launch, with a real store build as the example.',
     category: 'Ecommerce',

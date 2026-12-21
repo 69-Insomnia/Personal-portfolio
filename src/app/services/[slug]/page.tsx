@@ -14,6 +14,17 @@ import { SERVICE_PROOF } from '@/data/service-proof';
 import { SERVICE_ANCHOR_OVERRIDES, SERVICE_LINKS, SERVICE_TECH_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
 import { WebsiteDeveloperProcess, WebsiteDeveloperServices } from '@/components/common/WebsiteDeveloperSections';
+import {
+  EcommerceDeveloperFacts,
+  EcommercePaymentsDelivery,
+  EcommercePlatformComparison,
+} from '@/components/common/EcommerceDeveloperSections';
+import {
+  EcommerceMarketingChannels,
+  EcommerceMarketingMonthly,
+  EcommerceMarketingResults,
+} from '@/components/common/EcommerceMarketingSections';
+import { ServiceKeyFacts } from '@/components/common/ServiceKeyFacts';
 import { PACKAGES_BY_PLATFORM, formatPrice } from '@/data/platform-pricing';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
@@ -21,7 +32,7 @@ import { Container } from '@/components/ui/Container';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SectionLabel } from '@/components/ui/SectionLabel';
-import { formatNpr, priceUnitSuffix, serviceStartingPrice } from '@/data/pricing';
+import { formatNpr, monthlyTiers, oneOffTiers, priceUnitSuffix, serviceStartingPrice } from '@/data/pricing';
 import {
   PLATFORM_ANSWER,
   PLATFORM_DESCRIPTION,
@@ -74,7 +85,7 @@ const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
   {
     question: 'What results has your ecommerce marketing produced?',
     answer:
-      'One Meta Ads campaign for a camera and drone retailer started 143 WhatsApp chats in 2 days at NPR 5–7 per chat, and Nano Store grew to more than 15,000 monthly organic visits. Both are written up on this site with the details of what was done.',
+      'For a camera and drone retailer in Nepal, three Meta campaigns in October started 306 WhatsApp conversations for US$22.62 in total, about US$0.07 each, on roughly US$5 a day; a separate campaign started 143 chats in 2 days at NPR 5–7 each. Nano Store grew to more than 15,000 monthly organic visits. Each is written up on this site with what was done.',
   },
 ];
 
@@ -95,6 +106,14 @@ const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
  * so the page now carries 6 real questions instead of 22 keyword variants.
  */
 const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
+  // 2026-12-19: AI answers for this query are lists of "the best" developers
+  // pulled from directories. Nothing on the page answered that question in
+  // its own words, so this one does, with criteria rather than a boast.
+  {
+    question: 'Who is the best ecommerce website developer in Nepal?',
+    answer:
+      'The best ecommerce website developer in Nepal for your store is the one who can show live stores they built, has connected eSewa, Khalti and Fonepay with a server-side payment check, puts the domain and accounts in your name, fixes the price in writing and supports the store after launch. I am Dipendra Guragain, an independent ecommerce website developer in Kathmandu; store builds start from NPR 60,000, and the Digital Store and Nano Store case studies show the work.',
+  },
   {
     question: 'Do you design the store as well as build it?',
     answer:
@@ -421,6 +440,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 /** Meta descriptions pinned in code, leading with the page's target phrase. */
 const PINNED_DESCRIPTIONS: Record<string, string> = {
+  // 2026-12-19: the database copy led with "Ecommerce website development";
+  // this leads with the page's main query, "ecommerce website developer in Nepal".
+  'web-development':
+    'Ecommerce website developer in Nepal, based in Kathmandu: Shopify, WooCommerce and Next.js stores with eSewa, Khalti and COD checkout. From NPR 60,000.',
   'ai-search':
     'AI SEO expert in Nepal: get your business cited in Google AI Overviews, ChatGPT and Perplexity with rankings, clear answers and schema. From NPR 10,000.',
   // 2026-12-15: names both "website developer" and "web developer in Nepal".
@@ -1038,6 +1061,38 @@ export default async function ServicePage({ params }: PageProps) {
           {/* Service types and technology, business-website page only. */}
           {service.slug === 'website-developer-nepal' ? <WebsiteDeveloperServices /> : null}
 
+          {/* Key facts for "ecommerce website developer in Nepal", store page only. */}
+          {service.slug === 'web-development' ? <EcommerceDeveloperFacts /> : null}
+
+          {/* Key facts on every other service page (2026-12-21), built from the
+              page's own price, timeline, scope and proof. */}
+          {service.slug !== 'web-development' ? (
+            <ServiceKeyFacts
+              service={service}
+              price={
+                service.slug === PLATFORM_SLUG
+                  ? (service.fromNpr ?? PACKAGES_BY_PLATFORM.wordpress[0].npr)
+                  : serviceStartingPrice(service.slug, service.fromNpr)
+              }
+              monthly={
+                service.priceBasis
+                  ? service.priceBasis === 'monthly'
+                  : monthlyTiers.some((tier) => tier.serviceSlug === service.slug) &&
+                    !oneOffTiers.some((tier) => tier.serviceSlug === service.slug)
+              }
+            />
+          ) : null}
+
+          {/* Monthly system, channel table and campaign results for
+              "ecommerce marketing expert in Nepal". */}
+          {isEcomMarketing ? (
+            <>
+              <EcommerceMarketingMonthly />
+              <EcommerceMarketingChannels />
+              <EcommerceMarketingResults />
+            </>
+          ) : null}
+
           {/* Website cost breakdown, from the prices the site already publishes. */}
           {service.slug === 'web-development' || isPlatformPage ? (
             <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
@@ -1058,6 +1113,12 @@ export default async function ServicePage({ params }: PageProps) {
               not run scripts see it. */}
           {isPlatformPage ? <PlatformCards /> : null}
           {service.slug === 'web-development' ? <PlatformCards group="web" /> : null}
+          {service.slug === 'web-development' ? (
+            <>
+              <EcommercePlatformComparison />
+              <EcommercePaymentsDelivery />
+            </>
+          ) : null}
 
           <div className="mt-14 grid gap-10 border-t border-line pt-14 lg:grid-cols-12">
             <div className="lg:col-span-3">

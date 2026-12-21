@@ -55,6 +55,13 @@ const OWN_AI_CLICKS: ProofItem = {
   source: 'Google Search Console, 31 Oct–6 Dec 2026',
   href: '/services/ecommerce-growth',
 };
+/** 2026-12-21: from /blog/meta-ads-whatsapp-chats-nepal (three October campaigns). */
+const META_WHATSAPP: ProofItem = {
+  value: '306',
+  label: 'WhatsApp conversations from three Meta campaigns for US$22.62, about US$0.07 each',
+  source: 'Meta Ads WhatsApp campaigns',
+  href: '/blog/meta-ads-whatsapp-chats-nepal',
+};
 const RESTHRU: ProofItem = {
   value: 'QR to bill',
   label: 'restaurant system: QR ordering, kitchen display, POS, eSewa and Khalti, IRD billing',
@@ -88,5 +95,6 @@ export const SERVICE_PROOF: Record<string, ProofItem[]> = {
   'website-developer-nepal': [TRIP_ZONE, STAR_GLOBAL, POMS_ONE_TAP],
   'cro-website-optimisation': [POMS_ONE_TAP, TRIP_ZONE],
   'local-seo': [STAR_GLOBAL],
+  'meta-ads': [META_WHATSAPP],
   'ai-search': [OWN_AI_APPEARANCES, OWN_AI_CLICKS, OWN_SITE],
 };
