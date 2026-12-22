@@ -44,8 +44,8 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     ...EMPTY,
     // Digital Store first (2026-12-09): a full online store build with eSewa,
     // Khalti and COD checkout, the most direct proof for "ecommerce website
-    // developer in Nepal".
-    projects: ['digital-store', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
+    // developer in Nepal". Nano Store is SEO work on a store, not a build.
+    projects: ['digital-store', 'nano-store-ecommerce-seo', 'drillthru', 'trip-zone', 'starglobalvision', 'poms-penthouse', 'resthru'],
     posts: ['ecommerce-website-development-nepal', 'ecommerce-website-cost-nepal', 'hire-ecommerce-website-developer-nepal', 'ecommerce-website-features-checklist-nepal', 'shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal', 'esewa-khalti-payment-integration-guide', 'ecommerce-website-developer-vs-agency-vs-freelancer-nepal'],
   },
   // 2026-12-10: the business-website page. Its examples are the business
@@ -57,9 +57,9 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
   },
   'seo-services': {
     ...EMPTY,
-    // SEO case studies — product pages,
+    // Nano Store first: it is the pure SEO case study — product pages,
     // technical fixes and keyword mapping for an online store.
-    projects: ['drillthru', 'trip-zone'],
+    projects: ['nano-store-ecommerce-seo', 'drillthru', 'trip-zone'],
     posts: ['ecommerce-seo-checklist-nepal', 'technical-seo-foundations', 'how-to-grow-ecommerce-in-nepal-2026'],
   },
   'ai-search': {
@@ -81,12 +81,14 @@ const SERVICE_RELATIONS: Record<string, Relations> = {
     ...EMPTY,
     // The organic half of the funnel this service sells: an online store
     // grown through product and category SEO, with the figures to show it.
+    projects: ['nano-store-ecommerce-seo'],
     // The step-by-step guide is the written version of this service's pitch,
     // and it links back here from its own closing section.
     posts: ['ecommerce-one-system', 'how-to-grow-ecommerce-in-nepal-2026', 'how-to-grow-ecommerce-business'],
   },
   'ecommerce-marketing': {
     ...EMPTY,
+    projects: ['nano-store-ecommerce-seo'],
     // The WhatsApp guide ranks ~8.5 for "whatsapp marketing in nepal", so this
     // page links to it rather than adding a WhatsApp section that would
     // compete with it (2026-12-09).
@@ -114,6 +116,15 @@ const PROJECT_RELATIONS: Record<string, Relations> = {
     ...EMPTY,
     services: ['web-development', 'shopify-woocommerce-wordpress'],
     posts: ['ecommerce-website-development-nepal', 'ecommerce-website-features-checklist-nepal', 'esewa-khalti-payment-integration-guide'],
+  },
+  'nano-store-ecommerce-seo': {
+    ...EMPTY,
+    services: ['seo-services', 'ecommerce-growth'],
+    // The article sets out the technical checks this case study performed;
+    // the growth guide is the same work written as advice a reader can act on,
+    // and it asks readers to demand proof of real Nepali ecommerce work —
+    // this page is that proof.
+    posts: ['technical-seo-foundations', 'how-to-grow-ecommerce-in-nepal-2026'],
   },
   drillthru: {
     ...EMPTY,
@@ -156,22 +167,23 @@ const POST_RELATIONS: Record<string, Relations> = {
   'ecommerce-website-development-nepal': {
     ...EMPTY,
     services: ['web-development', 'shopify-woocommerce-wordpress'],
-    projects: ['digital-store'],
+    projects: ['digital-store', 'nano-store-ecommerce-seo'],
   },
   // The three "ecommerce website developer in Nepal" articles (2026-12-05).
   'ecommerce-website-cost-nepal': {
     ...EMPTY,
     services: ['web-development', 'shopify-woocommerce-wordpress'],
-    projects: ['resthru'],
+    projects: ['nano-store-ecommerce-seo', 'resthru'],
   },
   'ecommerce-website-features-checklist-nepal': {
     ...EMPTY,
     services: ['web-development', 'seo-services'],
+    projects: ['nano-store-ecommerce-seo'],
   },
   'hire-ecommerce-website-developer-nepal': {
     ...EMPTY,
     services: ['web-development', 'shopify-woocommerce-wordpress'],
-    projects: ['resthru'],
+    projects: ['nano-store-ecommerce-seo', 'resthru'],
   },
   'how-to-grow-ecommerce-in-nepal-2026': {
     ...EMPTY,
@@ -180,6 +192,7 @@ const POST_RELATIONS: Record<string, Relations> = {
     // to a real store — the first-hand evidence the guide tells readers to
     // look for.
     services: ['ecommerce-growth', 'seo-services'],
+    projects: ['nano-store-ecommerce-seo'],
   },
   'technical-seo-foundations': {
     ...EMPTY,

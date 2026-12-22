@@ -8,6 +8,8 @@
  * would be worse than no card. Add an entry when a real project gives one.
  *
  * Sources (checked 2026-12-05):
+ *  - Nano Store: projects.results — 15,000+ monthly organic visits, 1,000+
+ *    ranking keywords.
  *  - This site: Search Console, /services/ecommerce-growth, query "ecommerce
  *    growth expert in nepal", average position 3.2 (6 Nov–3 Dec 2026).
  *  - This site, AI answers: Search Console "Generative AI features" report,
@@ -23,6 +25,18 @@ export interface ProofItem {
   href: string;
 }
 
+const NANO_VISITS: ProofItem = {
+  value: '15,000+',
+  label: 'monthly organic visits for an online electronics store',
+  source: 'Nano Store case study',
+  href: '/work/nano-store-ecommerce-seo',
+};
+const NANO_KEYWORDS: ProofItem = {
+  value: '1,000+',
+  label: 'keywords ranking on Google for the same store',
+  source: 'Nano Store case study',
+  href: '/work/nano-store-ecommerce-seo',
+};
 const OWN_SITE: ProofItem = {
   value: 'Top 3',
   label: 'on Google for "ecommerce growth expert in Nepal" for this website',
@@ -74,9 +88,9 @@ const POMS_ONE_TAP: ProofItem = {
 };
 
 export const SERVICE_PROOF: Record<string, ProofItem[]> = {
-  'seo-services': [OWN_SITE],
-  'ecommerce-growth': [OWN_SITE],
-  'digital-marketing': [OWN_SITE],
+  'seo-services': [NANO_VISITS, NANO_KEYWORDS, OWN_SITE],
+  'ecommerce-growth': [NANO_VISITS, NANO_KEYWORDS, OWN_SITE],
+  'digital-marketing': [NANO_VISITS, NANO_KEYWORDS, OWN_SITE],
   'web-development': [RESTHRU, TRIP_ZONE, STAR_GLOBAL],
   'website-developer-nepal': [TRIP_ZONE, STAR_GLOBAL, POMS_ONE_TAP],
   'cro-website-optimisation': [POMS_ONE_TAP, TRIP_ZONE],

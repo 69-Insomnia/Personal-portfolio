@@ -192,9 +192,12 @@ export const POST_ANCHOR_OVERRIDE: Record<string, string> = {
 };
 
 /**
- * Case study → the service page it proves.
+ * Case study → the service page it proves. The Nano Store case study shares
+ * the phrase "ecommerce SEO expert in Nepal" with /services/seo-services, so
+ * it links there with that phrase to say which page should rank for it.
  */
 export const PROJECT_PRIMARY_SERVICE: Record<string, string> = {
+  'nano-store-ecommerce-seo': 'seo-services',
   'digital-store': 'web-development',
   // 2026-12-10: business websites and a web app, so they prove the
   // business-website page; web-development is ecommerce-only now.

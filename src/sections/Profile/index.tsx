@@ -25,6 +25,7 @@ const HEADLINE = ['Web Development, SEO,', 'Marketing & Ecommerce Growth,', 'All
 const BIO = [
   "I'm Dipendra Guragain, a Web Developer, SEO Specialist, and Ecommerce Growth enthusiast based in Kathmandu, Nepal. I work across web development, search engine optimization (SEO), Google Ads, Meta Ads, and digital marketing, helping businesses build their online presence, reach the right audience, and grow their sales.",
   'I previously worked at DrillThru, a web design and digital marketing agency in Nepal, where I gained practical experience in website development, SEO, and digital marketing.',
+  "Currently, I'm working with Nano Store, focusing on ecommerce growth, product SEO, website optimization, and digital marketing strategies to improve online visibility and customer engagement.",
   'My technical experience includes React, Next.js, modern website development, and SEO optimization. Beyond development, I focus on ecommerce strategies, organic search visibility, Google Ads, Meta Ads, and conversion optimization.',
   'I believe successful online growth comes from combining the right technology, marketing strategy, and customer experience.',
   "Alongside my professional work, I'm pursuing a Bachelor of Computer Applications (BCA) at Ratna Rajyalaxmi Campus, Kathmandu.",
