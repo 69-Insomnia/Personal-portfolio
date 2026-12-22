@@ -580,8 +580,8 @@ export const blogPosts: BlogPost[] = [
       "• Creating a separate page for every tiny keyword variation.",
       "• Buying links or paying for thousands of directory listings.",
       "• Promising yourself a number one ranking. Nobody controls that, and anyone who guarantees it is guessing.",
-      "## Want to see it applied to a real store?",
-      "My [Nano Store case study](/work/nano-store-ecommerce-seo) shows how this kind of work played out on a real ecommerce store, including the traffic and keyword figures. If you want a professional look at your own store, I offer an [SEO audit and ongoing SEO services](/services/seo-services), or you can [get in touch](/contact) and I will tell you what I would fix first. If you are still choosing a platform, start with [Shopify vs WooCommerce vs custom](/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal)."
+      "## Want a second pair of eyes on your store?",
+      "If you want a professional look at your own store, I offer an [SEO audit and ongoing SEO services](/services/seo-services), or you can [get in touch](/contact) and I will tell you what I would fix first. If you are still choosing a platform, start with [Shopify vs WooCommerce vs custom](/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal)."
     ],
     "faqs": [
       {

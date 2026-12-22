@@ -61,9 +61,7 @@ const FACTS: Array<{ term: string; detail: ReactNode }> = [
     term: 'Proof',
     detail: (
       <>
-        The <Link href="/work/digital-store" className={linkClass}>Digital Store</Link> build and the{' '}
-        <Link href="/work/nano-store-ecommerce-seo" className={linkClass}>Nano Store</Link> case study (15,000+ monthly
-        organic visits).
+        The <Link href="/work/digital-store" className={linkClass}>Digital Store</Link> build.
       </>
     ),
   },

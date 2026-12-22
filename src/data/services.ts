@@ -264,7 +264,7 @@ const serviceOrder: UnnumberedService[] = [
     seoTitle: 'Ecommerce SEO Expert in Nepal | SEO Services Kathmandu',
     shortDescription: 'Ecommerce SEO expert in Kathmandu, Nepal: product and category page SEO, technical SEO and search content that bring online stores organic sales.',
     description:
-      "I am Dipendra Guragain, an ecommerce SEO expert in Nepal based in Kathmandu. I help online stores get more organic traffic and sales from Google and AI search by fixing what stops product and category pages from ranking. The work covers technical SEO (crawling, indexing, site speed on mobile, structured data), keyword research mapped to product, category and brand pages, on-page optimisation of titles, descriptions and product copy, internal linking, and content that answers what buyers actually search for, including Romanized Nepali terms. For Nano Store, an electronics retailer in Nepal, this approach grew the site to more than 15,000 organic visits a month and over 1,000 ranking keywords. I work on Shopify, WooCommerce and custom stores, check that analytics and conversion tracking are accurate, and report on traffic, rankings and orders every month. SEO services also cover non-ecommerce businesses that need the same technical foundations.",
+      "I am Dipendra Guragain, an ecommerce SEO expert in Nepal based in Kathmandu. I help online stores get more organic traffic and sales from Google and AI search by fixing what stops product and category pages from ranking. The work covers technical SEO (crawling, indexing, site speed on mobile, structured data), keyword research mapped to product, category and brand pages, on-page optimisation of titles, descriptions and product copy, internal linking, and content that answers what buyers actually search for, including Romanized Nepali terms.",
     body: [
       {
         heading: 'What does an ecommerce SEO expert in Kathmandu do?',
@@ -278,12 +278,6 @@ const serviceOrder: UnnumberedService[] = [
         paragraphs: [
           'Category pages usually carry the biggest commercial searches, such as "DJI drones price in Nepal", so they get unique introductory copy, clean filters that do not create thousands of duplicate URLs, and internal links from related categories and guides. Product pages get unique descriptions, specifications search engines can read, Product and Offer schema with price and availability, and image alt text that describes the product.',
           'Duplicate manufacturer descriptions, out-of-stock pages that return errors, and variant URLs competing with each other are the most common problems I fix first, because they waste crawl budget and split ranking signals.',
-        ],
-      },
-      {
-        heading: 'What results has ecommerce SEO produced?',
-        paragraphs: [
-          'Nano Store, a Kathmandu electronics and camera retailer, now attracts more than 15,000 organic visits a month and ranks for over 1,000 keywords after product page optimisation, category and brand page work, technical fixes and search-focused content. The full case study shows what was changed and in what order.',
         ],
       },
       {

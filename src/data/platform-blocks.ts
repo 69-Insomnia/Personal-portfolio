@@ -110,7 +110,6 @@ export const platformBlocks: PlatformBlock[] = [
         { label: 'Shopify vs WooCommerce vs a custom store in Nepal', href: '/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal' },
         { label: 'Ecommerce developer vs agency vs freelancer in Nepal', href: '/blog/ecommerce-website-developer-vs-agency-vs-freelancer-nepal' },
         { label: 'Ecommerce SEO checklist for Nepal', href: '/blog/ecommerce-seo-checklist-nepal' },
-        { label: 'Nano Store ecommerce SEO case study', href: '/work/nano-store-ecommerce-seo' },
       ],
     },
     highlights: [

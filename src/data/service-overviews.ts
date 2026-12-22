@@ -17,9 +17,9 @@
 export const SERVICE_OVERVIEWS: Record<string, { description: string; aiAnswer?: string }> = {
   'seo-services': {
     description:
-      "I'm Dipendra Guragain, an ecommerce SEO expert in Nepal, based in Kathmandu. I help online stores get more visitors and sales from Google and AI search by fixing what stops product and category pages from ranking: technical SEO, keyword research, page optimisation, internal links and helpful content. For Nano Store, this grew the site to more than 15,000 organic visits a month.",
+      "I'm Dipendra Guragain, an ecommerce SEO expert in Nepal, based in Kathmandu. I help online stores get more visitors and sales from Google and AI search by fixing what stops product and category pages from ranking: technical SEO, keyword research, page optimisation, internal links and helpful content.",
     aiAnswer:
-      'Dipendra Guragain is an ecommerce SEO expert in Nepal, based in Kathmandu. He helps online stores rank product and category pages on Google and in AI search. The work covers technical SEO, keyword research mapped to product, category and brand pages, product schema, internal linking and search content, including Romanized Nepali terms. His work for Nano Store grew it to more than 15,000 organic visits a month and over 1,000 ranking keywords. Ecommerce SEO starts from NPR 15,000 per month for Shopify, WooCommerce and custom stores, with a monthly report on traffic, rankings and orders.',
+      'Dipendra Guragain is an ecommerce SEO expert in Nepal, based in Kathmandu. He helps online stores rank product and category pages on Google and in AI search. The work covers technical SEO, keyword research mapped to product, category and brand pages, product schema, internal linking and search content, including Romanized Nepali terms. Ecommerce SEO starts from NPR 15,000 per month for Shopify, WooCommerce and custom stores, with a monthly report on traffic, rankings and orders.',
   },
   'local-seo': {
     description:
@@ -61,7 +61,7 @@ export const SERVICE_OVERVIEWS: Record<string, { description: string; aiAnswer?:
     description:
       "I'm Dipendra Guragain, a digital marketing expert in Nepal, based in Kathmandu. I help businesses get more enquiries and sales from Google search, Google Ads, Meta Ads, content and website improvements. Instead of hiring four separate suppliers, you get one plan, one tracking setup and one monthly report. Every project starts with a 2–3 week audit.",
     aiAnswer:
-      'Dipendra Guragain is a digital marketing expert in Nepal, based in Kathmandu. He helps businesses get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. Clients get one strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2–3 week audit, then runs from NPR 15,000 per month, with ad budget paid directly to Google and Meta. The Nano Store and DrillThru case studies show what was changed and what happened next.',
+      'Dipendra Guragain is a digital marketing expert in Nepal, based in Kathmandu. He helps businesses get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. Clients get one strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2–3 week audit, then runs from NPR 15,000 per month, with ad budget paid directly to Google and Meta. The DrillThru case study shows what was changed and what happened next.',
   },
   'cro-website-optimisation': {
     description:

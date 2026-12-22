@@ -59,12 +59,6 @@ const OG_IMAGE_ALT = `${profile.name} — ecommerce expert in Nepal, Kathmandu`;
  * and a campus), not configuration, so the copies cannot drift the way a
  * setting would.
  */
-const NANO_STORE = {
-  '@type': 'Organization',
-  name: 'Nano Store',
-  url: 'https://nanostore.com.np/',
-} as const;
-
 const CAMPUS = {
   '@type': 'EducationalOrganization',
   name: 'Ratna Rajyalaxmi Campus',
@@ -79,7 +73,7 @@ const HOME_KEYWORD_FAQS = [
   {
     question: 'Who is the best ecommerce expert in Nepal?',
     answer:
-      'Choose an ecommerce expert who can show what they changed and what happened next. Dipendra Guragain is an ecommerce expert in Nepal, based in Kathmandu, who runs SEO, Shopify and WooCommerce optimisation, conversion rate work, and Google and Meta Ads as one funnel, reported against orders and revenue. His work for Nano Store reached 15,000+ monthly organic visits and 1,000+ ranking keywords.',
+      'Choose an ecommerce expert who can show what they changed and what happened next. Dipendra Guragain is an ecommerce expert in Nepal, based in Kathmandu, who runs SEO, Shopify and WooCommerce optimisation, conversion rate work, and Google and Meta Ads as one funnel, reported against orders and revenue.',
   },
   {
     question: 'What does an e-commerce expert in Nepal do?',
@@ -262,7 +256,6 @@ export default async function HomePage() {
       jobTitle: settings.personJobTitle,
       knowsAbout: settings.personKnowsAbout,
     }),
-    worksFor: NANO_STORE,
     alumniOf: CAMPUS,
   };
 

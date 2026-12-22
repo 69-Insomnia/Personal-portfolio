@@ -85,7 +85,7 @@ const ECOMMERCE_MARKETING_FAQ_BOOSTERS = [
   {
     question: 'What results has your ecommerce marketing produced?',
     answer:
-      'For a camera and drone retailer in Nepal, three Meta campaigns in October started 306 WhatsApp conversations for US$22.62 in total, about US$0.07 each, on roughly US$5 a day; a separate campaign started 143 chats in 2 days at NPR 5–7 each. Nano Store grew to more than 15,000 monthly organic visits. Each is written up on this site with what was done.',
+      'For a camera and drone retailer in Nepal, three Meta campaigns in October started 306 WhatsApp conversations for US$22.62 in total, about US$0.07 each, on roughly US$5 a day; a separate campaign started 143 chats in 2 days at NPR 5–7 each. Each is written up on this site with what was done.',
   },
 ];
 
@@ -112,7 +112,7 @@ const WEB_DEVELOPMENT_FAQ_BOOSTERS = [
   {
     question: 'Who is the best ecommerce website developer in Nepal?',
     answer:
-      'The best ecommerce website developer in Nepal for your store is the one who can show live stores they built, has connected eSewa, Khalti and Fonepay with a server-side payment check, puts the domain and accounts in your name, fixes the price in writing and supports the store after launch. I am Dipendra Guragain, an independent ecommerce website developer in Kathmandu; store builds start from NPR 60,000, and the Digital Store and Nano Store case studies show the work.',
+      'The best ecommerce website developer in Nepal for your store is the one who can show live stores they built, has connected eSewa, Khalti and Fonepay with a server-side payment check, puts the domain and accounts in your name, fixes the price in writing and supports the store after launch. I am Dipendra Guragain, an independent ecommerce website developer in Kathmandu; store builds start from NPR 60,000, and the Digital Store case study shows the work.',
   },
   {
     question: 'Do you design the store as well as build it?',
@@ -1181,7 +1181,7 @@ export default async function ServicePage({ params }: PageProps) {
                     size="lg"
                   >
                     {/* Only the part after the colon: the full SEO title
-                        ("E-commerce SEO Expert in Nepal: Nano Store Case
+                        ("Topic: Name Case
                         Study") wrapped to three lines and overflowed the
                         fixed-height pill on narrow screens. */}
                     {relatedProjects[0]
@@ -1234,7 +1234,7 @@ export default async function ServicePage({ params }: PageProps) {
 
           {/* Proof for the ecommerce marketing page. Every figure here is
               already published elsewhere on the site (homepage stats, the
-              Nano Store case study and the Meta Ads WhatsApp article), so
+              Meta Ads WhatsApp article), so
               nothing on this page is a claim the site does not support. */}
 
           {isEcomMarketing ? (
@@ -1251,11 +1251,10 @@ export default async function ServicePage({ params }: PageProps) {
                     As an ecommerce marketing expert in Nepal I publish the numbers behind
                     the work, so you can judge it before hiring me:
                   </p>
-                  <dl className="mt-6 grid max-w-2xl gap-4 sm:grid-cols-3">
+                  <dl className="mt-6 grid max-w-2xl gap-4 sm:grid-cols-2">
                     {[
                       { value: '143', label: 'WhatsApp chats in 2 days from one Meta Ads campaign' },
                       { value: 'NPR 5–7', label: 'Cost per WhatsApp chat on that campaign' },
-                      { value: '15,000+', label: 'Monthly organic visits for Nano Store' },
                     ].map((stat) => (
                       <Card key={stat.label} className="p-5">
                         <dt className="text-sm text-muted">{stat.label}</dt>
@@ -1270,13 +1269,6 @@ export default async function ServicePage({ params }: PageProps) {
                       className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
                     >
                       Meta Ads that start WhatsApp chats in Nepal
-                    </Link>{' '}
-                    and{' '}
-                    <Link
-                      href="/work/nano-store-ecommerce-seo"
-                      className="underline decoration-line underline-offset-2 transition-colors hover:text-ink"
-                    >
-                      the Nano Store ecommerce case study
                     </Link>
                     .
                   </p>

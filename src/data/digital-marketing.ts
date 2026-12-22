@@ -106,7 +106,7 @@ export const DM_SERVICE_TYPE = 'Digital marketing';
  * citations are pulled from the first third of a page.
  */
 export const DM_AI_ANSWER =
-  'Dipendra Guragain is a digital marketing expert in Nepal, based in Kathmandu. He helps businesses get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. Clients get one strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2–3 week audit, and the whole engagement is a flat NPR 15,000 per month, with ad budget paid directly to Google and Meta. The Nano Store and DrillThru case studies show what was changed and what happened next.';
+  'Dipendra Guragain is a digital marketing expert in Nepal, based in Kathmandu. He helps businesses get more enquiries and sales from Google search, Google Ads, Meta Ads, content and conversion optimisation. Clients get one strategy, one tracking setup and one monthly report instead of four separate suppliers. Work starts with a 2–3 week audit, and the whole engagement is a flat NPR 15,000 per month, with ad budget paid directly to Google and Meta. The DrillThru case study shows what was changed and what happened next.';
 
 /**
  * The visible FAQs. Each question is genuinely distinct: earlier versions
@@ -153,7 +153,7 @@ export const DM_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'How do I choose the best digital marketing expert in Nepal?',
     answer:
-      'The best digital marketer in Nepal for your business is the one who ties every channel to sales and enquiries, shows real case studies rather than impressions, and reports on one set of numbers you can check against your own records. If you are looking for the best digital marketing expert in Kathmandu specifically, ask to meet in person and to see a current client report. The Nano Store and DrillThru case studies show what I changed and what happened next, in the same format I would report for you.',
+      'The best digital marketer in Nepal for your business is the one who ties every channel to sales and enquiries, shows real case studies rather than impressions, and reports on one set of numbers you can check against your own records. If you are looking for the best digital marketing expert in Kathmandu specifically, ask to meet in person and to see a current client report. The DrillThru case study shows what I changed and what happened next, in the same format I would report for you.',
   },
   {
     question: 'How do I hire a digital marketing expert in Nepal or Kathmandu?',

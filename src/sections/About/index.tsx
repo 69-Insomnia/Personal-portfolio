@@ -50,7 +50,7 @@ export function Introduction() {
       icon: 'chart' as const,
       title: 'In-House Ecommerce Experience',
       description:
-        'Currently working as Ecommerce Lead at Nano Store, managing SEO, paid advertising, and CRO. I work across the entire customer journey, from product discovery to checkout and repeat purchases.',
+        'Currently working as an Ecommerce Lead, managing SEO, paid advertising, and CRO. I work across the entire customer journey, from product discovery to checkout and repeat purchases.',
     },
   ];
 

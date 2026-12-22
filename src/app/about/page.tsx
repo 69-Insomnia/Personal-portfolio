@@ -74,20 +74,14 @@ const PERSON_DESCRIPTION =
   'Dipendra Guragain is an ecommerce expert in Nepal based in Kathmandu, working with clients in Nepal and abroad on ecommerce SEO, product visibility, conversion flow, Google Ads and Meta Ads.';
 
 /**
- * The two affiliations this page claims.
+ * The affiliation this page claims.
  *
  * Both are facts the visible copy already states — the Experience section
- * names Nano Store, the Education section names the campus — so the markup
+ * and the Education section names the campus — so the markup
  * restates what a reader can see rather than adding a claim. No dates are
  * asserted: the copy says "1 year" and "currently", and turning either into a
  * `startDate` would invent a month the site never published.
  */
-const NANO_STORE = {
-  '@type': 'Organization',
-  name: 'Nano Store',
-  url: 'https://nanostore.com.np/',
-} as const;
-
 const CAMPUS = {
   '@type': 'EducationalOrganization',
   name: 'Ratna Rajyalaxmi Campus',
@@ -146,7 +140,6 @@ export default async function AboutPage() {
       knowsAbout: settings.personKnowsAbout,
     }),
     description: PERSON_DESCRIPTION,
-    worksFor: NANO_STORE,
     alumniOf: CAMPUS,
   };
 

@@ -21,16 +21,14 @@ const H1_KEYWORD = 'Ecommerce expert in Nepal & Kathmandu';
 
 const DISPLAY_LINES = ['Stores that rank,', 'convert, and grow.'];
 
-/** Sourced results only: the Nano Store case study and the documented Meta campaign. */
+/** Sourced results only: the documented Meta campaigns. */
 const HERO_PROOF = [
-  { value: '15,000+', label: 'Monthly organic visits for Nano Store' },
-  { value: '1,000+', label: 'Keywords ranking on Google' },
+  { value: '306', label: 'WhatsApp conversations from three Meta campaigns' },
   { value: '143', label: 'WhatsApp chats in 2 days from Meta Ads' },
 ];
 
 /** Projects with a live case study page. Labelled "recent work", not "trusted by". */
 const RECENT_WORK = [
-  { name: 'Nano Store', href: '/work/nano-store-ecommerce-seo' },
   { name: 'DrillThru', href: '/work/drillthru' },
   { name: 'Resthru', href: '/work/resthru' },
   { name: 'Trip Zone', href: '/work/trip-zone' },
@@ -149,7 +147,7 @@ export function Hero() {
         </div>
 
         {/* Proof strip — plain markup so the numbers are in the first paint. */}
-        <dl className="section-inverse relative mt-16 grid grid-cols-1 overflow-hidden rounded-[1.5rem] shadow-lg sm:grid-cols-3 md:mt-20">
+        <dl className="section-inverse relative mt-16 grid grid-cols-1 overflow-hidden rounded-[1.5rem] shadow-lg sm:grid-cols-2 md:mt-20">
           <span
             aria-hidden
             className="pointer-events-none absolute inset-0"
@@ -279,20 +277,6 @@ function Portrait() {
           </span>
         </div>
       </div>
-
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.6, duration: 0.6, ease }}
-        className="absolute -left-4 top-8 hidden rounded-2xl border border-line bg-surface p-4 shadow-lg backdrop-blur sm:block lg:-left-10"
-      >
-        <p className="font-display text-2xl font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">
-          15,000+
-        </p>
-        <p className="mt-1.5 max-w-[11rem] text-xs leading-snug text-muted">
-          Monthly organic visits for Nano Store
-        </p>
-      </motion.div>
 
       <motion.div
         initial={{ opacity: 0, y: 12 }}
