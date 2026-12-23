@@ -38,7 +38,10 @@ export const SERVICE_ANCHORS: Record<string, ServiceAnchor> = {
     note: 'Business websites on WordPress, React and Next.js, built in Kathmandu.',
   },
   'shopify-woocommerce-wordpress': {
-    anchor: 'Shopify, WooCommerce and WordPress developer in Nepal',
+    // 2026-12-23: "development", not "developer". Google showed this anchor as
+    // the hub's title and ranked it for "shopify developer in nepal" ahead of
+    // /technologies/shopify.
+    anchor: 'Shopify, WooCommerce and WordPress development in Nepal',
     note: 'Stores with eSewa, Khalti and cash on delivery, and WordPress websites.',
   },
   'seo-services': {
@@ -133,7 +136,7 @@ export const SERVICE_LINKS: Record<string, string[]> = {
  * phrases; its platform cards only use the bare names ("Shopify").
  */
 export const SERVICE_TECH_LINKS: Record<string, string[]> = {
-  'ecommerce-growth': ['woocommerce'],
+  'ecommerce-growth': ['shopify', 'woocommerce'],
   'web-development': ['woocommerce', 'shopify', 'wordpress'],
   'shopify-woocommerce-wordpress': ['shopify', 'woocommerce', 'wordpress'],
   'website-developer-nepal': ['wordpress', 'nextjs', 'react'],

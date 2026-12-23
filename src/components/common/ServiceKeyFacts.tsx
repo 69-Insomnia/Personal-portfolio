@@ -27,7 +27,7 @@ const ROLE: Record<string, string> = {
   'ecommerce-growth': 'ecommerce growth expert',
   'ecommerce-marketing': 'ecommerce marketing expert',
   'digital-marketing': 'digital marketing expert',
-  'shopify-woocommerce-wordpress': 'Shopify, WooCommerce and WordPress developer',
+  'shopify-woocommerce-wordpress': 'ecommerce platform developer',
   'cro-website-optimisation': 'CRO expert',
   'local-seo': 'local SEO expert',
   'website-developer-nepal': 'website developer',

@@ -291,14 +291,14 @@ export default async function TechnologyPage({ params }: PageProps) {
                 ))}
               </div>
               <p className="mt-4 max-w-2xl leading-relaxed text-muted">
-                {isWeb ? 'This is part of my work as an ' : 'This is part of my work as a '}
+                {isWeb ? 'This is part of my work as an ' : 'This is part of my '}
                 <Link
                   href={parent.path}
                   className="font-semibold text-ink underline decoration-line underline-offset-2 transition-colors hover:text-accent"
                 >
                   {isWeb
                     ? 'ecommerce website developer in Nepal'
-                    : 'Shopify, WooCommerce and WordPress developer in Nepal'}
+                    : 'Shopify, WooCommerce and WordPress development in Nepal'}
                 </Link>
                 {isWeb
                   ? ', alongside Shopify and WooCommerce stores.'

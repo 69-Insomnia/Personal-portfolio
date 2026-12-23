@@ -73,7 +73,7 @@ const FACTS: Array<{ term: string; detail: ReactNode }> = [
 export function EcommerceDeveloperFacts() {
   return (
     <Row label="At a Glance">
-      <h2 className="max-w-2xl font-display text-h3">Key facts about my ecommerce website development</h2>
+      <h2 className="max-w-2xl font-display text-h3">Ecommerce website developer in Nepal: key facts</h2>
       <dl className="mt-6 grid max-w-3xl gap-x-6 gap-y-4 sm:grid-cols-[10rem_1fr]">
         {FACTS.map((fact) => (
           <div key={fact.term} className="contents">

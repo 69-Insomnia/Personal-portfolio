@@ -24,7 +24,7 @@ export const ecommerceDeveloperPosts: BlogPost[] = [
     tags: ['Ecommerce', 'Web Development', 'Pricing', 'Shopify', 'WooCommerce', 'Nepal'],
     content: [
       '**Short answer:** an ecommerce website in Nepal costs from NPR 60,000 for a basic Shopify or WooCommerce store with about 20 products, NPR 75,000 for around 50 products with collections, NPR 150,000 for a custom design, and NPR 250,000 or more for advanced stores with custom features, migration and integrations. On top of the build, plan for about NPR 4,000–10,500 a year for a domain and hosting, or a monthly Shopify plan instead of hosting.',
-      'I am an ecommerce website developer in Kathmandu, and price is the first thing almost every store owner asks about. This guide breaks the number down so you can see what you are paying for, compare quotes fairly and plan the costs that come after launch.',
+      'I am an [ecommerce website developer in Nepal](/services/web-development), based in Kathmandu, and price is the first thing almost every store owner asks about. This guide breaks the number down so you can see what you are paying for, compare quotes fairly and plan the costs that come after launch.',
       '## Ecommerce Website Prices in Nepal at a Glance',
       'These are my published packages. They apply to both Shopify and WooCommerce stores, and the final price is fixed in writing before work starts.',
       '- **Basic, NPR 60,000:** theme setup, 5 pages, about 20 products, mobile-friendly design, basic SEO, cash on delivery plus eSewa or Khalti, and delivery rates.',

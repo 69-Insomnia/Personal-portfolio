@@ -441,9 +441,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 /** Meta descriptions pinned in code, leading with the page's target phrase. */
 const PINNED_DESCRIPTIONS: Record<string, string> = {
   // 2026-12-19: the database copy led with "Ecommerce website development";
-  // this leads with the page's main query, "ecommerce website developer in Nepal".
+  // this leads with the page's main query. 2026-12-24: spelled "e-commerce",
+  // as the title already carries "ecommerce website developer in Nepal".
   'web-development':
-    'Ecommerce website developer in Nepal, based in Kathmandu: Shopify, WooCommerce and Next.js stores with eSewa, Khalti and COD checkout. From NPR 60,000.',
+    'Hire an e-commerce website developer in Nepal, based in Kathmandu: Shopify, WooCommerce and Next.js stores with eSewa, Khalti and COD. From NPR 60,000.',
   'ai-search':
     'AI SEO expert in Nepal: get your business cited in Google AI Overviews, ChatGPT and Perplexity with rankings, clear answers and schema. From NPR 10,000.',
   // 2026-12-15: names both "website developer" and "web developer in Nepal".
@@ -459,7 +460,9 @@ const PINNED_TITLES: Record<string, string> = {
   // out "development". This page ranked 6.0 for "ecommerce website developer"
   // but 73–81 for "ecommerce website development in nepal", whose results are
   // all service pages with "development" in the title.
-  'web-development': 'Ecommerce Website Developer in Nepal | Development in Kathmandu',
+  // 2026-12-24: the second half carries the "e-commerce" spelling. The process
+  // blog post now ranks for the "development" searches.
+  'web-development': 'Ecommerce Website Developer in Nepal | E-commerce Kathmandu',
   'ai-search': 'AI SEO Expert in Nepal | AI Search Optimization Kathmandu',
   'cro-website-optimisation': 'CRO Expert in Nepal | Conversion Optimization Kathmandu',
   'local-seo': 'Local SEO Expert in Nepal | Google Maps SEO Kathmandu',
@@ -599,14 +602,14 @@ export default async function ServicePage({ params }: PageProps) {
               : service.slug === 'meta-ads'
                 ? 'Meta Ads Expert in Nepal (Kathmandu)'
                 : isPlatformPage
-          ? 'Shopify, WooCommerce & WordPress Developer in Nepal'
+          ? 'Shopify, WooCommerce & WordPress Development in Nepal'
           : PINNED_H1[service.slug] ?? service.title;
   const pageDescription = isDigitalMarketing
     ? DM_SIDE_NOTE
     : service.slug === 'web-development'
       ? // 2026-12-12: ecommerce only. Business websites and web apps belong to
         // /services/website-developer-nepal.
-        'Ecommerce website developer and designer in Nepal, based in Kathmandu. My ecommerce website development covers online stores on Shopify, WooCommerce or a custom React and Next.js build: fast, SEO-ready and set up for eSewa, Khalti and cash on delivery.'
+        'Ecommerce website developer in Nepal. As an e-commerce website developer in Kathmandu, I design and build online stores on Shopify, WooCommerce or a custom React and Next.js build: fast, SEO-ready and set up for eSewa, Khalti and cash on delivery.'
       : service.slug === 'ai-search'
         ? 'AI SEO expert in Nepal, based in Kathmandu. I help businesses get cited in Google AI Overviews, ChatGPT, Perplexity and Copilot, starting with the Google rankings those answers draw on.'
         : service.shortDescription;
@@ -682,7 +685,12 @@ export default async function ServicePage({ params }: PageProps) {
   const boostedFaqs = service.slug === 'web-development'
     ? mergeFaqs(serviceFaqs, WEB_DEVELOPMENT_FAQ_BOOSTERS)
     : isPlatformPage
-      ? mergeFaqs(PLATFORM_FAQS, serviceFaqs)
+      ? // "Who is a <platform> developer?" belongs to the technology pages,
+        // which render the same list filtered to their own platform.
+        mergeFaqs(
+          PLATFORM_FAQS.filter((faq) => !/\bdeveloper in\b/i.test(faq.question)),
+          serviceFaqs,
+        )
       : service.slug === 'ecommerce-marketing'
         ? mergeFaqs(serviceFaqs, ECOMMERCE_MARKETING_FAQ_BOOSTERS)
         : service.slug === 'local-seo'
@@ -804,6 +812,7 @@ export default async function ServicePage({ params }: PageProps) {
                     'Ecommerce Website Developer in Nepal',
                     'E-commerce Website Developer in Nepal',
                     'Ecommerce Website Developer in Kathmandu',
+                    'E-commerce Website Developer in Kathmandu',
                     'E-commerce Website Development in Nepal',
                     'Ecommerce Website Development in Kathmandu',
                     'Online Store Development in Nepal',

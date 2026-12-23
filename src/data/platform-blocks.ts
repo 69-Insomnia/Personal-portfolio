@@ -58,7 +58,7 @@ export const platformBlocks: PlatformBlock[] = [
     eyebrow: 'Shopify developer in Nepal',
     title: 'Shopify Store & Website Development',
     summary: 'A hosted store that is quick to launch and easy to run.',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-23',
     llmSummary:
       'Dipendra Guragain is a freelance Shopify developer in Nepal and Shopify website developer in Kathmandu. He handles Shopify store and website development, redesigns and migrations, checkout with cash on delivery, bank transfer and local wallets, SEO-ready collections, and GA4 and Meta Pixel tracking.',
     facts: [
@@ -161,7 +161,7 @@ export const platformBlocks: PlatformBlock[] = [
     eyebrow: 'WooCommerce developer in Nepal',
     title: 'WooCommerce Store & Website Development',
     summary: 'A store you fully own, shaped around local checkout.',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-23',
     llmSummary:
       'Dipendra Guragain is a freelance WooCommerce developer in Nepal and WooCommerce website developer in Kathmandu. He builds WooCommerce stores with eSewa, Khalti and Fonepay connected directly, custom checkout and delivery rules, hosting and speed work, security and backups, and SEO-ready categories.',
     facts: [
@@ -264,7 +264,7 @@ export const platformBlocks: PlatformBlock[] = [
     eyebrow: 'WordPress developer in Nepal',
     title: 'WordPress Website Design & Development',
     summary: 'Business and content sites your team can edit themselves.',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-23',
     llmSummary:
       'Dipendra Guragain is a freelance WordPress developer in Nepal and WordPress website developer in Kathmandu. He designs and builds fast WordPress websites for businesses, clinics, schools and publishers, with custom themes staff can edit, service and location pages, blogs, lead forms, Core Web Vitals fixes and redesigns that keep existing rankings.',
     facts: [

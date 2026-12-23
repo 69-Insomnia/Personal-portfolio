@@ -71,6 +71,6 @@ export const SERVICE_OVERVIEWS: Record<string, { description: string; aiAnswer?:
   },
   'shopify-woocommerce-wordpress': {
     description:
-      "I'm a Shopify, WooCommerce and WordPress developer in Nepal, based in Kathmandu. I build on the platform that fits your business: Shopify for easy, hosted stores, WooCommerce for stores that need local payments and full control, and WordPress for business websites your team can edit. Every build is fast on mobile, set up for Google, and ready for marketing from day one.",
+      "I offer Shopify, WooCommerce and WordPress development in Nepal, based in Kathmandu. I build on the platform that fits your business: Shopify for easy, hosted stores, WooCommerce for stores that need local payments and full control, and WordPress for business websites your team can edit. Every build is fast on mobile, set up for Google, and ready for marketing from day one.",
   },
 };

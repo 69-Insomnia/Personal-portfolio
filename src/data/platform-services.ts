@@ -35,7 +35,7 @@ export const techBlocks = [...ecommerceBlocks, ...webBlocks];
 export type { PlatformBlock } from './platform-blocks';
 
 export const PLATFORM_ANSWER =
-  'Dipendra Guragain is a Shopify, WooCommerce and WordPress developer in Nepal, based in Kathmandu. He builds online stores and business websites on the platform that fits the business: Shopify for hosted, low-maintenance stores, WooCommerce for stores that need eSewa, Khalti and Fonepay connected directly and full control, and WordPress for business sites a team can edit. Every build includes SEO foundations, mobile speed work and tracking. Online stores start from NPR 60,000 and WordPress websites from NPR 40,000, with the price fixed before work starts.';
+  'Dipendra Guragain offers Shopify, WooCommerce and WordPress development in Nepal, based in Kathmandu. He builds online stores and business websites on the platform that fits the business: Shopify for hosted, low-maintenance stores, WooCommerce for stores that need eSewa, Khalti and Fonepay connected directly and full control, and WordPress for business sites a team can edit. Every build includes SEO foundations, mobile speed work and tracking. Online stores start from NPR 60,000 and WordPress websites from NPR 40,000, with the price fixed before work starts.';
 
 export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
   {

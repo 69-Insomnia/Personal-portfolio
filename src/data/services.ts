@@ -70,7 +70,7 @@ const serviceOrder: UnnumberedService[] = [
         ],
       },
       {
-        heading: 'Are you an ecommerce website developer in Kathmandu?',
+        heading: 'Are you an e-commerce website developer in Kathmandu?',
         paragraphs: [
           'Yes. I am based in Kathmandu and build ecommerce websites for brands in the valley and across Nepal, from fashion, beauty and electronics stores to home goods and food brands. You work directly with the person building the store, in person in Kathmandu or over WhatsApp, email and calls, with no account manager in between.',
         ],
@@ -873,11 +873,11 @@ const serviceOrder: UnnumberedService[] = [
   {
     slug: 'shopify-woocommerce-wordpress',
     title: 'Shopify, WooCommerce & WordPress Development',
-    seoTitle: 'Shopify Developer in Nepal | WooCommerce & WordPress Developer Kathmandu',
+    seoTitle: 'Shopify, WooCommerce & WordPress Development in Nepal: Prices',
     shortDescription:
-      'Shopify developer, WooCommerce developer and WordPress developer in Nepal and Kathmandu: online stores and business sites built to rank, load fast and convert.',
+      'Shopify, WooCommerce and WordPress development in Nepal: online stores and business sites built to rank, load fast and convert.',
     description:
-      "I am a Shopify developer, WooCommerce developer and WordPress developer in Nepal, working from Kathmandu. The platform matters less than the fit: Shopify suits stores that want hosted reliability and quick launches, WooCommerce suits stores that need control over checkout, local payment gateways and custom behaviour, and WordPress suits business and content sites that need to be edited by the people who run them. I build on whichever one the business actually needs, set it up so Google can read it, and keep it fast on the mid-range phones most Nepali customers use. That covers theme work and custom development, product and collection structure, payment and delivery setup, speed, and the SEO foundations a store needs before any marketing starts. I will tell you plainly if a platform is the wrong choice for your plans.",
+      "I offer Shopify, WooCommerce and WordPress development in Nepal, working from Kathmandu. The platform matters less than the fit: Shopify suits stores that want hosted reliability and quick launches, WooCommerce suits stores that need control over checkout, local payment gateways and custom behaviour, and WordPress suits business and content sites that need to be edited by the people who run them. I build on whichever one the business actually needs, set it up so Google can read it, and keep it fast on the mid-range phones most Nepali customers use. That covers theme work and custom development, product and collection structure, payment and delivery setup, speed, and the SEO foundations a store needs before any marketing starts. I will tell you plainly if a platform is the wrong choice for your plans.",
     body: [
       {
         heading: 'Which is better for a store in Nepal: Shopify, WooCommerce or WordPress?',
