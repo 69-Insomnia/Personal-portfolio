@@ -50,6 +50,15 @@ function listServiceName(title: string): string {
 }
 
 /**
+ * Footer labels that name the page's search instead of its card title
+ * (2026-12-24). The footer is the only link most pages have to this one, and
+ * "Business Website Development" is not what people search for.
+ */
+const FOOTER_LABELS: Record<string, string> = {
+  'website-developer-nepal': 'Website Developer in Nepal',
+};
+
+/**
  * Services left out of the footer list by the site owner's choice (the pages
  * stay published and reachable from /services). Technology pages are not
  * listed in the footer either.
@@ -217,7 +226,7 @@ export function Footer({ services }: FooterProps) {
                         title={`${service.title} in ${profile.location}`}
                         className="-mx-2 block rounded-control px-2 py-2.5 md:py-1.5 text-[15px] text-muted transition-colors duration-200 hover:bg-subtle hover:text-accent"
                       >
-                        {service.shortName ?? listServiceName(service.title)}
+                        {FOOTER_LABELS[service.slug] ?? service.shortName ?? listServiceName(service.title)}
                       </Link>
                     </li>
                   ))}

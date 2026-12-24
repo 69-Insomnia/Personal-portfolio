@@ -207,5 +207,6 @@ export const PROJECT_PRIMARY_SERVICE: Record<string, string> = {
   resthru: 'website-developer-nepal',
   'trip-zone': 'website-developer-nepal',
   starglobalvision: 'website-developer-nepal',
+  drillthru: 'website-developer-nepal',
   'poms-penthouse': 'cro-website-optimisation',
 };

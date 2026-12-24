@@ -303,6 +303,20 @@ export default async function TechnologyPage({ params }: PageProps) {
                 {isWeb
                   ? ', alongside Shopify and WooCommerce stores.'
                   : ', with stores and websites built in Kathmandu.'}
+                {/* 2026-12-24: these platforms build business websites too. */}
+                {isWeb || block.id === 'wordpress' ? (
+                  <>
+                    {' '}
+                    Need a business website rather than a store? See my page as a{' '}
+                    <Link
+                      href="/services/website-developer-nepal"
+                      className="font-semibold text-ink underline decoration-line underline-offset-2 transition-colors hover:text-accent"
+                    >
+                      {isWeb ? 'web developer in Nepal' : 'website developer in Nepal'}
+                    </Link>
+                    .
+                  </>
+                ) : null}
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Button href="/contact" size="lg" showArrow>
