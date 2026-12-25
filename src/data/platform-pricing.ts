@@ -71,7 +71,7 @@ export const STORE_TYPES = [
 ];
 
 export const MONTHLY_SERVICES: MonthlyService[] = [
-  { name: 'Basic SEO', npr: 20000 },
+  { name: 'Basic SEO', npr: 15000 },
   { name: 'Advanced SEO', npr: 35000 },
   { name: 'Basic maintenance', npr: 8000 },
   { name: 'Advanced maintenance', npr: 15000 },

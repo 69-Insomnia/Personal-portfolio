@@ -86,12 +86,12 @@ export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: 'How much does a Shopify or WooCommerce website cost in Nepal?',
     answer:
-      'Shopify and WooCommerce store packages start at NPR 60,000 and WordPress websites at NPR 40,000 (Basic: theme setup, 5 pages, mobile responsive, basic SEO), then NPR 75,000 (Professional), NPR 150,000 (Custom) and NPR 250,000+ (Advanced, with custom development, automation, migration and integrations). Monthly services are Basic SEO at NPR 20,000, Advanced SEO at NPR 35,000, Basic maintenance at NPR 8,000 and Advanced maintenance at NPR 15,000. I confirm a fixed price before the build begins.',
+      'Shopify and WooCommerce store packages start at NPR 60,000 and WordPress websites at NPR 40,000 (Basic: theme setup, 5 pages, mobile responsive, basic SEO), then NPR 75,000 (Professional), NPR 150,000 (Custom) and NPR 250,000+ (Advanced, with custom development, automation, migration and integrations). Monthly services are Basic SEO at NPR 15,000, Advanced SEO at NPR 35,000, Basic maintenance at NPR 8,000 and Advanced maintenance at NPR 15,000. I confirm a fixed price before the build begins.',
   },
   {
     question: 'What is the price of a Shopify website in Nepal?',
     answer:
-      'A Shopify store starts at NPR 60,000 for the Basic package and goes to NPR 75,000 for Professional, NPR 150,000 for Custom (custom Liquid sections, advanced product pages, integrations) and NPR 250,000+ for Advanced. SEO costs NPR 20,000 or NPR 35,000 a month and maintenance NPR 8,000 or NPR 15,000 a month.',
+      'A Shopify store starts at NPR 60,000 for the Basic package and goes to NPR 75,000 for Professional, NPR 150,000 for Custom (custom Liquid sections, advanced product pages, integrations) and NPR 250,000+ for Advanced. SEO costs NPR 15,000 or NPR 35,000 a month and maintenance NPR 8,000 or NPR 15,000 a month.',
   },
   {
     question: 'What is the price of a WooCommerce website in Nepal?',

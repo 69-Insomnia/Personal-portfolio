@@ -45,7 +45,7 @@ export const ecommerceDeveloperPosts: BlogPost[] = [
       '- **Shopify plan (Shopify stores):** Shopify includes hosting, so instead you pay for a plan. Basic is US$39 a month, or US$29 a month paid yearly.',
       '- **SSL certificate:** free, and set up at launch.',
       '- **Payment fees:** eSewa, Khalti and Fonepay take a small fee on each payment, agreed in your merchant contract.',
-      'Optional monthly services, if you want someone to look after the store: maintenance from NPR 8,000 a month and SEO from NPR 20,000 a month.',
+      'Optional monthly services, if you want someone to look after the store: maintenance from NPR 8,000 a month and SEO from NPR 15,000 a month.',
       '## Shopify vs WooCommerce: Which Costs Less Over Time?',
       'Shopify has a lower build effort but a monthly plan in US dollars, plus paid apps for some features. WooCommerce has no platform fee, but you pay for hosting and someone has to keep plugins and WordPress updated. For a small store with a small team, Shopify is often simpler. For a store that needs eSewa, Khalti and Fonepay connected directly, or custom delivery rules, WooCommerce is usually cheaper over three years. I compare them in detail in [Shopify vs WooCommerce vs a custom store](/blog/shopify-vs-woocommerce-vs-custom-ecommerce-store-nepal).',
       '## Why Cheap Ecommerce Websites Often Cost More',
