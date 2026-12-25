@@ -1,7 +1,7 @@
 import type { BlogPost } from '@/types';
 import { ecommerceDevelopmentPosts } from './blog-ecommerce-development';
 import { ecommerceDeveloperPosts } from './blog-ecommerce-developer';
-import { unlistedPosts } from './blog-unlisted';
+import { usPosts } from './blog-us';
 
 /**
  * Articles. Written from real project work: no invented metrics, no client
@@ -23,6 +23,7 @@ import { unlistedPosts } from './blog-unlisted';
  *    Recount it when the body changes.
  */
 export const blogPosts: BlogPost[] = [
+  ...usPosts,
   ...ecommerceDevelopmentPosts,
   ...ecommerceDeveloperPosts,
   {
@@ -1488,6 +1489,5 @@ export const blogPosts: BlogPost[] = [
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
-  // Unlisted posts resolve by address only; they are never in `blogPosts`.
-  return [...blogPosts, ...unlistedPosts].find((post) => post.slug === slug);
+  return blogPosts.find((post) => post.slug === slug);
 }

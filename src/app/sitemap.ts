@@ -2,7 +2,6 @@ import type { MetadataRoute } from 'next';
 import { techBlocks } from '@/data/platform-services';
 import { site } from '@/data/seo';
 import { staticPages } from '@/data/static-pages';
-import { unlistedPosts } from '@/data/blog-unlisted';
 import { getPosts, getProjects, getSeoMap, getServices, seoKey } from '@/lib/content';
 import { isoDate } from '@/utils/dates';
 
@@ -171,8 +170,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }));
 
-  // Unlisted posts have no link on the site, so this is how crawlers find them.
-  const postRoutes = [...posts, ...unlistedPosts]
+  const postRoutes = posts
     .filter((post) => !excluded('post', post.slug, `${site.url}/blog/${post.slug}`))
     .map((post) => ({
       url: `${site.url}/blog/${post.slug}`,

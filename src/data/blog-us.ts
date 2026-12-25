@@ -1,15 +1,15 @@
 import type { BlogPost } from '@/types';
 
 /**
- * Posts for readers outside Nepal, kept off the site's own lists by the
- * owner's choice (2026-12-24). They are not in `blogPosts` or the database, so
- * the homepage, /blog and related articles never show them. The page itself is
- * public: `getPostBySlug` resolves it and `sitemap.ts` lists it, which is how
- * search engines find it.
+ * Posts written for US readers. Listed on /blog since 2026-12-25; the homepage
+ * leaves them out because it targets Nepal. The live copies are in the
+ * database (scripts/publish-us-posts.ts).
  *
  * Sources for the US figures were checked on 24 December 2026.
  */
-export const unlistedPosts: BlogPost[] = [
+export const US_POST_SLUGS = new Set(['cost-to-hire-web-developer-usa', 'website-redesign-seo-checklist']);
+
+export const usPosts: BlogPost[] = [
   {
     slug: 'cost-to-hire-web-developer-usa',
     title: 'How Much Does It Cost to Hire a Web Developer in the USA?',

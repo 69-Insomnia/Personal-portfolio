@@ -27,6 +27,7 @@ import {
   webPageNode,
 } from '@/lib/structured-data';
 import { buildMetadata, normalizeMetadataImage } from '@/utils/metadata';
+import { US_POST_SLUGS } from '@/data/blog-us';
 import { getExperience, getPosts, getProjects, getSeo, getServices, getSiteSettings } from '@/lib/content';
 
 /**
@@ -366,7 +367,8 @@ export default async function HomePage() {
       <Approach />
       <Technologies />
       <Experience data={experience} />
-      <Blog data={posts} />
+      {/* The US posts stay on /blog; this page targets Nepal. */}
+      <Blog data={posts.filter((post) => !US_POST_SLUGS.has(post.slug))} />
       <FAQ />
       <Contact />
     </SectionNumberingProvider>

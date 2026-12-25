@@ -17,7 +17,6 @@ import { RevealText } from '@/components/ui/RevealText';
 import { Section } from '@/components/ui/Section';
 import { SectionLabel } from '@/components/ui/SectionLabel';
 import { blogPosts, getPostBySlug } from '@/data/blog';
-import { unlistedPosts } from '@/data/blog-unlisted';
 import { getImageAlt, getPost, getPosts, getProjects, getRedirect, getSeo, getServices, getSiteSettings } from '@/lib/content';
 import { relatedToPost } from '@/lib/related';
 import Link from 'next/link';
@@ -34,7 +33,7 @@ interface PageProps {
 
 export async function generateStaticParams() {
   const live = await getPosts();
-  const slugs = new Set([...blogPosts.map((p) => p.slug), ...unlistedPosts.map((p) => p.slug), ...live.map((p) => p.slug)]);
+  const slugs = new Set([...blogPosts.map((p) => p.slug), ...live.map((p) => p.slug)]);
   return [...slugs].map((slug) => ({ slug }));
 }
 
