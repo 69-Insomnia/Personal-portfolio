@@ -56,6 +56,8 @@ function listServiceName(title: string): string {
  */
 const FOOTER_LABELS: Record<string, string> = {
   'website-developer-nepal': 'Website Developer in Nepal',
+  // 2026-12-25: was "SEO"; the page targets ecommerce SEO searches.
+  'seo-services': 'Ecommerce SEO',
 };
 
 /**

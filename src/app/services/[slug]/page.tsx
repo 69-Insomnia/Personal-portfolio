@@ -13,6 +13,7 @@ import { ServiceProof } from '@/components/common/ServiceProof';
 import { SERVICE_PROOF } from '@/data/service-proof';
 import { SERVICE_ANCHOR_OVERRIDES, SERVICE_LINKS, SERVICE_TECH_LINKS } from '@/data/service-anchors';
 import { WebsiteCostBreakdown } from '@/components/common/WebsiteCostBreakdown';
+import { EcommerceSeoSections } from '@/components/common/EcommerceSeoSections';
 import { WebsiteDeveloperProcess, WebsiteDeveloperServices } from '@/components/common/WebsiteDeveloperSections';
 import {
   EcommerceDeveloperFacts,
@@ -1221,6 +1222,9 @@ export default async function ServicePage({ params }: PageProps) {
             </div>
           ) : null}
 
+          {/* Store problems and platforms, ecommerce SEO page only. */}
+          {service.slug === 'seo-services' ? <EcommerceSeoSections /> : null}
+
           {/* Process and reasons to hire, business-website page only. */}
           {service.slug === 'website-developer-nepal' ? (
             <WebsiteDeveloperProcess timeline={service.timeline} />
@@ -1446,7 +1450,7 @@ export default async function ServicePage({ params }: PageProps) {
                       {profile.name}
                     </Link>
                     <p className="mt-1 text-sm font-medium text-accent">
-                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : service.slug === 'website-developer-nepal' ? 'Website & Web Developer in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
+                      {isDigitalMarketing ? DM_ABOUT_LINE : isEcomMarketing ? 'Ecommerce Marketing Expert in Nepal, Kathmandu' : service.slug === 'web-development' ? 'Ecommerce Website Developer in Kathmandu, Nepal' : service.slug === 'website-developer-nepal' ? 'Website & Web Developer in Kathmandu, Nepal' : service.slug === 'seo-services' ? 'Ecommerce SEO Expert in Kathmandu, Nepal' : 'Web Development Expert in Kathmandu, Nepal'}
                     </p>
                     <p className="mt-3 leading-relaxed text-muted">{serviceAuthorSummary}</p>
                     {isDigitalMarketing ? (
@@ -1474,6 +1478,15 @@ export default async function ServicePage({ params }: PageProps) {
                         </p>
                         <p className="mt-3 leading-relaxed text-muted">
                           Every site ships with fast mobile pages, an SEO-ready structure with schema, a WhatsApp button and GA4 tracking, so it can be found on Google and in AI search, and you can see which pages bring customers.
+                        </p>
+                      </>
+                    ) : service.slug === 'seo-services' ? (
+                      <>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          I help online stores in Kathmandu and across Nepal rank their product and category pages. My work for Nano Store grew it to more than 15,000 organic visits a month and over 1,000 ranking keywords.
+                        </p>
+                        <p className="mt-3 leading-relaxed text-muted">
+                          I also build stores, so I can fix the theme, speed and schema problems an audit finds instead of handing you a list for someone else to work through.
                         </p>
                       </>
                     ) : service.slug === 'web-development' ? (
