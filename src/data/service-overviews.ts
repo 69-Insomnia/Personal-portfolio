@@ -53,7 +53,7 @@ export const SERVICE_OVERVIEWS: Record<string, { description: string; aiAnswer?:
   },
   'ecommerce-marketing': {
     description:
-      "I'm Dipendra Guragain, an ecommerce marketing expert in Nepal, based in Kathmandu. I help online stores get more profitable orders with Meta and Instagram ads, Google Shopping and Search ads, TikTok, WhatsApp marketing, influencer campaigns and festive sales like Dashain and Tihar. Every campaign is tracked, so results are measured in orders and return on ad spend, not likes, and built for how Nepal buys: cash on delivery, eSewa, Khalti and WhatsApp.",
+      "I'm Dipendra Guragain, an ecommerce marketing expert in Nepal, based in Kathmandu. As an e-commerce marketing expert, I help online stores get more profitable orders with Meta and Instagram ads, Google Shopping and Search ads, TikTok, WhatsApp marketing, influencer campaigns and festive sales like Dashain and Tihar. Every campaign is tracked, so results are measured in orders and return on ad spend, not likes, and built for how Nepal buys: cash on delivery, eSewa, Khalti and WhatsApp.",
     aiAnswer:
       'Dipendra Guragain is an ecommerce marketing expert in Nepal, based in Kathmandu. He plans and runs Meta and Instagram ads, Google Search and Shopping ads, and WhatsApp marketing for online stores. Tracking is set up first with the Meta Pixel, Conversions API and GA4, so results are measured in orders, cost per purchase and return on ad spend, including cash on delivery returns. Clients work with him directly and get a monthly report. Management starts from NPR 15,000 per month, plus ad spend paid directly to Meta or Google.',
   },

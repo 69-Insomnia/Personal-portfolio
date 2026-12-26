@@ -405,9 +405,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   // Pinned so the page targets "ecommerce marketing expert in Nepal /
   // Kathmandu" only; the database title used to add "Kathmandu Specialist".
   // Kept under 60 characters so Google shows it in full (the brand suffix
-  // pushed it to 66).
+  // pushed it to 66). 2026-12-26: the second half carries "E-commerce".
   if (slug === 'ecommerce-marketing') {
-    const title = 'Ecommerce Marketing Expert in Nepal | Kathmandu';
+    const title = 'Ecommerce Marketing Expert in Nepal | E-commerce Kathmandu';
     return buildMetadata(
       { ...serviceSEO(service, meta), title, ogTitle: title, twitterTitle: title },
       settings,
@@ -709,7 +709,7 @@ export default async function ServicePage({ params }: PageProps) {
   const serviceAuthorSummary = isDigitalMarketing
     ? DM_AUTHOR_SUMMARY
     : isEcomMarketing
-      ? 'I am an ecommerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, social media and WhatsApp campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
+      ? 'I am an e-commerce marketing expert in Nepal, based in Kathmandu, helping online stores get more profitable orders through Meta and Google ads, social media and WhatsApp campaigns, all tied to tracking so results are measured in orders and return on ad spend.'
     : service.slug === 'web-development'
       ? 'I am an ecommerce website developer in Kathmandu. I build online stores for businesses across Nepal, with local payments, fast mobile pages and SEO built in, so the store is ready to sell from the day it launches.'
       : `I work with businesses in Kathmandu and across Nepal, and every project is planned around the goals of the business rather than a generic template, with one person accountable from the first call to the monthly report.`;

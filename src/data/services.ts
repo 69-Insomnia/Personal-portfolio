@@ -686,7 +686,7 @@ const serviceOrder: UnnumberedService[] = [
     shortDescription:
       'Ecommerce marketing expert in Nepal: Meta and Google Ads, social media and WhatsApp campaigns that bring online stores in Kathmandu profitable orders.',
     description:
-      'I am Dipendra Guragain, an ecommerce marketing expert in Nepal based in Kathmandu. I help online stores get more profitable orders by planning and running the marketing that brings buyers to the store and brings them back: Meta and Instagram ads, Google Shopping and Search ads, TikTok and social content, WhatsApp marketing, influencer and launch campaigns, and festive sales such as Dashain, Tihar and New Year. Every campaign is tied to conversion tracking, so the result is measured in orders, cost per purchase and return on ad spend rather than likes or reach. Ecommerce marketing in Nepal has its own realities, including cash on delivery, eSewa and Khalti payments, WhatsApp-first buyers and Romanized Nepali search terms, and the campaigns are built around them. One person owns the strategy, the ads and the reporting, from the first audit to the monthly review.',
+      'I am Dipendra Guragain, an ecommerce marketing expert in Nepal based in Kathmandu. As an e-commerce marketing expert, I help online stores get more profitable orders by planning and running the marketing that brings buyers to the store and brings them back: Meta and Instagram ads, Google Shopping and Search ads, TikTok and social content, WhatsApp marketing, influencer and launch campaigns, and festive sales such as Dashain, Tihar and New Year. Every campaign is tied to conversion tracking, so the result is measured in orders, cost per purchase and return on ad spend rather than likes or reach. Ecommerce marketing in Nepal has its own realities, including cash on delivery, eSewa and Khalti payments, WhatsApp-first buyers and Romanized Nepali search terms, and the campaigns are built around them. One person owns the strategy, the ads and the reporting, from the first audit to the monthly review.',
     body: [
       {
         heading: 'What does an ecommerce marketing expert in Nepal do?',
@@ -696,7 +696,7 @@ const serviceOrder: UnnumberedService[] = [
         ],
       },
       {
-        heading: 'Are you an ecommerce marketing expert in Kathmandu?',
+        heading: 'Are you an e-commerce marketing expert in Kathmandu?',
         paragraphs: [
           'Yes. I am based in Kathmandu and work with online stores in the valley and across Nepal, from fashion, electronics and beauty to home and grocery brands. You deal directly with the person planning the campaigns, not an account manager, and can meet in Kathmandu or work remotely over WhatsApp and video calls.',
         ],
