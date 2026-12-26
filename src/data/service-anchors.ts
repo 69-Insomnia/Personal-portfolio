@@ -20,6 +20,20 @@ export interface ServiceAnchor {
  * other target phrase instead.
  */
 export const SERVICE_ANCHOR_OVERRIDES: Record<string, Record<string, ServiceAnchor>> = {
+  // 2026-12-26: every link to ecommerce-marketing said "in Nepal", and the
+  // site was not on Google's first two pages for the Kathmandu searches.
+  'google-ads': {
+    'ecommerce-marketing': {
+      anchor: 'Ecommerce marketing expert in Kathmandu',
+      note: 'Google, Meta and WhatsApp campaigns run together for online stores.',
+    },
+  },
+  'seo-services': {
+    'ecommerce-marketing': {
+      anchor: 'E-commerce marketing expert in Kathmandu',
+      note: 'Ads and WhatsApp campaigns that bring orders while SEO builds up.',
+    },
+  },
   'digital-marketing': {
     'seo-services': {
       anchor: 'SEO services in Kathmandu',
@@ -109,14 +123,14 @@ export function serviceLabel(s: { slug: string; title: string }): string {
 export const SERVICE_LINKS: Record<string, string[]> = {
   'ecommerce-growth': ['seo-services', 'shopify-woocommerce-wordpress', 'ecommerce-marketing', 'cro-website-optimisation', 'google-ads', 'web-development'],
   'ecommerce-marketing': ['meta-ads', 'google-ads', 'cro-website-optimisation', 'ecommerce-growth'],
-  'web-development': ['shopify-woocommerce-wordpress', 'seo-services', 'cro-website-optimisation', 'ecommerce-growth'],
+  'web-development': ['shopify-woocommerce-wordpress', 'seo-services', 'cro-website-optimisation', 'ecommerce-growth', 'ecommerce-marketing'],
   // 2026-12-10: the business-website page links out to its neighbours and
   // gets "Website developer in Nepal" links from the hub, local SEO, CRO and
   // digital marketing (pages a service business reads). web-development is
   // left alone while its 9 Dec changes settle.
   'website-developer-nepal': ['seo-services', 'local-seo', 'cro-website-optimisation', 'web-development'],
   'shopify-woocommerce-wordpress': ['web-development', 'website-developer-nepal', 'ecommerce-growth', 'seo-services', 'cro-website-optimisation'],
-  'seo-services': ['local-seo', 'ai-search', 'web-development', 'ecommerce-growth'],
+  'seo-services': ['local-seo', 'ai-search', 'web-development', 'ecommerce-growth', 'ecommerce-marketing'],
   'ai-search': ['seo-services', 'local-seo', 'web-development'],
   'local-seo': ['website-developer-nepal', 'seo-services', 'ai-search', 'google-ads'],
   'cro-website-optimisation': ['web-development', 'website-developer-nepal', 'google-ads', 'meta-ads', 'ecommerce-growth'],
@@ -185,6 +199,7 @@ export const POST_PRIMARY_SERVICE: Record<string, string> = {
  * ", based in Kathmandu", so these stay "in Nepal".
  */
 export const POST_ANCHOR_OVERRIDE: Record<string, string> = {
+  'whatsapp-marketing-automation-nepal': 'E-commerce marketing expert in Nepal',
   // A restaurant ordering system is a web application, so this one carries
   // the page's second target, "web developer in Nepal".
   'restaurant-qr-ordering-system-nepal': 'Web developer in Nepal',

@@ -699,6 +699,7 @@ const serviceOrder: UnnumberedService[] = [
         heading: 'Are you an e-commerce marketing expert in Kathmandu?',
         paragraphs: [
           'Yes. I am based in Kathmandu and work with online stores in the valley and across Nepal, from fashion, electronics and beauty to home and grocery brands. You deal directly with the person planning the campaigns, not an account manager, and can meet in Kathmandu or work remotely over WhatsApp and video calls.',
+          'Selling in the valley is different from selling nationwide. Ads can target Kathmandu, Lalitpur and Bhaktapur separately from the rest of Nepal, so the delivery time and delivery charge in the ad match what the buyer will actually get. Results are then compared by area, because an order that costs more to win in Kathmandu can still be the better one if fewer cash on delivery parcels come back.',
         ],
       },
       {

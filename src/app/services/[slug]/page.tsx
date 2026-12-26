@@ -595,7 +595,7 @@ export default async function ServicePage({ params }: PageProps) {
       : isEcommerceGrowth
         ? ECOMMERCE_GROWTH_H1
         : service.slug === 'ecommerce-marketing'
-          ? 'Ecommerce Marketing Expert in Nepal, Kathmandu'
+          ? 'Ecommerce Marketing Expert in Nepal & Kathmandu'
           : service.slug === 'seo-services'
             ? 'Ecommerce SEO Expert in Nepal (Kathmandu)'
             : service.slug === 'google-ads'
@@ -872,6 +872,7 @@ export default async function ServicePage({ params }: PageProps) {
                     'Ecommerce Marketing Expert in Nepal',
                     'E-commerce Marketing Expert in Nepal',
                     'Ecommerce Marketing Expert in Kathmandu',
+                    'E-commerce Marketing Expert in Kathmandu',
                     'Ecommerce Marketing Services in Nepal',
                   ],
                   offers: {

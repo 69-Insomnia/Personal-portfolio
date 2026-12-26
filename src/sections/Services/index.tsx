@@ -161,10 +161,24 @@ export function Services({ data }: { data: Service[] }) {
           })}
         </ul>
 
+        {/* 2026-12-26: the card's link says "in Nepal"; this one carries Kathmandu. */}
+        {featured.some((service) => service.slug === 'ecommerce-marketing') ? (
+          <p className="mt-8 max-w-2xl leading-relaxed text-muted">
+            Already have a store that needs more orders? See how I work as an{' '}
+            <Link
+              href="/services/ecommerce-marketing"
+              className="font-medium text-ink underline decoration-line underline-offset-2 transition-colors hover:text-accent"
+            >
+              e-commerce marketing expert in Kathmandu
+            </Link>
+            .
+          </p>
+        ) : null}
+
         {/* 2026-12-24: the grid sells ecommerce, so the business-website page
             had only a footer link from here. Not in Reveal, so crawlers see it. */}
         {data.some((service) => service.slug === 'website-developer-nepal') ? (
-          <p className="mt-8 max-w-2xl leading-relaxed text-muted">
+          <p className="mt-4 max-w-2xl leading-relaxed text-muted">
             Not selling online? I also build business websites and web apps as a{' '}
             <Link
               href="/services/website-developer-nepal"
