@@ -10,21 +10,38 @@
 export const PLATFORM_SLUG = 'shopify-woocommerce-wordpress';
 
 /*
- * Retargeted 2026-11-29 from "Shopify Developer in Nepal | WooCommerce &
- * WordPress Developer Kathmandu": those were the exact head terms of the
- * /technologies/shopify, /woocommerce and /wordpress pages, so the hub competed
- * with all three. "Development" rather than "Developer" keeps it off the exact
- * "<platform> Developer in Nepal" phrases; the hub targets the three-platform
- * comparison intent and links down to each technology page.
+ * History of this head:
+ *
+ * 2026-11-29: retargeted away from "Shopify Developer in Nepal | WooCommerce &
+ * WordPress Developer Kathmandu" because those were the exact head terms of
+ * /technologies/shopify, /woocommerce and /wordpress, so the hub competed with
+ * all three. "Development" rather than "Developer" kept it off the exact
+ * "<platform> Developer in Nepal" phrases; the hub targeted the three-platform
+ * comparison intent and linked down to each technology page.
  *
  * 2026-12-07: the hub ranked ~8 with 44 impressions and 0 clicks in a week,
  * so the title and description lead with prices and local payments to earn
  * the click.
+ *
+ * 2026-12-30: the owner's brief puts the three head terms back on this URL —
+ * "shopify developer in nepal", "woocommerce developer in nepal" and
+ * "wordpress developer in nepal" all target /services/shopify-woocommerce-
+ * wordpress now. The title keeps the price hook and switches "Development"
+ * for "Developer", which contains "WordPress Developer in Nepal" intact; the
+ * exact phrases for all three platforms live in the H1, the Service schema's
+ * alternateName, the "In short" answer and PLATFORM_HUB_FAQS below, because
+ * no 60-character title can hold three full "… Developer in Nepal" phrases.
+ *
+ * The trade-off is deliberate and worth watching: /technologies/shopify,
+ * /woocommerce and /wordpress still publish those same three titles, so the
+ * site now has two candidate URLs per query. Check Search Console after the
+ * change — if the technology pages lose their impressions to the hub, the
+ * retarget belongs on them instead of here.
  */
 export const PLATFORM_TITLE =
-  'Shopify, WooCommerce & WordPress Development in Nepal: Prices';
+  'Shopify, WooCommerce & WordPress Developer in Nepal: Prices';
 export const PLATFORM_DESCRIPTION =
-  'Shopify and WooCommerce stores from NPR 60,000, WordPress sites from NPR 40,000, with eSewa, Khalti and COD set up. See what each package includes.';
+  'Shopify, WooCommerce and WordPress developer in Nepal: online stores from NPR 60,000 and WordPress sites from NPR 40,000, with eSewa, Khalti and COD set up.';
 
 import { platformBlocks as ecommerceBlocks } from './platform-blocks';
 import { webBlocks } from './platform-blocks-web';
@@ -34,8 +51,13 @@ export const platformBlocks = ecommerceBlocks;
 export const techBlocks = [...ecommerceBlocks, ...webBlocks];
 export type { PlatformBlock } from './platform-blocks';
 
+/**
+ * The quotable answer, written around the three queries this URL targets
+ * (2026-12-30): each "<platform> developer in Nepal" phrase appears in full,
+ * because this is the passage an answer engine lifts first.
+ */
 export const PLATFORM_ANSWER =
-  'Dipendra Guragain offers Shopify, WooCommerce and WordPress development in Nepal, based in Kathmandu. He builds online stores and business websites on the platform that fits the business: Shopify for hosted, low-maintenance stores, WooCommerce for stores that need eSewa, Khalti and Fonepay connected directly and full control, and WordPress for business sites a team can edit. Every build includes SEO foundations, mobile speed work and tracking. Online stores start from NPR 60,000 and WordPress websites from NPR 40,000, with the price fixed before work starts.';
+  'Dipendra Guragain is a Shopify developer in Nepal, a WooCommerce developer in Nepal and a WordPress developer in Nepal, working from Kathmandu. He builds on the platform that fits the business: Shopify for hosted, low-maintenance stores, WooCommerce for stores that need eSewa, Khalti and Fonepay connected directly and full control, and WordPress for business sites a team can edit. Every build includes SEO foundations, mobile speed work and tracking, so the site is readable by Google and by AI search from the day it launches. Online stores start from NPR 60,000 and WordPress websites from NPR 40,000, with the price fixed before work starts.';
 
 export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
   {
@@ -107,6 +129,32 @@ export const PLATFORM_FAQS: Array<{ question: string; answer: string }> = [
     question: 'What do you need from me to start a Shopify, WooCommerce or WordPress project?',
     answer:
       'Your logo and brand colours, product or page content, domain and hosting details (or my recommendation), the payment and delivery methods you want, and one person to approve designs. Each technology page lists the exact items.',
+  },
+];
+
+/**
+ * The hub's own questions for the three head terms this URL targets
+ * (2026-12-30). They are not copies of the technology pages' questions:
+ * PLATFORM_FAQS' "Who is a <platform> developer in Nepal?" set stays filtered
+ * out of the hub (see the merge in services/[slug]/page.tsx), and these three
+ * are written from the angle only this page has — one developer who works on
+ * all three platforms, and the price of each.
+ */
+export const PLATFORM_HUB_FAQS: Array<{ question: string; answer: string }> = [
+  {
+    question: 'Is there a Shopify developer in Nepal who also builds WooCommerce and WordPress sites?',
+    answer:
+      'Yes. I am Dipendra Guragain, a Shopify developer in Nepal based in Kathmandu who also builds WooCommerce stores and WordPress websites, so the three platforms are compared, built and looked after by one person rather than three suppliers. I tell you plainly which fits how you sell: Shopify for a hosted store you barely maintain, WooCommerce when you need eSewa, Khalti or Fonepay connected directly, WordPress when a team has to edit the site itself. Shopify and WooCommerce stores start at NPR 60,000 and WordPress websites at NPR 40,000, fixed before the build begins.',
+  },
+  {
+    question: 'Can I hire a WooCommerce developer in Nepal for eSewa, Khalti and Fonepay checkout?',
+    answer:
+      'Yes. As a WooCommerce developer in Nepal I connect eSewa, Khalti and Fonepay to the store directly rather than through a workaround, write the delivery, minimum-order and wholesale rules you actually sell by, and test every payment method with a real order before launch. If you would rather not manage hosting, updates and backups, a hosted Shopify store is the alternative — I build both and will say which one your plans deserve.',
+  },
+  {
+    question: 'Who is the right WordPress developer in Nepal for a business website?',
+    answer:
+      'The right WordPress developer in Nepal for a business site builds lean: a custom theme your team can edit without breaking the layout, service and location pages planned around the searches you want to appear for, proper heading order and schema, and speed work for the mid-range phones most visitors in Nepal use. That is the work I do from Kathmandu, from NPR 40,000, and I redesign existing WordPress sites while keeping their URLs and redirects so the rankings they already have are not lost.',
   },
 ];
 

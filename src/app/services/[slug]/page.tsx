@@ -38,6 +38,7 @@ import {
   PLATFORM_ANSWER,
   PLATFORM_DESCRIPTION,
   PLATFORM_FAQS,
+  PLATFORM_HUB_FAQS,
   PLATFORM_SLUG,
   PLATFORM_TITLE,
   platformBlocks,
@@ -603,7 +604,16 @@ export default async function ServicePage({ params }: PageProps) {
               : service.slug === 'meta-ads'
                 ? 'Meta Ads Expert in Nepal (Kathmandu)'
                 : isPlatformPage
-          ? 'Shopify, WooCommerce & WordPress Development in Nepal'
+          /**
+           * 2026-12-30: "Developer" replaces "Development" so the H1 carries the
+           * three queries this URL targets — "Shopify, WooCommerce & WordPress
+           * Developer in Nepal" contains "WordPress Developer in Nepal" whole,
+           * and the H2 cards below carry "Shopify developer in Nepal",
+           * "WooCommerce developer in Nepal" and "WordPress developer in Nepal"
+           * as their own headings. "(Kathmandu)" follows the same pattern as the
+           * other service H1s and covers the city-level form of each query.
+           */
+          ? 'Shopify, WooCommerce & WordPress Developer in Nepal (Kathmandu)'
           : PINNED_H1[service.slug] ?? service.title;
   const pageDescription = isDigitalMarketing
     ? DM_SIDE_NOTE
@@ -686,10 +696,17 @@ export default async function ServicePage({ params }: PageProps) {
   const boostedFaqs = service.slug === 'web-development'
     ? mergeFaqs(serviceFaqs, WEB_DEVELOPMENT_FAQ_BOOSTERS)
     : isPlatformPage
-      ? // "Who is a <platform> developer?" belongs to the technology pages,
-        // which render the same list filtered to their own platform.
+      ? // "Who is a <platform> developer?" in PLATFORM_FAQS still belongs to the
+        // technology pages, which render the same list filtered to their own
+        // platform — so those stay out. The hub gets its own three instead
+        // (PLATFORM_HUB_FAQS, 2026-12-30), one per target query and written
+        // from the comparison-and-pricing angle only this page has, placed
+        // first so they lead the Questions section.
         mergeFaqs(
-          PLATFORM_FAQS.filter((faq) => !/\bdeveloper in\b/i.test(faq.question)),
+          [
+            ...PLATFORM_HUB_FAQS,
+            ...PLATFORM_FAQS.filter((faq) => !/\bdeveloper in\b/i.test(faq.question)),
+          ],
           serviceFaqs,
         )
       : service.slug === 'ecommerce-marketing'
@@ -860,6 +877,29 @@ export default async function ServicePage({ params }: PageProps) {
                       minPrice: pack.npr,
                     },
                   })),
+                }
+              : {}),
+            // 2026-12-30: the hub now targets the three platform head terms
+            // itself, so the Service entity states them as other names for this
+            // same service instead of leaving the schema behind the visible
+            // copy. Same treatment as the five services above; the starting
+            // price still comes from `serviceNode`.
+            ...(isPlatformPage
+              ? {
+                  name: 'Shopify, WooCommerce & WordPress Developer in Nepal',
+                  serviceType: 'Shopify, WooCommerce and WordPress Development',
+                  alternateName: [
+                    'Shopify Developer in Nepal',
+                    'WooCommerce Developer in Nepal',
+                    'WordPress Developer in Nepal',
+                    'Shopify Developer in Kathmandu',
+                    'WooCommerce Developer in Kathmandu',
+                    'WordPress Developer in Kathmandu',
+                    'Freelance Shopify Developer in Nepal',
+                    'Freelance WooCommerce Developer in Nepal',
+                    'Freelance WordPress Developer in Nepal',
+                    'Ecommerce Platform Developer in Nepal',
+                  ],
                 }
               : {}),
             // 2026-12-09: same treatment as web-development. The monthly fee

@@ -644,7 +644,20 @@ export const serviceKeywords: Record<string, string[]> = {
   // Website Development") moved to /technologies/shopify, /woocommerce and
   // /wordpress on 2026-11-29 so the hub stops competing with those pages for
   // them. See PLATFORM_TITLE.
+  //
+  // 2026-12-30: the owner's brief puts the three head terms back on the hub —
+  // this list is what the admin SEO panel opens on, so the first entry is the
+  // page's focus keyword. It feeds the `seo_meta.keywords` column only: the
+  // site deliberately publishes no <meta name="keywords"> tag (see
+  // utils/metadata.ts), and every phrase below also appears in the page's H1,
+  // its "In short" answer, its FAQ questions and its Service schema.
   'shopify-woocommerce-wordpress': [
+    'Shopify Developer in Nepal',
+    'WooCommerce Developer in Nepal',
+    'WordPress Developer in Nepal',
+    'Shopify Developer in Kathmandu',
+    'WooCommerce Developer in Kathmandu',
+    'WordPress Developer in Kathmandu',
     'Shopify, WooCommerce & WordPress Development in Nepal',
     'Ecommerce Platform Developer in Kathmandu',
   ],
