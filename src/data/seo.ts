@@ -517,9 +517,18 @@ export const serviceKeywords: Record<string, string[]> = {
   // 2026-12-09: ecommerce searches only, including Google's "people also
   // search for" variants (best, freelance). The generic "web developer"
   // terms pulled the page toward a second search it was not ranking for.
+  //
+  // 2027-01-01: the owner's four target queries, both spellings in both
+  // cities, recorded in the order given. The page already carries each one in
+  // a place search engines read — the title and H1 take "Ecommerce Website
+  // Developer in Nepal", the meta description takes the hyphenated Nepal
+  // spelling, and the H2 questions take both Kathmandu spellings — so this
+  // list is the record of the set rather than work the page is missing.
   'web-development': [
     'Ecommerce Website Developer in Nepal',
+    'E-commerce Website Developer in Nepal',
     'Ecommerce Website Developer in Kathmandu',
+    'E-commerce Website Developer in Kathmandu',
     'Ecommerce Web Developer in Nepal',
     'Ecommerce Web Developer in Kathmandu',
     'Best Ecommerce Website Developer in Nepal',
